@@ -1,4 +1,4 @@
 ## Climsoft
 
-* [Roadmap](../Climsoft-Roadmap)
+* [Roadmap](/opencdms/Climsoft/wiki/Climsoft-Roadmap)
 
