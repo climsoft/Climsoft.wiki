@@ -79,12 +79,19 @@ e.g. R-3.2.0-win.exe
 
 The following additional packages, along with their respective dependencies, are also required:
 
+* reshape
 * Reshape2
 * lubridate
 * rtf
 * (ggplot2)
+* RMySQL
+* SweaveListingUtils
 
-Packages can be installed from the R command prompt, or in RStudio by navigating to Tools > Install Packages ...
+Packages can be installed from the R command prompt ...
+
+> install.packages(c("reshape2", "lubridate", "rtf", "ggplot2"))
+
+or in RStudio by navigating to Tools > Install Packages ...
 
 > If you receive the following error installing packages then see the solution here:
 > [http://stackoverflow.com/a/23167680](http://stackoverflow.com/a/23167680)
