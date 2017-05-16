@@ -6,3 +6,11 @@ The [open source contributions diagram](https://github.com/opencdms/Climsoft/wik
   * vote on the issue
   * assign the appropriate labels, projects and milestones
   * move onto discussing the implementation in depth
+
+## Other thoughts
+
+There are a number of coordination tasks that may be best not on the main diagram, but that need to happen as issues are progressed (Steve described this as a meta-process).
+
+In September 2016, GitHub released new features for managing projects that we can use instead of Jira, see details here:
+* https://github.com/blog/2272-introducing-projects-for-organizations
+* https://github.com/blog/2256-a-whole-new-github-universe-announcing-new-tools-forums-and-features
