@@ -7,17 +7,22 @@
 CLIMSOFT 4.x development has the following required software dependencies:
 
 * Microsoft Windows 7 service pack 1 or above
-* Visual Studio Community 2013 or 2015
-* MariaDB Server 10.0
+* Visual Studio Community
+* MySQL Community Server (or MariaDB Server 10.0+)
+
+#### Preinstalled
+
+The following dependencies are already included in the Climsoft code on GitHub
+
 * MySQL for Visual Studio
+* R.Net Community 1.6
 
 #### Recommended for developing Climsoft 4.3
 
-The following dependencies are required for working on the Climsoft Products release (version 4.3).
+The following dependencies may be required for working on Climsoft Products.
 
 * R (+ additional packages, see below)
-* R.Net Community 1.6
-* R ClimateObject
+* R-Instat
 
 #### Optional
 
@@ -40,34 +45,33 @@ The following software is currently used by the core developers, but you may hav
 
 #### Microsoft Windows
 
-All developers are currently using Windows 7 service pack 1 or above for software development. Once compiled, CLIMSOFT 4 will run on Windows XP and above.  Microsoft provide free versions of the different versions of Windows for developers to use to test software on a clean installation in a virtual machine. Note that these free installations are time limited to a 30 day period.
+All developers are currently using Windows 7 service pack 1 or above for software development. Microsoft provide free versions of the different versions of Windows for developers to use to test software on a clean installation in a virtual machine. Note that these free installations are time limited to a 30 day period (but it may be possible to extend this).
 
 [http://dev.modern.ie/tools/vms/](http://dev.modern.ie/tools/vms/)
 
 #### Visual Studio
 
-Visual Studio Community 2013 or 2015
+Visual Studio Community
 
-[https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx). If installing Visual Studio 2015 then select the option to install the GitHub extension for Visual Studio.
+[https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx). When installing Visual Studio 2015 or above select the option to install the GitHub extension for Visual Studio.
 
-#### MariaDB Server & MySQL for Visual Studio
+#### MySQL Community Server & MySQL for Visual Studio
 
-Previously the MySQL Installer was used to provide an easy to use, wizard-based installation for all MySQL software on Windows. This included MySQL Server, MySQL for Visual Studio and also the recommended MySQL Workbench. When installing we chose the Developer Default option.
+The MySQL Installer provides an easy to use, wizard-based installation for all MySQL software on Windows. This included MySQL Server, MySQL for Visual Studio and also MySQL Workbench. When installing we chose the Developer Default option.
 
 [http://dev.mysql.com/downloads/windows/](http://dev.mysql.com/downloads/windows/)
 
 e.g. mysql-installer-web-community-5.6.25.0.msi
 
-> Update: Climsoft 4 is now using MariaDB to benefit from the new implementation of ROLES. Download MariaDB [here](https://downloads.mariadb.org/). We still use MySQL for Visual Studio to connect to MariaDB.
+> Update: It is also possible to use MariaDB in place of MySQL, and to continue to use MySQL for Visual Studio to connect to MariaDB.
 
-> Note: If MySQL for Visual Studio is not available in the MySQL installer then this should be downloaded
-> and installed seperately from the same web site.
+> Note: MySQL for Visual Studio is currently not installed and managed using Visual Studio's NuGet package manager, instead the required `MySql.Data.dll` file has been manually included in the project's resources.
 
 ### Installing recommended tools
 
 #### R
 
-The R programming language is used by CLIMSOFT 4.3+ to create some products at run time.  CLIMSOFT will automatically find the R software if it is installed to the default location.
+The R programming language is used by CLIMSOFT 4.1+ to create some products at run time.  CLIMSOFT will automatically find the R software if it is installed to the default location.
 
 [http://cran.rstudio.com/](http://cran.rstudio.com/)
 
@@ -100,7 +104,7 @@ or in RStudio by navigating to Tools > Install Packages ...
 
 #### R.Net Community 1.6
 
-R.Net Community is part of the CLIMSOFT 4 visual studio project and therefore should be retrieved automatically by the NuGet package manager is necessary. If you need to install R.Net manually, the open the CLIMSOFT 4 project in Visual Studio and navigate to Tools > NuGet Package Manager > Manage NuGet Packages for Solution.
+R.Net Community is part of the CLIMSOFT 4 visual studio project and therefore should be retrieved automatically by the NuGet package manager as necessary. If you need to install R.Net manually, the open the CLIMSOFT 4 project in Visual Studio and navigate to Tools > NuGet Package Manager > Manage NuGet Packages for Solution.
 
 > Note: The R.Net package also installs a dependancy (Dynamic Interop)
 
@@ -148,7 +152,7 @@ The core developers are currenly using either GitHub Desktop or the GitHub exten
 
 [https://windows.github.com/](https://windows.github.com/) or [https://visualstudio.github.com/](https://visualstudio.github.com/)
 
-> Note: GitHub extension for Visual Studio is an option when installing Visual Studio 2015. If the download above
+> Note: GitHub extension for Visual Studio is an option when installing Visual Studio 2015+. If the download above
 > does not install the software successfully then it can be installed from within Visual Studio 2015 by selecting
 > Tools - Extensions and Updates - Online.  You may need to restart VS after installing.
 
@@ -158,6 +162,6 @@ The following steps will be automated by the future CLIMSOFT install process.  H
 
 ### Setup CLIMSOFT database
 
-Currently the CLIMSOFT 4 software does not create a corresponding CLIMSOFT database. Follow the instructions at [https://github.com/opencdms/Climsoft/tree/master/Climsoft_V4_dbase](https://github.com/opencdms/Climsoft/tree/master/Climsoft_V4_dbase)
+Currently the CLIMSOFT 4 software does not create a corresponding CLIMSOFT database (but this is created if to run the Climsoft installer). Follow the instructions at [https://github.com/opencdms/Climsoft/tree/master/Climsoft_V4_dbase](https://github.com/opencdms/Climsoft/tree/master/Climsoft_V4_dbase)
 
 In addition a minimal set of sample data is provided for testing forms and products. To import the sample data follow the instructions at [https://github.com/opencdms/Climsoft/tree/master/Climsoft_V4_dbase/climsoft_v4_sample_data](https://github.com/opencdms/Climsoft/tree/master/Climsoft_V4_dbase/climsoft_v4_sample_data)
