@@ -1,0 +1,1 @@
+![Flow diagram showing the process for managing development progress](https://github.com/opencdms/wiki_docs/blob/master/2_Development_progress.png?raw=true)
