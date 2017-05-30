@@ -2,10 +2,11 @@
 
 ### Summary
 
-The installer for Visual Studio 2017 requires us to perform an extra step to install the components that we need.
+The installer for Visual Studio 2017 requires us to perform an extra step during setup to install the components that we need, when you reach the screen below, **make sure you select `.NET desktop development`** (in the box in the top right).
+
+---
 
 ![Installer screen asking which workloads to install](https://github.com/opencdms/climsoft.org/blob/master/wiki/vs_2017_installer_workloads.png?raw=true)
-**Make sure you select `.NET desktop development` (top right)**
 
 ### Full guide
 
@@ -19,7 +20,7 @@ If the installer prompts you to install the .NET Framework, then follow the link
 
 ![.NET 4.6 of higher required](https://github.com/opencdms/climsoft.org/blob/master/wiki/vs_2017_dotnet_required.png?raw=true)
 
-The second link you need is circled in red below.
+The second link you need to follow is circled in red in the image below.
 
 ![Link to download for installing .NET](https://github.com/opencdms/climsoft.org/blob/master/wiki/vs_2017_dotnet_required2.png?raw=true)
 
