@@ -4,7 +4,7 @@ The installer for Visual Studio 2017 requires us to perform an extra step to ins
 
 ![Installer screen asking which workloads to install](https://github.com/opencdms/climsoft.org/blob/master/wiki/vs_2017_installer_workloads.png?raw=true)
 
-**NOTE:** This guide also contains [instructions for installing the Visual Studio GitHub extension](), you'll need to do this each time you install a new version of Visual Studio.
+**NOTE:** This guide also contains [instructions for installing the Visual Studio GitHub extension](#github-extension), you'll need to do this each time you install a new version of Visual Studio.
 
 ### Full guide
 
