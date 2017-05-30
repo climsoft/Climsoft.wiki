@@ -1,1 +1,1 @@
-![Flow diagram showing the software release process](https://github.com/opencdms/wiki_docs/blob/master/2_Software_Release.png?raw=true)
+![Flow diagram showing the software release process](https://github.com/opencdms/wiki_docs/blob/master/3_Software_Release.png?raw=true)
