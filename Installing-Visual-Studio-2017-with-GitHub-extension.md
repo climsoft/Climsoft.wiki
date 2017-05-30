@@ -30,13 +30,7 @@ The installer requires the computer to restart before the setup is complete. Onc
 
 #### GitHub extension
 
-Navigate to the `Tools` menu and select `Extensions and Updates...`.
-
-The Extensions and Updates window initially shows the extensions that you *already* have installed.  Make sure you click `Online` to search for online extensions (shown in red below), you can then search for `github` using the search box at the top right (shown in green).
-
-![Finding online extensions](https://github.com/opencdms/climsoft.org/blob/master/wiki/vs_2017_github_extension2.png?raw=true)
-
-Click download. You will have to restart Visual Studio before the extension will be installed and made available.
+The easiest way to install the GitHub extension is to click the download link at https://visualstudio.github.com/
 
 #### Uninstalling old versions
 
