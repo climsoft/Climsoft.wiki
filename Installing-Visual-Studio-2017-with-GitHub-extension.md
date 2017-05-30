@@ -1,4 +1,4 @@
-**NOTE:** This guide also contains [instructions for installing the Visual Studio GitHub extension](#github-extension), you'll need to do this each time you install a new version of Visual Studio.
+**NOTE:** This guide also contains instructions for [installing the Visual Studio GitHub extension](#github-extension), you'll need to do this each time you install a new version of Visual Studio.
 
 ### Summary
 
