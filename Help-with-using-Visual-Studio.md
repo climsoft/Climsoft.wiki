@@ -7,3 +7,13 @@ To change this, go to `Tools` > `Options` > `Environment` > `Keyboard`, search f
 ![Undo](https://raw.githubusercontent.com/opencdms/climsoft.org/master/wiki/visual_studio_help/keyboard_undo.png)
 
 ![Redo](https://raw.githubusercontent.com/opencdms/climsoft.org/master/wiki/visual_studio_help/keyboard_redo.png)
+
+## Navigation bar
+
+Visual Studio includes a useful navigation bar that is not always enabled by default (the bar is circled in red below):
+
+![Navigation bar](https://raw.githubusercontent.com/opencdms/climsoft.org/master/wiki/visual_studio_help/navigation_bar.png)
+
+To switch on the navigation bar, go to `Tools` > `Options` > `Text Editor` > `Basic` > `General` ... and then tick the box for `Navigation bar` as shown in red below.
+
+![Switching on the navigation bar](https://raw.githubusercontent.com/opencdms/climsoft.org/master/wiki/visual_studio_help/navigation_bar_option.png)
