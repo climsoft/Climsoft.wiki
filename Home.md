@@ -6,5 +6,6 @@
 * Version 4.x [Roadmap](/opencdms/Climsoft/wiki/Climsoft-Roadmap)
 * [Developer's Guide](/opencdms/Climsoft/wiki/Developer's-Guide)
   * [Installing Visual Studio 2017 with GitHub extension](https://github.com/opencdms/Climsoft/wiki/Installing-Visual-Studio-2017-with-GitHub-extension)
+  * [Help setting up Visual Studio](https://github.com/opencdms/Climsoft/wiki/Help-with-using-Visual-Studio)
   * [Removing old git repositories](https://github.com/opencdms/Climsoft/wiki/Removing-old-git-repositories)
 
