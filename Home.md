@@ -9,3 +9,6 @@
   * [Help setting up Visual Studio](https://github.com/opencdms/Climsoft/wiki/Help-setting-up-Visual-Studio)
   * [Removing old git repositories](https://github.com/opencdms/Climsoft/wiki/Removing-old-git-repositories)
 
+#### Useful links:
+
+* WMO [Climate Database Management System Specifications](http://www.wmo.int/pages/prog/wcp/wcasp/RA-I/documents/reference_materials/climate_data_monitoring/CDMS/wmo_1131_en.pdf)
