@@ -65,6 +65,10 @@ e.g. mysql-installer-web-community-5.6.25.0.msi
 
 > Note: Both the 32-bit (x86) and 64-bit (x64) versions of MySQL Server appear to need the 32-bit (x86) version of [Visual C++ Redistributable Packages for Visual Studio 2013](https://www.microsoft.com/en-gb/download/details.aspx?id=40784).
 
+> Note: If MySQL for Visual Studio will not install through MySQL Installer (because it cannot detect your copy of Visual Studio) try [installing it separately](https://dev.mysql.com/downloads/windows/visualstudio/).
+
+> Note: If the installion for MySQL server hangs at "Starting MySQL as a service" then try the solution [here](https://stackoverflow.com/a/29243268/1624894).
+
 > Update: It is also possible to use MariaDB in place of MySQL, and to continue to use MySQL for Visual Studio to connect to MariaDB.
 
 > Note: MySQL for Visual Studio is currently not installed and managed using Visual Studio's NuGet package manager, instead the required `MySql.Data.dll` file has been manually included in the project's resources.
