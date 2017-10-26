@@ -67,7 +67,7 @@ e.g. mysql-installer-web-community-5.6.25.0.msi
 
 > Note: If MySQL for Visual Studio will not install through MySQL Installer (because it cannot detect your copy of Visual Studio) try [installing it separately](https://dev.mysql.com/downloads/windows/visualstudio/).
 
-> Note: If the installion for MySQL server hangs at "Starting MySQL as a service" then try the solution [here](https://stackoverflow.com/a/29243268/1624894). If there are still problems check the logs (note that your `ProgramData` folder may be hidden by default). If necessary, uninstall and try again with a [previous version of the installer](https://dev.mysql.com/downloads/windows/installer/5.6.html).
+> Note: If the installion for MySQL server hangs at "Starting MySQL as a service" then try the solution [here](https://stackoverflow.com/a/29243268/1624894). If there are still problems check the logs (note that your `ProgramData` folder may be hidden by default). If necessary, uninstall and try again with a previous version of the installer, [e.g. 5.6](https://dev.mysql.com/downloads/windows/installer/5.6.html).
 
 > Update: It is also possible to use MariaDB in place of MySQL, and to continue to use MySQL for Visual Studio to connect to MariaDB.
 
