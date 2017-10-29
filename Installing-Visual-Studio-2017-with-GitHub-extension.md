@@ -2,7 +2,7 @@
 
 ### Summary
 
-The installer for Visual Studio 2017 requires us to perform an extra step during setup to install the components that we need, when you reach the screen below, **make sure you select `.NET desktop development`** (in the box in the top right).
+The installer for Visual Studio 2017 requires us to perform an extra step during setup to install the components that we need, when you reach the screen below, **make sure you select `.NET desktop development`** (in the box in the top right). If you miss this step, you can add it later as an extra [workload](https://docs.microsoft.com/en-us/visualstudio/install/modify-visual-studio#modify-workloads)
 
 ---
 
