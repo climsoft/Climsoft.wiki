@@ -8,4 +8,4 @@
 7. Finally, click the **Publish release** (green button) to publish the software.
 
 
-See also: [Releases](https://github.com/opencdms/Climsoft/releases)
+See also: [Releases](https://github.com/opencdms/Climsoft/releases),[User Feedback Stages](https://github.com/opencdms/Climsoft/wiki/User-Feedback-Stages)
