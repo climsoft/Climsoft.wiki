@@ -6,3 +6,6 @@
 5. Select where there is an option to **Attach binaries** to upload the installer;
 6. The checkbox **This is a pre-release** should only be selected if the version is considered a "beta" version (or "release candidate").
 7. Finally, click the **Publish release** (green button) to publish the software.
+
+
+See also: [Releases](https://github.com/opencdms/Climsoft/releases)
