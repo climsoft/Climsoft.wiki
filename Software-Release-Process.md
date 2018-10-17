@@ -1,1 +1,1 @@
-![Flow diagram showing the software release process](https://github.com/opencdms/climsoft.org/blob/master/wiki/3_Software_release.png?raw=true)
+ 
