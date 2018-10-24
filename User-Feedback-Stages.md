@@ -1,5 +1,7 @@
-<h3>This diagram illustrates the stages users will follow to give their feedback on Climsoft </h3>
+<h5>This diagram illustrates stages users will follow to share with us any feedback for technical support or suggesting further improvement of Climsoft software</h5>
+
 ![Flow diagram showing User Feedback Stages](https://github.com/opencdms/climsoft.org/blob/master/wiki/User_Feedback_Stages.png?raw=true)
+
 
 See also:[GitHub Issue tracking](https://github.com/opencdms/Climsoft/wiki/Open-Source-Contributions)
 and [Improving the contributions diagram](https://github.com/opencdms/Climsoft/wiki/Updating-the-contributions-flow-diagram)
