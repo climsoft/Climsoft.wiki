@@ -5,3 +5,5 @@
 
 See also:[GitHub Issue tracking](https://github.com/opencdms/Climsoft/wiki/Open-Source-Contributions)
 and [Improving the contributions diagram](https://github.com/opencdms/Climsoft/wiki/Updating-the-contributions-flow-diagram)
+
+It is strongly recommended that at least one person in each organisation where Climsoft is being used should sign up to Github so that you can contribute by raising issues, commenting on issues and checking that the solutions to issues meet your needs.
