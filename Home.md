@@ -8,7 +8,7 @@
   * [Installing Visual Studio 2017 with GitHub extension](https://github.com/opencdms/Climsoft/wiki/Installing-Visual-Studio-2017-with-GitHub-extension)
   * [Help setting up Visual Studio](https://github.com/opencdms/Climsoft/wiki/Help-setting-up-Visual-Studio)
   * [Removing old git repositories](https://github.com/opencdms/Climsoft/wiki/Removing-old-git-repositories)
-
+  * ["Code smells"](https://github.com/opencdms/Climsoft/wiki/Code-smells)
 #### Useful links:
 
 * WMO [Climate Database Management System Specifications](http://www.wmo.int/pages/prog/wcp/wcasp/RA-I/documents/reference_materials/climate_data_monitoring/CDMS/wmo_1131_en.pdf)
