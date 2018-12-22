@@ -2,7 +2,7 @@
 
 * [Ways to contribute](https://github.com/opencdms/Climsoft/wiki/Contributing)
 * Version 4.x [Roadmap](/opencdms/Climsoft/wiki/Climsoft-Roadmap)
-* [Technical advisory group](/opencdms/Climsoft/wiki/tag)
+* [Technical advisory group](/opencdms/Climsoft/wiki/Climsoft-Technical-Advisory-Group-(TAG))
 
 ---
 
