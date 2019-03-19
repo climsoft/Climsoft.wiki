@@ -1,3 +1,5 @@
+*Day one summary*
+
 The workshop kicked off at nine o’clock with the introduction of the participants which included people from AMI, IDEMS, WMO and Manor house (Host organisation)
 We then had a discussion on the objectives and the outcomes of the workshop. During this session Marcellin mentioned that the work is funded by UK Met office 
 It was suggested that, it would be great if Manor House (the host organisation) could have a weather station and join the network of volunteer stations for KMD. 
