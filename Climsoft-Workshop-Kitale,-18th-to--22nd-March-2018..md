@@ -1,7 +1,7 @@
 ## Day one summary
 
 The workshop kicked off at nine o’clock with the introduction of the participants which included people from AMI, IDEMS, WMO and Manor house (Host organisation)
-We then had a discussion on the objectives and the outcomes of the workshop. During this session Marcellin mentioned that the work is funded by UK Met office. 
+We then had a discussion on the objectives and the outcomes of the workshop. During this session Marcellin mentioned that the work is funded by UK Met Office. 
 
 It was suggested that, it would be great if Manor House (the host organisation) could have a weather station and join the network of volunteer stations for KMD. 
 Samuel, mentioned that this meeting had been long overdue and its great that we were all together to discuss the challenges and how to get ahead with development of Climsoft. He mentioned also it was important to have a user centred system that meets user need and also meets the WMO standards/specification. 
@@ -14,14 +14,14 @@ During the presentation there was discussions on the need for Climsfot by Africa
 3.It’s also scalable since it can be installed in observatory station. 
 
 There was also a small discussion on how R-Instat and Climsoft link up together to complement each other. 
-We then had Samuel Machua’s presentation on the latest Climsoft version 4 installations. He outlined the Countries that had it installed which include: 
+We then had Samuel Machua’s presentation on the latest Climsoft version 4 installations. He outlined the Countries that had it installed which include:
+1. Rwanda 
+2. Kenya 
+3. Lesotho
+4. Uganda 
+5. St Vincent and Grenadines and
+6. Seychelles 
 
-1.Rwanda 
-2.Kenya 
-3.Lesotho
-4.Uganda 
-5.St Vincent and Grenadines and
-6.Seychelles 
 During his presentation he outlined the successes and challenges encountered in each Country. He also made it clear that upgrading climsoft from v3.x to v4.x was now made easy since a small set up could be used to upgrade the interface of Climsoft version 4 and this can be shared via email or drop box to users for regular upgrades. 
 
 Out of his presentation, there was a task :- Changing forms on real time due to needs for different regions, the new form for Caribbean and Kenya agromet.  A way to assign urgent tasks by Samuel to developers would be useful to get these kind of new forms done quickly. 
