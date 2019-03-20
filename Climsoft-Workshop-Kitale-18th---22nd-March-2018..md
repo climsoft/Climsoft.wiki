@@ -58,7 +58,7 @@ The tasks that came up from the discussions from the first day were
 13.	Setting up a network testing environment 
 
 
-## Day two
+## Day two Summary
 
 The previous reports of the meetings were to be shared on Github so that Climsoft users and those interested  can check out for any updates  
 Ian gave a presentation focusing on the github’s  projects board feature, which gives view of whats happening with every developer on a  project .The feature allows the project contributors to give themselves timelines on a task and view its progress until its ready for review 
