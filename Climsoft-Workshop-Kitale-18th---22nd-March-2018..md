@@ -58,6 +58,28 @@ The tasks that came up from the discussions from the first day were
 13.	Setting up a network testing environment 
 
 
+## Day two
+
+The previous reports of the meetings were to be shared on Github so that Climsoft users and those interested  can check out for any updates  
+Ian gave a presentation focusing on the github’s  projects board feature, which gives view of whats happening with every developer on a  project .The feature allows the project contributors to give themselves timelines on a task and view its progress until its ready for review 
+ We split into two groups. One group discussing on Data modelling Issues. The other had to discuss on possible ways for accommodating portugese and French translation on the data entry form labels and make minor changes on their sizes.
+The team that was to make designer changes on dialogues did the following:
+1 ) On all forms ,except metadata forms which had a bugs, labels were placed on top of combo boxes to prevent them from overlapping  into the combo boxes
+2) Some user controls had to be newly aligned to give room for the lengthy English to portugese/French translated labels. However, there were some miss alignment in English labels to attain alignment for portugese/French translated labels
+It was suggested that for checkboxes some long translations could be split into two lines
+From the team on Data modelling issues ,it was agreed that:
+1) No significant changes are to be made on Climsoft version four so that user don’t change the data model
+2)From version four to version five,there would be changes in the data model
+3)For quality control,history for each entry, and the operator who perfomed the change was to be recorded for future reference.
+4)The would be a single observation table in later Climsoft versions
+5)In version five of Climsoft,users will be required to import data from Climsoft version four and there would be repeated entry in the observation table
+6)In version five there would be a working web application limited to data entry only but in version six web applications  would retire the desktop Cimsoft version while RInstat will be installed on the server to generate products
+Finally  it was suggested that all the  raised issues were to be put on github and some time set aside so that the team can work on the forms before the end of the week.
+
+
+
+
+
 
 
 
