@@ -3,7 +3,7 @@
 * [Ways to contribute](https://github.com/opencdms/Climsoft/wiki/Contributing)
 * Version 4.x [Roadmap](/opencdms/Climsoft/wiki/Climsoft-Roadmap)
 * [Technical advisory group](/opencdms/Climsoft/wiki/Climsoft-Technical-Advisory-Group-(TAG))
-// [Climsoft Developers Workshop, Kitale, 18th to 22nd March 2018](https://github.com/opencdms/Climsoft/wiki/Climsoft-Workshop-Kitale-18th---22nd-March-2018)
++ ##[Climsoft Developers Workshop, Kitale, 18th to 22nd March 2018](https://github.com/opencdms/Climsoft/wiki/Climsoft-Workshop-Kitale-18th---22nd-March-2018)
 
 
 
