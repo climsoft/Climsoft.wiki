@@ -15,6 +15,7 @@ During the presentation there was discussions on the need for Climsfot by Africa
 
 There was also a small discussion on how R-Instat and Climsoft link up together to complement each other. 
 We then had Samuel Machua’s presentation on the latest Climsoft version 4 installations. He outlined the Countries that had it installed which include: 
+
 1.Rwanda 
 2.Kenya 
 3.Lesotho
