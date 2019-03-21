@@ -9,9 +9,9 @@ Marcellin then made a presentation on background of Climsoft. This included the 
  
 During the presentation there was discussions on the need for Climsfot by African Countries National Meteorological and Hydrological Services(NMHSs). This indicated that due to the following features/reasons about Climsoft, a number of Countries would like to install Climsoft version4.
  
-1.It is free and open source and sustainable,hence very economical;
-2.It uses simple tools that the NMHSs don’t need to do an overhaul of what they currently have; 
-3.It’s also scalable since it can be installed in observatory station. 
+1. It is free and open source and sustainable,hence very economical;
+2. It uses simple tools that the NMHSs don’t need to do an overhaul of what they currently have; 
+3. It’s also scalable since it can be installed in observatory station. 
 
 There was also a small discussion on how R-Instat and Climsoft link up together to complement each other. 
 We then had Samuel Machua’s presentation on the latest Climsoft version 4 installations. He outlined the Countries that had it installed which include:
