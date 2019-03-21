@@ -27,6 +27,7 @@ During his presentation he outlined the successes and challenges encountered in 
 Out of his presentation, there was a task :- Changing forms on real time due to needs for different regions, the new form for Caribbean and Kenya agromet.  A way to assign urgent tasks by Samuel to developers would be useful to get these kind of new forms done quickly. 
 
 Presentation 3
+
 Samuel Kamau then had a presentation on Data operations at KMD using Climsoft. He mentioned that Version 4 was not fully operational here, because they are still using v3.x for data entry and verifiction. 
 He also highlighted the types of products they produce currently using Climsoft and also some desired products.e.g: Gridded data. 
 
