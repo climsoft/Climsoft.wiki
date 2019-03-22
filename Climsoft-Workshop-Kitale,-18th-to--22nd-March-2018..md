@@ -179,6 +179,41 @@ The following issues were agreed upon during the afternoon session:
 •	Everyone would take time to think through ways to update key controls on the data entry forms efficiently and effectively. This would then prompt further discussions.
 
 
+## DAY 5 SUMMARIES
+We received recap from the previous day from Yvonne.
+After this, a discussion began around the issue of editing the key controls on the Data Entry forms. A number of potential solutions were raised including leaving the forms to work as they are and come up with a way of making edits at data entry level easier without introducing complexity or potential errors.
+An addition to this was to have a background color change on key controls until values are entered into the Value Flag Period controls. Implementation of this is to be done and reviewed.
+Samuel also raised a few issues the AMI team should be keen on when creating the Agromet forms using the custom controls. He emphasized the tab order should be vertical.
+He also had other specifications to the Caribbean form which he will share with the team later on in the day.
+
+CLIMSOFT ROAD MAP
+Ian took the team through the Climsoft 5 Year Road Map
+The Road Map was reviewed and various changes were made to it. A number of issues stood out during the discussion with some of them being:
+1.	The terms to be used in the Road Map during the meeting in May. This was to ensure that everything in the Road Map is in line with the WMO Open CDMS Specifications and also to properly communicate the plan.
+2.	Strengths of having multiple databases being supported by the software were highlighted
+3.	Other discussions were around clarification on the Climsoft App and what it would entail.
+Ian then gave a brief description on the various stages of the Road Map with regard to the versions. Ian will avail the revised Road Map after making the proposed changes (in the following week).
+Ian then shared with the team what the May meeting will entail. This requires clarification from Steve.
+
+DISCUSSION ON THE NEW DATA ENTRY FORMS
+Samuel shared the script for the latest data model with the team. He took the AMI team through the specifications for the Caribbean and Agromet forms;
+Issues that arose;
+1.	Validation of the controls (how and when it should be done)
+2.	Minimizing Pop-ups
+3.	Functionality of Clear and addition of the Cancel button.
+4.	Flags should be read only and heading included.
+5.	Agromet Forms specifications.
+
+
+
+Project Board and Milestones
+Ian led the team on going through the GitHub Project Board and Milestones
+He created a Project called March Sprint where a few issues were added. The AMI team was tasked with creating issues on GitHub relating to the respective tasks they have.
+It was agreed that specifications on tasks should be made to effectively assist in implementing the tasks.
+The workshop was concluded with every member of the team and the Manor House representatives sharing their experiences of the workshop.
+
+
+
 
 
 
