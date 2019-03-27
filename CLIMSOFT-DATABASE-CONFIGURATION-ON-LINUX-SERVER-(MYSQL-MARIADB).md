@@ -58,7 +58,7 @@ If the system is up and running, you will see a screen similar to the one below:
 - Next you'll be asked if you want to change the root password. Since we just created the password when we installed Mariadb, we can safely skip this. Hit ENTER to continue without updating the password.
 - The rest of the prompts can be answered yes. You will be asked about removing the anonymous Mariadb user, disallowing remote root login, removing the test database, and reloading privilege tables to ensure the previous changes take effect properly. These are all a good idea. Type Y and hit ENTER for each.
 
-**Step 3. Open mariadb connection: **
+**Step 3. Open mariadb connection:**
 
  .# mysql -u root –p
 - Run the climsoft database script in mysql environement to create both Climsoft operation and test database as follow:  
@@ -68,7 +68,7 @@ Grant the global privileges (%) to the user to allow this user to be able to log
 Mariadb> GRANT ALL PRIVILEGES ON *.* TO '[user-name]'@'%' IDENTIFIED BY '[new-password]';
 Mariadb> FLUSH PRIVILEGES;
 
-**Step 4. Allow Remote Access Login into the Linux Server **
+**Step 4. Allow Remote Access Login into the Linux Server**
 
 To enable Remote access users from clients PC (running windows and having Climsoft installed), follow the step below to edit the Linux server network configuration file (see below example for the case of Ubuntu):
 - Change the network configuration file as follow: Login with root or sudo privileges;
