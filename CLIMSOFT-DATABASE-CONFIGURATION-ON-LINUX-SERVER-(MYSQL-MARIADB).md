@@ -15,6 +15,7 @@ MySQL should now be installed and running. To check if mysql is now up and runni
 If the system is up and running, you will see a screen similar to the one below:
 
 **Step 2. Secure mysql (create the password for mysql root user) by using the following command and instructions below:**
+
 .# mysql_secure_installation
 - This will ask you for the MySQL root password that you set during installation. Type it in and press ENTER. Now you'll answer a series of yes or no prompts. Let's go through them:
 - Next you'll be asked if you want to change the root password. Since we just created the password when we installed MySQL, we can safely skip this. Hit ENTER to continue without updating the password.
@@ -53,6 +54,7 @@ Mariadb-server should now be installed and running. To check if mysql is now up 
 If the system is up and running, you will see a screen similar to the one below:
 
 **Step 2. Secure mariadb (create the password for mariadb root user) by using the following command and instructions below:**
+
 .# mysql_secure_installation
 - This will ask you for the Mariadb root password that you set during installation. Type it in and press ENTER. Now you'll answer a series of yes or no prompts. Let's go through them:
 - Next you'll be asked if you want to change the root password. Since we just created the password when we installed Mariadb, we can safely skip this. Hit ENTER to continue without updating the password.
