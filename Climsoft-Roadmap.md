@@ -1,3 +1,8 @@
+---
+**NOTE: this version of the Climsoft roadmap was created in January 2017. A new version will be available by April 2019**
+
+---
+
 # Future releases
 * 4.0 - Climsoft Core release (by Samuel) - ***Friday 10th February***
 * 4.1 - Service pack release (includes VB code that did not make it into 4.0)
