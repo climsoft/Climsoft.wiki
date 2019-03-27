@@ -57,7 +57,7 @@ To enable Remote access users from clients PC (running windows and having Climso
 - The rest of the prompts can be answered yes. You will be asked about removing the anonymous Mariadb user, disallowing remote root login, removing the test database, and reloading privilege tables to ensure the previous changes take effect properly. These are all a good idea. Type Y and hit ENTER for each.
 
 **Step 3. Open mariadb connection:**
-
+ <br>
  <br># mysql -u root –p
 - Run the climsoft database script in mysql environement to create both Climsoft operation and test database as follow:  
 mariadb> source /path (e.g.: source /home/wmo/Dowloads/mariadb_climsoft_db_v4_all)
