@@ -45,10 +45,9 @@ To enable Remote access users from clients PC (running windows and having Climso
 <h3> Case 2: Mariadb - Server </h3>
 
 **Step 1. Install mariadb-server by using the following command:**<br>
-<br># apt update
-<br>#apt install mariadb-server. Mariadb-server should now be installed and running. To check if mysql is now up and running, use the command:
-<br># systemctl status mariadb
-If the system is up and running, you will see a screen similar to the one below:
+<br>1. # apt update
+<br>2. #apt install mariadb-server. Mariadb-server should now be installed and running. To check if mysql is now up and running, use the command:
+<br>3. # systemctl status mariadb. If the system is up and running, you will see a screen similar to the one below:
 
 **Step 2. Secure mariadb (create the password for mariadb root user) by using the following command and instructions below:**
 
