@@ -72,7 +72,7 @@ Mariadb> FLUSH PRIVILEGES;
 
 To enable Remote access users from clients PC (running windows and having Climsoft installed), follow the step below to edit the Linux server network configuration file (see below example for the case of Ubuntu):
 - Change the network configuration file as follow: Login with root or sudo privileges;
-Vi /etc/mysql/mariadb.conf.d/50-server.cnf (and edit the file as follow: Comment the default IP address and add the static IP address of the server. 
+<br> Vi /etc/mysql/mariadb.conf.d/50-server.cnf (and edit the file as follow: Comment the default IP address and add the static IP address of the server. 
 E.g.: # bind-address = 127.0.0.1 and add a line of bind-address to the server IP address. i.e.: bind-address = 192.168.1.100
 - Save and quit editing mode
 
