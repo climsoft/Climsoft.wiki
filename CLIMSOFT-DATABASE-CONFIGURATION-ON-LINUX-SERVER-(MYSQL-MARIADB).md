@@ -8,9 +8,9 @@
 <h3> Case 1:  Mysql - Server</h3>
 
 **Step 1. Install mysql-server by using the following command:**
- 1.<li># apt update</>
- 2.#apt install mysql-server. MySQL should now be installed and running. To check if mysql is now up and running, use the command:
-3.# systemctl status mysql. If the system is up and running, you will see a screen similar to the one below:
+ * .# apt update
+*  .#apt install mysql-server. MySQL should now be installed and running. To check if mysql is now up and running, use the command:
+* .# systemctl status mysql. If the system is up and running, you will see a screen similar to the one below:
 
 **Step 2. Secure mysql (create the password for mysql root user) by using the following command and instructions below:**
 
