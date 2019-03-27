@@ -1,13 +1,15 @@
-#### Climsoft
+#### Climsoft project
 
 * [Ways to contribute](https://github.com/opencdms/Climsoft/wiki/Contributing)
-* Version 4.x [Roadmap](/opencdms/Climsoft/wiki/Climsoft-Roadmap)
 * [Technical advisory group](/opencdms/Climsoft/wiki/Climsoft-Technical-Advisory-Group-(TAG))
-* [Climsoft Developers Workshop, Kitale, 18th to 22nd March 2018](/opencdms/Climsoft/wiki/Climsoft-Workshop-Kitale,-18th-to--22nd-March-2018.)
-* [Climsoft Database Configuration on LINUX (MySQL  or MariaDB Server)](/opencdms/Climsoft/wiki/Climsoft-Database-Configuration-on-LINUX-(MySQL--or-MariaDB-Server))
+* Version 4.x [Roadmap](/opencdms/Climsoft/wiki/Climsoft-Roadmap)
 
+---
 
+#### Installing
 
+* To install the Climsoft desktop software visit [Climsoft releases](https://github.com/opencdms/Climsoft/releases)
+* If you are using a Linux server, see [Climsoft Database Configuration on LINUX (MySQL  or MariaDB Server)](/opencdms/Climsoft/wiki/Climsoft-Database-Configuration-on-LINUX-(MySQL--or-MariaDB-Server))
 
 ---
 
@@ -20,6 +22,8 @@
   * [Help setting up Visual Studio](https://github.com/opencdms/Climsoft/wiki/Help-setting-up-Visual-Studio)
   * [Removing old git repositories](https://github.com/opencdms/Climsoft/wiki/Removing-old-git-repositories)
   * ["Code smells"](https://github.com/opencdms/Climsoft/wiki/Code-smells)
+* Workshops
+  * [Climsoft Developers Workshop, Kitale, Kenya 18-22nd March 2019](/opencdms/Climsoft/wiki/Climsoft-Workshop-Kitale,-18th-to--22nd-March-2019.)
 
 ---
 
