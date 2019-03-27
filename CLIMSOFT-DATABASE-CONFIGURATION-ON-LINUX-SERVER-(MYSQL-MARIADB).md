@@ -5,7 +5,7 @@
 - Though the Linux Ubuntu was used to produce this guide, the same procedure is applied to other type of Linux Operating Systems.
 - MySQL is almost similar to Mariadb server.
 
-<h3> Case 1:  Mysql - Server,</h3>
+<h3> Case 1:  Mysql - Server</h3>
 
 **Step 1. Install mysql-server by using the following command:**
 1.# apt update
@@ -14,7 +14,7 @@ MySQL should now be installed and running. To check if mysql is now up and runni
 3.# systemctl status mysql  
 If the system is up and running, you will see a screen similar to the one below:
 
-**Step 2. Secure mysql (create the password for mysql root user) by using the following command and instructions bel**ow:
+**Step 2. Secure mysql (create the password for mysql root user) by using the following command and instructions below:**
 .# mysql_secure_installation
 - This will ask you for the MySQL root password that you set during installation. Type it in and press ENTER. Now you'll answer a series of yes or no prompts. Let's go through them:
 - Next you'll be asked if you want to change the root password. Since we just created the password when we installed MySQL, we can safely skip this. Hit ENTER to continue without updating the password.
@@ -31,13 +31,15 @@ mysql> source /path (e.g.: source /home/wmo/Dowloads/mariadb_climsoft_db_v4_all)
 Mysql> GRANT ALL PRIVILEGES ON *.* TO '[user-name]'@'%' IDENTIFIED BY '[new-password]';
 Mysql> FLUSH PRIVILEGES;
 
-**Step 5. Allow Remote Access Login into the Linux Server **
+**Step 5. Allow Remote Access Login into the Linux Serve**r 
+
 To enable Remote access users from clients PC (running windows and having Climsoft installed), follow the step below to edit the Linux server network configuration file (see below example for the case of Ubuntu):
 - The Network configuration file (msqld) path to edit with sudo or root privilege [case of mysql]: Vi /etc/mysql/mysql.conf.d/mysqld.cnf   
 - Comment the default bind-address = 127.0.0.1 in the configuration file shown in the path below (i.e. # bind-address = 127.0.0.1 and add a line of bind-address to the server IP address. (e.g.:  bind-address = 192.168.1.100).
 - Save the file and quit editing mode;
 
 **Step 6. Test Connection via any of the database administration tool**
+
 - Connect from the Client PC using any Database Administration tool (in my case, I have used HeidiSQL) to see if you can access remotely the server;
 - Login in Climsoft on the Client side by setting database connection to the server IP address, database and port number to test if the connection is well established. 
 
