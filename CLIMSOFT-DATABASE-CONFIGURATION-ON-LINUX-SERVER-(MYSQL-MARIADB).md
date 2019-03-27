@@ -1,10 +1,11 @@
-**Prerequisite:**
+<h3>Prerequisite:</h3>
+
 - The Linux server should be connected to the internet to be able to download and install required packages;
 - The installation of packages is done with the sudo or root privilege (In my case I have used the root user to install and configure);
 - Though the Linux Ubuntu was used to produce this guide, the same procedure is applied to other type of Linux Operating Systems.
 - MySQL is almost similar to Mariadb server.
 
-<h2> Case 1:  Mysql - Server,</h2>
+<h3> Case 1:  Mysql - Server,</h3>
 
 **Step 1. Install mysql-server by using the following command:**
 1.# apt update
@@ -14,13 +15,13 @@ MySQL should now be installed and running. To check if mysql is now up and runni
 If the system is up and running, you will see a screen similar to the one below:
 
 **Step 2. Secure mysql (create the password for mysql root user) by using the following command and instructions bel**ow:
-# mysql_secure_installation
+.# mysql_secure_installation
 - This will ask you for the MySQL root password that you set during installation. Type it in and press ENTER. Now you'll answer a series of yes or no prompts. Let's go through them:
 - Next you'll be asked if you want to change the root password. Since we just created the password when we installed MySQL, we can safely skip this. Hit ENTER to continue without updating the password.
 - The rest of the prompts can be answered yes. You will be asked about removing the anonymous MySQL user, disallowing remote root login, removing the test database, and reloading privilege tables to ensure the previous changes take effect properly. These are all a good idea. Type Y and hit ENTER for each.
 
 **Step 3. Open mysql connection:** 
-# mysql -u root –p
+.# mysql -u root –p
 - Run the climsoft database script in mysql environement to create both Climsoft operation and test database as follow:  
 mysql> source /path (e.g.: source /home/wmo/Dowloads/mariadb_climsoft_db_v4_all).
 
@@ -40,7 +41,7 @@ To enable Remote access users from clients PC (running windows and having Climso
 - Connect from the Client PC using any Database Administration tool (in my case, I have used HeidiSQL) to see if you can access remotely the server;
 - Login in Climsoft on the Client side by setting database connection to the server IP address, database and port number to test if the connection is well established. 
 
-<h2> Case 2: Mariadb - Server </h2>
+<h3> Case 2: Mariadb - Server </h3>
 
 **Step 1. Install mariadb-server by using the following command:**
 1.# apt update
@@ -50,14 +51,14 @@ Mariadb-server should now be installed and running. To check if mysql is now up 
 If the system is up and running, you will see a screen similar to the one below:
 
 **Step 2. Secure mariadb (create the password for mariadb root user) by using the following command and instructions below:**
-# mysql_secure_installation
+.# mysql_secure_installation
 - This will ask you for the Mariadb root password that you set during installation. Type it in and press ENTER. Now you'll answer a series of yes or no prompts. Let's go through them:
 - Next you'll be asked if you want to change the root password. Since we just created the password when we installed Mariadb, we can safely skip this. Hit ENTER to continue without updating the password.
 - The rest of the prompts can be answered yes. You will be asked about removing the anonymous Mariadb user, disallowing remote root login, removing the test database, and reloading privilege tables to ensure the previous changes take effect properly. These are all a good idea. Type Y and hit ENTER for each.
 
 **Step 3. Open mariadb connection: **
 
- # mysql -u root –p
+ .# mysql -u root –p
 - Run the climsoft database script in mysql environement to create both Climsoft operation and test database as follow:  
 mariadb> source /path (e.g.: source /home/wmo/Dowloads/mariadb_climsoft_db_v4_all)
 Step 4. Grant Global privilege to the user
