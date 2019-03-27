@@ -13,8 +13,8 @@
 3.# systemctl status mysql. If the system is up and running, you will see a screen similar to the one below:
 
 **Step 2. Secure mysql (create the password for mysql root user) by using the following command and instructions below:**
-
-.# mysql_secure_installation
+<br>
+# mysql_secure_installation
 - This will ask you for the MySQL root password that you set during installation. Type it in and press ENTER. Now you'll answer a series of yes or no prompts. Let's go through them:
 - Next you'll be asked if you want to change the root password. Since we just created the password when we installed MySQL, we can safely skip this. Hit ENTER to continue without updating the password.
 - The rest of the prompts can be answered yes. You will be asked about removing the anonymous MySQL user, disallowing remote root login, removing the test database, and reloading privilege tables to ensure the previous changes take effect properly. These are all a good idea. Type Y and hit ENTER for each.
