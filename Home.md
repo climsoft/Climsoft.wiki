@@ -4,7 +4,7 @@
 * Version 4.x [Roadmap](/opencdms/Climsoft/wiki/Climsoft-Roadmap)
 * [Technical advisory group](/opencdms/Climsoft/wiki/Climsoft-Technical-Advisory-Group-(TAG))
 * [Climsoft Developers Workshop, Kitale, 18th to 22nd March 2018](/opencdms/Climsoft/wiki/Climsoft-Workshop-Kitale,-18th-to--22nd-March-2018.)
-* [Climsoft Database Configuration on LINUX (MySQL  or MariaDB Server)](opencdms/Climsoft/wiki/Climsoft-Database-Configuration-on-LINUX-(MySQL--or-MariaDB-Server))
+* [Climsoft Database Configuration on LINUX (MySQL  or MariaDB Server)](/opencdms/Climsoft/wiki/Climsoft-Database-Configuration-on-LINUX-(MySQL--or-MariaDB-Server))
 
 
 
