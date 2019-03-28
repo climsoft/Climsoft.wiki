@@ -86,7 +86,7 @@ Finally,it was suggested that all the  raised issues were to be put on GitHub an
 
 ## Day three brief summary
 
-First Session by Samuel <br>
+First Session by Samuel on WMO CDMS Specifications <br>
  
 After the recap, Samuel Machua presented on Climate Data Management System Specifications. He explains how CDMS works:
 * Under this he mentioned on the Implementation of CDM’S to serve the users
@@ -102,20 +102,21 @@ These components were displayed in a graphic form and they includes;
 * Data delivery
 * Data management
 * CDMS governance
-* Data analysis
-All these components originate from climatic data. For all these components to work, there must be an IT structure.
-Climate Data<br>
+* Data analysis <br>
+All these components originate from climatic data. For all these components to work, there must be an IT structure.<br>
+Climate Data <br>
 This represents a wide range of time series climate data. It includes the following:
 * Global climate Observing System(GCOS)
 * Metadata on observation
 * Standard WMO products
 * Derived observations and gridded data
 * Output from the numerical models
-* Spatial and impact data
+* Spatial and impact data. <br>
 
 CDMS governance<br>
-The CDMS governance components refer to a consistent set of policies and governance processes needed to build a solid foundation for the establishment and management of climatic data and related services. These components includes; data policy and governance policy. Examples were given for each of them.
-Data Management
+The CDMS governance components refer to a consistent set of policies and governance processes needed to build a solid foundation for the establishment and management of climatic data and related services. These components includes; data policy and governance policy. Examples were given for each of them.<br>
+
+Data Management<br>
 Addresses the functionality required to manage climate data effectively and it includes; 
 * Data ingest and extraction
 * Data rescue
@@ -126,36 +127,35 @@ Addresses the functionality required to manage climate data effectively and it i
 Data delivery<br>
 Refers to the functionality required to deliver climate data and includes; data discovery for both climate and climate metadata, data delivery in WMO formats and data delivery based on open spatial standards.
 
-Data analysis
+Data analysis <br>
 This involves a wide variety of analytical techniques that are applied to climate data, for example; a series of techniques, including statistical, spatial and image analysis, homogenisation, numerical modelling analysis.
 
-Data presentation<br>
+Data presentation <br>
 Represent a diverse set of techniques used to communicate climate _ related information. These include; 
-* Written reports<br>
+* Written reports <br>
 * Time series climate data exploration via a graphical user interface with functionality such as; generating a broad variety of business intelligence reports, including tables, graphs, scatter plot, histograms and ensembles.
 * Multimedia exploration of data via, for example, podcast, videos or photographs.
-* Allowing the download of viewed data via the graphical user interface.
+* Allowing the download of viewed data via the graphical user interface.<br>
 
 IT Infrastructure<br>
 It represents the functionalities required to support support a CDMS.
-After going through the major components of the CDMS, We looked at the over view of CDMS functional components. Examples on how Climsoft meet the CDMS specifications were demonstrated. This was done using form synoptic where data is transmitted after every 3hours.
+After going through the major components of the CDMS, We looked at the over view of CDMS functional components. Examples on how Climsoft meet the CDMS specifications were demonstrated. This was done using form synoptic where data is transmitted after every 3 hours.<br>
 
 Component Classification scheme<br>
-This scheme is used in detailed exploration of CDMS components to indicate whether functionality is required, recommended, or optional. These three are identified using three different colours namely; Yellow for required, Green for recommended and Gray for optional. This classification can be used to assist NMHSs in determining what functionality they are able to implement.
+This scheme is used in detailed exploration of CDMS components to indicate whether functionality is required, recommended, or optional. These three are identified using three different colours namely; Yellow for required, Green for recommended and Gray for optional. This classification can be used to assist NMHSs in determining what functionality they are able to implement.<br>
 
 WMO standard products<br>
-This includes; routine messages, climatology standard normals, CLIMAT, World weather records and Aeronautical.
+This includes; routine messages, climatology standard normals, CLIMAT, World weather records and Aeronautical.<br>
 
 Data Ingestion<br>
 This includes; WMO messages, Vector, Roster array, other formats, Status log.
-We then looked at some of the skills required in the implementation of a CDMS.
+We then looked at some of the skills required in the implementation of a CDMS.<br>
 
-Second Session by Ian
-We discussed on how to remove multilingual app tool kit and creating our own resource file containing all the translations.  The decision would be made on which column will be in the resource file. This issue was added as #200 on gitHub.                 
+Second Session by Ian <br>
+We discussed on how to remove multilingual app tool kit and creating our own resource file containing all the translations.  The decision would be made on which column will be in the resource file. This issue was added as #200 on gitHub.<br>                 
 
-Third Session
-In this session, we divided ourselves into two groups whereby the first group was working on key entry forms i.e moving the controls from the forms to the user control. While the second group was working on adding the Climsoft related issues on github.
-We also had an optional farm tour to one of the Manor house founders later in the evening. 
+Third Session<br>
+In this session, we divided ourselves into two groups whereby the first group was working on key entry forms i.e moving the controls from the forms to the user control. While the second group was working on adding the Climsoft related issues on github. We also had an optional farm tour to one of the Manor house founders later in the evening. 
 
 ## Day Four (Thursday – 21/3/2019)
 Morning Session
