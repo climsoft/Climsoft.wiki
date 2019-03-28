@@ -80,7 +80,7 @@ On the other hand,the team to improve on Climsoft Data model agreed that:<br>
 2) From version 4 to version 5,there would be changes in the data model;<br>
 3)For quality control,history for each entry, and the operator who performed the change will be recorded for future reference;<br>
 4) Later Climsoft Versions will  have a single observation table instead of observation initial and observation final;<br>
-5) In Climsoft version 5 users will be required to import data from Climsoft version 4 and there would be repeated entry in the observation table;<br> and 
+5) In Climsoft version 5 users will be required to import data from Climsoft version 4 and there would be repeated entry in the observation table;and <br> 
 6) In Climsoft version 5 the web application will be limited to data entry only but in Climsoft version 6, the web application will retire the desktop Cimsoft version while R-Instat will be installed on the server to generate products.
 Finally,it was suggested that all the  raised issues were to be put on GitHub and some time set aside so that the team can work on the data entry forms before the end of the workshop.
 
