@@ -68,7 +68,7 @@ The tasks that came up from the discussions from the first day were:<br>
 13. Setting up a network testing environment. 
 
 ## Day two Summary
-The previous reports of the meetings were to be shared on Github so that Climsoft developers and those interested  can check out for any updates.  
+The previous report of the meeting was shared on GitHub so that Climsoft developers and those interested  can check out for any updates.  
 Ian gave a presentation focusing on the GitHub’s projects board feature, which gives view of whats happening with every developer on a project.The feature allows the project contributors to give themselves timelines on a task and view its progress until its ready for review and complete. 
  We split into two groups. One group discussing on the future Climsoft Data model and the other had to discuss on possible ways for accommodating Portuguese and French translation.
 The team that was to make designer changes on dialogues did the following:
