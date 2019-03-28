@@ -42,7 +42,7 @@ He also demonstrated how GitHub is used in R-Instat and the kind of processes th
 
 Maxwell then demonstrated the current work done on Climsoft by AMI team on data entry forms. The new metadata forms were to be demonstrated later as the dev branch was under development and had a bug that had not been fixed. 
 Finally, we had a round table discussion with the AMI team on the challenges and their experience on developing Climsoft.   
-Among the challenges that were raised included: 
+Among the challenges that were raised included: <br>
 1.There was no enough data in the database to test the functionality of forms (It was agreed that there could be open data that could be shared, possibly generated data or some closed development data that developers have to consent that they won’t distribute);
 2.The database model was not made available to us in the beginning and so it was tough to get around things-Some of the decisions behind this; 
 3.There was no availability of a specification document – we now have WMO CDMS specifications document;
