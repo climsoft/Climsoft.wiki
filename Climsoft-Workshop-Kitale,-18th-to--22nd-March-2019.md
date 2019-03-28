@@ -84,7 +84,7 @@ On the other hand,the team to improve on Climsoft Data model agreed that:<br>
 6) In Climsoft version 5 the web application will be limited to data entry only but in Climsoft version 6, the web application will retire the desktop Cimsoft version while R-Instat will be installed on the server to generate products.
 Finally,it was suggested that all the  raised issues were to be put on GitHub and some time set aside so that the team can work on the data entry forms before the end of the workshop.
 
-## Day three brief summary
+## Day three summary
 
 First Session by Samuel on WMO CDMS Specifications <br>
  
@@ -159,29 +159,30 @@ We discussed on how to remove multilingual app tool kit and creating our own res
 Third Session<br>
 In this session, we divided ourselves into two groups whereby the first group was working on key entry forms i.e moving the controls from the forms to the user control. While the second group was working on adding the Climsoft related issues on github. We also had an optional farm tour to one of the Manor house founders later in the evening. 
 
-## Day Four (Thursday – 21/3/2019)
+## Day Four Summary 
+
 Morning Session
 A recap of the previous day (Wednesday) activities was made by Wycliffe (AMI).
 Ian then led a session on Climsoft Installation process. He initiated the discussion with reference to two issues related to the Climsoft installation i.e. issue #229 (manual steps required when installing Climsoft) and #404 (Climsoft installation procedures)
 Ian demonstrated step by step procedure on installing Climsoft. The following were discussed and agreed upon:
-•	It was noted that generally most users do not read instructions on the ‘read me file’ and the license agreement.
-•	Further discussion addressing when and why it is necessary to install Climsoft as an Administrator would be made.
-•	A new advanced installer (refer to #479 on Github) would be created and it will have the following effects:
-a)	The Microsoft Office runtime and Visual Studio runtime will no longer be necessary.
-b)	The advanced installer would automatically detect whether .net framework is already installed (if not, launch the installation).
-c)	It was agreed that the WR Plot software be removed (not bundled with the installer). It was recommended that Users get their own WR Plot software licenses.
-d)	MariaDB would be removed from the installer. It was agreed that there will be two set up options i.e. Climsoft set up and MariaDB set up on the github release page. The user will have an option to click on either options depending on their requirements (no need to install MariaDB if they already have one). When the user attempts to log in to Climsoft for the first time, a welcome screen will pop up with two options: connect to a database or create a database. If they do not have MariaDB installed, a set of instructions will appear guiding them through the installation. 
-•	Installation instructions on the text file (read me file) will be removed from the launcher and placed on the release page on github.
+* It was noted that generally most users do not read instructions on the ‘read me file’ and the license agreement.
+* Further discussion addressing when and why it is necessary to install Climsoft as an Administrator would be made.
+* A new advanced installer (refer to #479 on Github) would be created and it will have the following effects:
+a)The Microsoft Office runtime and Visual Studio runtime will no longer be necessary.
+b)The advanced installer would automatically detect whether .net framework is already installed (if not, launch the installation).
+c)It was agreed that the WR Plot software be removed (not bundled with the installer). It was recommended that Users get their own WR Plot software licenses.
+d)MariaDB would be removed from the installer. It was agreed that there will be two set up options i.e. Climsoft set up and MariaDB set up on the github release page. The user will have an option to click on either options depending on their requirements (no need to install MariaDB if they already have one). When the user attempts to log in to Climsoft for the first time, a welcome screen will pop up with two options: connect to a database or create a database. If they do not have MariaDB installed, a set of instructions will appear guiding them through the installation. 
+Installation instructions on the text file (read me file) will be removed from the launcher and placed on the release page on github.
 Team then split up into two: One group documented issues arising on github and the other group (mainly composed of the AMI team) carried on with work on the forms.
 Afternoon session
 Samuel and Patrick led a discussion on the metadata forms. Patrick explained the rationale behind redoing the metadata forms using custom controls. The custom controls have inbuilt validation and inbuilt connectivity to the database.
-The following issues were agreed upon during the afternoon session:
-•	Priority would be given to work on the data entry forms as this is important for the next release of the software.
-•	The software will be set in such a way that it allows users to input a different data type other than the data type specified in the database but with a warning message. 
-•	The AMI team would look through all the metadata forms and check if there are fields or tables that should have different data types other than those specified in the database (i.e. assess if the data types are appropriate). The team should then raise such issues on Github.
-•	Designer changes will be made on all metadata forms by moving the Cancel, Close and Help buttons to the base.
-•	Use ISO 86 date strings on the Opening and Closing datetime fields on the Station metadata form.
-•	Everyone would take time to think through ways to update key controls on the data entry forms efficiently and effectively. This would then prompt further discussions.
+* The following issues were agreed upon during the afternoon session:
+* Priority would be given to work on the data entry forms as this is important for the next release of the software.
+* The software will be set in such a way that it allows users to input a different data type other than the data type specified in the database but with a warning message. 
+* The AMI team would look through all the metadata forms and check if there are fields or tables that should have different data types other than those specified in the database (i.e. assess if the data types are appropriate). The team should then raise such issues on Github.
+* Designer changes will be made on all metadata forms by moving the Cancel, Close and Help buttons to the base.
+* Use ISO 86 date strings on the Opening and Closing datetime fields on the Station metadata form.
+* Everyone would take time to think through ways to update key controls on the data entry forms efficiently and effectively. This would then prompt further discussions.
 
 
 ## DAY 5 SUMMARIES
