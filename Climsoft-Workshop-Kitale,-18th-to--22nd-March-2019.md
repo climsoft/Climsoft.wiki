@@ -4,10 +4,10 @@ The workshop kicked off at nine o’clock with the introduction of the participa
 We then had a discussion on the objectives and the outcomes of the workshop. During this session Marcellin mentioned that the work is funded by UK Met Office. 
 
 It was suggested that, it would be great if Manor House (the host organisation) could have a weather station and join the network of volunteer stations for KMD. 
-Samuel, mentioned that this meeting had been long overdue and its great that we were all together to discuss the challenges and how to get ahead with development of Climsoft. He mentioned also it was important to have a user centred system that meets user need and also meets the WMO standards/specification. 
+Samuel, mentioned that this meeting had been long overdue and its great that we were all together to discuss the challenges and how to get ahead with development of Climsoft. He mentioned also it was important to have a user centred system that meets user needs and also meets the WMO standards/specification. 
 Marcellin then made a presentation on background of Climsoft. This included the history of Climsoft,current Climsoft    governance structure, current progress in development, the unique features of Climsoft and also other existing Climate Data Management Systems(CDMs).
  
-During the presentation there was discussions on the need for Climsfot by African Countries National Meteorological and Hydrological Services(NMHSs). This indicated that due to the following features/reasons about Climsoft, a number of Countries would like to install Climsoft version4.
+During the presentation there was discussions on the need for Climsfot by African Countries National Meteorological and Hydrological Services(NMHSs). This indicated that due to the following features/reasons about Climsoft, a number of Countries would like to install Climsoft version 4.
  
 1. It is free and open source and sustainable,hence very economical;
 2. It uses simple tools that the NMHSs don’t need to do an overhaul of what they currently have; 
