@@ -96,21 +96,22 @@ Existing products
 
 ## Server-side solution
 
-Currently, the main components of the server-side solution are:
+Currently, the anticipated main components of the server-side solution are:
 
-- Ubuntu 20.04+
-- PostGIS database
-- Nginx
-- Ansible
-- Python 3
-- GeoDjango
-- Django Rest Framework
-- Gunicorn
-- Celery
-- RabbitMQ
-- Supervisor
-- Virtualenv
-- Memcached
+- [Ubuntu 20.04+](https://www.ubuntu.com/about/release-cycle)
+- [PostGIS](https://postgis.net/) database
+- [Nginx](https://www.nginx.com/)
+- [Let's Encrypt](https://letsencrypt.org/)
+- [Ansible](https://www.ansible.com/)
+- [Python 3](https://www.python.org/)
+- [GeoDjango](https://docs.djangoproject.com/en/2.1/ref/contrib/gis/)
+- [Django Rest Framework](https://www.django-rest-framework.org/)
+- [Gunicorn](https://gunicorn.org/)
+- [Celery](http://www.celeryproject.org/)
+- [RabbitMQ](https://www.rabbitmq.com/)
+- [Supervisor](http://supervisord.org/)
+- [Virtualenv](https://pypi.org/project/virtualenv/)
+- [Memcached](https://memcached.org/)
 
 
 # Climsoft CDMS Client
