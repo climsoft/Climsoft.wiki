@@ -50,7 +50,7 @@ Among the challenges that were raised included:
 5.Networked test environment; 
 
 Maxwell mentioned that his experience in Rwanda seeing the software being operational was an eye opener. 
-The tasks that came up from the discussions from the first day were:
+The tasks that came up from the discussions from the first day were:<br>
 
 1.Customised data entry forms 
 2.Users and administrators to be able to identify gaps 
