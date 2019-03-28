@@ -9,7 +9,7 @@ Five year roadmap for Climsoft versions 4 to 7
 
 ## Overview
 
-**[INSERT TABLE HERE]**
+![Roadmap versions](https://github.com/opencdms/climsoft.org/raw/master/wiki/roadmap_fig1.png)
 
 **Notes**
 - Climsoft Desktop for Windows – is a desktop application only available for Microsoft Windows.
@@ -41,7 +41,7 @@ The Climsoft software follows a regular release cycle with minor releases every 
 
 From Climsoft version 5 onwards, a major release will occur every two years and the project will adopt [Long Term Support (LTS) releases](#long-term-support-lts-releases).
 
-**[INSERT TABLE HERE]**
+![Release schedule](https://github.com/opencdms/climsoft.org/raw/master/wiki/roadmap_fig2.png)
 
 
 ## Release summary
@@ -66,6 +66,7 @@ _Highlights_
 
 There have been a number of attempts to create basic tools for web-based entry of data into Climsoft. Often the approach that has been taken is to use the simplest available tools and the solutions that have been developed soon become out-of-date and unsupported. The Climsoft team are aware that any solution that is adopted by the project must be robust, secure and maintainable for the long term. The Climsoft Web Entry solution that is initially developed as part of Climsoft 4 will develop into the Climsoft CDMS multi-platform solution that replaces previous versions of Climsoft Desktop.
 
+&nbsp;
 
 ### Version 5 – Data Model
 
