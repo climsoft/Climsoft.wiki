@@ -53,19 +53,19 @@ Among the challenges that were raised included: <br>
 Maxwell mentioned that his experience in Rwanda seeing the software being operational was an eye opener. 
 The tasks that came up from the discussions from the first day were:<br>
 
-1.Customised data entry forms 
-2.Users and administrators to be able to identify gaps 
-3.Discussion on how to manage limits 
-4.Gridded products 
-5.Making it easier to complete metadata 
-6.Permission based interface 
-7.Settings – make software more flexible 
-8.Replacing grid in the form selection
-9.Discussion on merging of development branch 
-10.Data for developer testing 
-11.Tutorial database 
-12.Looking at the data model when we are all together 
-13.Setting up a network testing environment 
+1.Customised data entry forms;<br> 
+2.Users and administrators to be able to identify gaps;<br> 
+3.Discussion on how to manage limits; <br>
+4.Gridded products;<br> 
+5.Making it easier to complete metadata;<br>
+6.Permission based interface; <br> 
+7.Settings – make software more flexible;<br> 
+8.Replacing grid in the form selection;<br>
+9.Discussion on merging of development branch;<br> 
+10.Data for developer testing; <br>
+11.Tutorial database; <br>
+12.Looking at the data model when we are all together; and <br> 
+13.Setting up a network testing environment. 
 
 ## Day two Summary
 The previous reports of the meetings were to be shared on Github so that Climsoft developers and those interested  can check out for any updates.  
