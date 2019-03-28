@@ -163,17 +163,18 @@ In this session, we divided ourselves into two groups whereby the first group wa
 
 Morning Session
 A recap of the previous day (Wednesday) activities was made by Wycliffe (AMI).
-Ian then led a session on Climsoft Installation process. He initiated the discussion with reference to two issues related to the Climsoft installation i.e. issue #229 (manual steps required when installing Climsoft) and #404 (Climsoft installation procedures)
+Ian then led a session on Climsoft Installation process. He initiated the discussion with reference to two issues related to the Climsoft installation i.e. issue #229 (manual steps required when installing Climsoft) and #404 (Climsoft installation procedures).
+
 Ian demonstrated step by step procedure on installing Climsoft. The following were discussed and agreed upon:
 * It was noted that generally most users do not read instructions on the ‘read me file’ and the license agreement.
 * Further discussion addressing when and why it is necessary to install Climsoft as an Administrator would be made.
 * A new advanced installer (refer to #479 on Github) would be created and it will have the following effects:
-a)The Microsoft Office runtime and Visual Studio runtime will no longer be necessary.
-b)The advanced installer would automatically detect whether .net framework is already installed (if not, launch the installation).
-c)It was agreed that the WR Plot software be removed (not bundled with the installer). It was recommended that Users get their own WR Plot software licenses.
-d)MariaDB would be removed from the installer. It was agreed that there will be two set up options i.e. Climsoft set up and MariaDB set up on the github release page. The user will have an option to click on either options depending on their requirements (no need to install MariaDB if they already have one). When the user attempts to log in to Climsoft for the first time, a welcome screen will pop up with two options: connect to a database or create a database. If they do not have MariaDB installed, a set of instructions will appear guiding them through the installation. 
-Installation instructions on the text file (read me file) will be removed from the launcher and placed on the release page on github.
+* The Microsoft Office runtime and Visual Studio runtime will no longer be necessary.
+* The advanced installer would automatically detect whether .net framework is already installed (if not, launch the installation).
+* It was agreed that the WR Plot software be removed (not bundled with the installer). It was recommended that Users get their own WR Plot software licenses.
+* MariaDB would be removed from the installer. It was agreed that there will be two set up options i.e. Climsoft set up and MariaDB set up on the github release page. The user will have an option to click on either options depending on their requirements (no need to install MariaDB if they already have one). When the user attempts to log in to Climsoft for the first time, a welcome screen will pop up with two options: connect to a database or create a database. If they do not have MariaDB installed, a set of instructions will appear guiding them through the installation. Installation instructions on the text file (read me file) will be removed from the launcher and placed on the release page on github.
 Team then split up into two: One group documented issues arising on github and the other group (mainly composed of the AMI team) carried on with work on the forms.
+
 Afternoon session
 Samuel and Patrick led a discussion on the metadata forms. Patrick explained the rationale behind redoing the metadata forms using custom controls. The custom controls have inbuilt validation and inbuilt connectivity to the database.
 * The following issues were agreed upon during the afternoon session:
