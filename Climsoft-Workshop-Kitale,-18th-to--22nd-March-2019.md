@@ -31,7 +31,7 @@ Presentation 3
 Samuel Kamau then had a presentation on Data operations at KMD using Climsoft. He mentioned that Version 4 was not fully operational here, because they are still using v3.x for data entry and verification. 
 He also highlighted the types of products they produce currently using Climsoft and also some desired products.e.g: Gridded data. 
 
-Out of this presentation there was a discussion on how to manage units in Climsoft, a comment that even erroneous values in key entry form should be allowed to be saved (non critical errors) but they should be flagged. In addition, it was desired that limits and inter-element comparison to be done easily for better QC
+Out of this presentation there was a discussion on how to manage units in Climsoft, a comment that even erroneous values in key entry form should be allowed to be saved (non critical errors) but they should be flagged. In addition, it was desired that limits and inter-element comparison checks be done easily for better data QC.
 He also highlighted the challenges they have faced in KMD in using Climsoft. One of his wishes was that from the entry forms he could have an easy way of looking into gaps in data. 
 
 Lunch at 13:30
