@@ -104,7 +104,9 @@ These components were displayed in a graphic form and they includes;
 * CDMS governance
 * Data analysis <br>
 All these components originate from climatic data. For all these components to work, there must be an IT structure.<br>
+
 Climate Data <br>
+
 This represents a wide range of time series climate data. It includes the following:
 * Global climate Observing System(GCOS)
 * Metadata on observation
