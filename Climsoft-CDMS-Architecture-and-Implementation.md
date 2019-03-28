@@ -94,10 +94,29 @@ Existing products
 
 [vs TastyPie](https://stackoverflow.com/questions/7303313/what-are-the-differences-between-django-tastypie-and-djangorestframework)
 
+## Server-side solution
+
+Currently, the main components of the server-side solution are:
+
+- Ubuntu 20.04+
+- PostGIS database
+- Nginx
+- Ansible
+- Python 3
+- GeoDjango
+- Django Rest Framework
+- Gunicorn
+- Celery
+- RabbitMQ
+- Supervisor
+- Virtualenv
+- Memcached
+
+
 # Climsoft CDMS Client
 
 - Single solution/code base
-- Hybrid app (Cordova/Ionuc) vs Native / React Native
+- Hybrid app (Cordova/Ionic) vs Native / React Native
 - Offline-first
 
 From the outset, recognising that a lightweight prototype web client may exist for a short time primarily for testing API and business logic (principle #3).
