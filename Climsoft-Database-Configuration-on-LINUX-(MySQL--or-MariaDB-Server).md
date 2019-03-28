@@ -49,8 +49,7 @@ To enable Remote access users from clients PC (running windows and having Climso
 <br>1. # apt update
 <br>2. #apt install mariadb-server. Mariadb-server should now be installed and running. To check if mysql is now up and running, use the command:
 <br>3. # systemctl status mariadb. If the system is up and running, you will see a screen similar to the one below:<br>
-
-![image](https://user-images.githubusercontent.com/10340170/55085957-9aa1a480-50b8-11e9-95c0-a64dbb19ecf9.png)
+![Climsoft Database Configuration on Linux](https://github.com/opencdms/climsoft.org/blob/master/wiki/Status_MariaDB.png?raw=true)
 
 **Step 2. Secure mariadb (create the password for mariadb root user) by using the following command and instructions below:**
 <br>
