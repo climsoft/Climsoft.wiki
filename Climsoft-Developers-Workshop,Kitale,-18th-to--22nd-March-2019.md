@@ -219,6 +219,10 @@ He created a Project called March Sprint where a few issues were added. The AMI 
 It was agreed that specifications on tasks should be made to effectively assist in implementing the tasks.
 The workshop was concluded with every member of the team and the Manor House representatives sharing their experiences of the workshop.
 
+### Workshop Participant
+![Flow diagram showing process for making contributions]
+(https://github.com/opencdms/climsoft.org/blob/master/wiki/Climsoft_Developer's_workshop_Kitale_MHAC.jpg?=true)
+
 
 
 
