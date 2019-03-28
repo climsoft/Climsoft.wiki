@@ -1,5 +1,5 @@
 ---
-**New versions of the Climsoft Roadmap are prepared here before being made available via the main roadmap page. This is a draft version of the Climsoft roadmap. This document has not yet been agreed.**
+**This is a draft version of Climsoft roadmap version 2. This document has not yet been agreed.**
 
 ---
 Five year roadmap for Climsoft versions 4 to 7
@@ -64,7 +64,7 @@ _Highlights_
 
 **Climsoft Web Entry**
 
-There have been a number of attempts to create basic tools for web-based entry of data into Climsoft. Often the approach that has been taken is to use the simplest available tools and the solutions that have been developed soon become out-of-date and unsupported. The Climsoft team are aware that any solution that is adopted by the project must be robust, secure and maintainable for the long term. The Climsoft Web Entry solution that is initially developed as part of Climsoft 4 will develop into the Climsoft CDMS multi-platform solution that replaces previous versions of Climsoft Desktop.
+There have been a number of attempts to create basic tools for web-based entry of data into Climsoft. Often the approach that has been taken is to use the simplest available tools and the solutions that have been developed soon become out-of-date and unsupported. The Climsoft team are aware that any solution that is adopted by the project must be robust, secure and maintainable for the long term. The Climsoft Web Entry solution that is initially developed as part of Climsoft 4 will evolve into the Climsoft CDMS multi-platform solution that will replace previous versions of Climsoft Desktop.
 
 &nbsp;
 
@@ -73,9 +73,9 @@ There have been a number of attempts to create basic tools for web-based entry o
 | Software available | Description |
 |--------------------|-------------|
 | Climsoft Desktop for Windows | |
-| Climsoft Web Entry prototype | |
+| Climsoft Web Entry | |
 
-The focus of the Climsoft version 5 release is assisting users with advanced metadata.
+The focus of the Climsoft version 5 release is assisting users to enter and maintain metadata.
 
 _Highlights_
 - Metadata
@@ -88,6 +88,7 @@ _Highlights_
 - Retiring redundant elements by identifying element groups
 - Climsoft Web Entry will also operate offline to ensure that the application performs at its best in all connectivity scenarios
 
+&nbsp;
 
 ### Version 6 – Transition to Climsoft CDMS (multi-device)
 
@@ -105,6 +106,7 @@ _Highlights_
 - Initial support for spatial operations through the PostGIS extension for PostgreSQL and capabilities to process and store gridded data
 - We will continue to provide critical bug fixes (for issues that could result in the loss of data) and security fixes for Climsoft Desktop for Windows the duration of Climsoft 6.
 
+&nbsp;
 
 ### Version 7 – Meeting required CDMS Specifications
 
