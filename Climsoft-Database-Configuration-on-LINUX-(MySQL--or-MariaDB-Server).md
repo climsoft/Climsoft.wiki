@@ -12,8 +12,7 @@
 1.# apt update <br>
 2.#apt install mysql-server. MySQL should now be installed and running. To check if mysql is now up and running, use the command:<br>
 3.# systemctl status mysql. If the system is up and running, you will see a screen similar to the one below:<br>
-  climsoft.org/wiki/Status_MySQL.png
-      
+![Climsoft Database Configuration on Linux](https://github.com/opencdms/climsoft.org/blob/master/wiki/Status_MySQL.png?raw=true)  
 
 **Step 2. Secure mysql (create the password for mysql root user) by using the following command and instructions below:**<br>
 <br># mysql_secure_installation
