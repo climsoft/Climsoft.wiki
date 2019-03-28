@@ -69,8 +69,9 @@ The tasks that came up from the discussions from the first day were:<br>
 
 ## Day two Summary
 The previous report of the meeting was shared on GitHub so that Climsoft developers and those interested  can check out for any updates.  
-Ian gave a presentation focusing on the GitHub’s projects board feature, which gives view of whats happening with every developer on a project.The feature allows the project contributors to give themselves timelines on a task and view its progress until its ready for review and complete. 
- We split into two groups. One group discussing on the future Climsoft Data model and the other had to discuss on possible ways for accommodating Portuguese and French translation.
+Ian gave a presentation focusing on the GitHub project board feature, which gives view of what is happening with every developer on a project.The feature allows the project contributors to give themselves timelines on a task and view its progress until its ready for review and complete. 
+
+We split into two groups. One group discussing on the future Climsoft Data model and the other had to discuss on possible ways for accommodating Portuguese and French translation.
 The team that was to make designer changes on dialogues did the following:
 1) On all forms,except metadata forms which had a bugs,labels were placed on top of combo boxes to prevent them from overlapping  into the combo boxes;
 2) Some user controls had to be newly aligned to give room for the lengthy English to portugese/French translated labels; However, there were some misalignment in English labels to attain alignment for portugese/French translated labels. It was suggested that for check boxes some long translations could be split into two lines.
