@@ -38,9 +38,7 @@ Lunch at 13:30
 
 After lunch,we had a demonstration where Danny discussed the process of using GitHub and its importance to Climsoft    project.
 Challenges – At the beginning, there is lots of work that are put in to make things work well. 
-He also demonstrated how GitHub is used in R-Instat and the kind of processes that any piece of work goes through before its merged. 
-
-Mentioned the issues, importance of using labels properly and milestone to organise work that needs to be accomplished by some certain time. 
+He also demonstrated how GitHub is used in R-Instat and the kind of processes that any piece of work goes through before its merged. Mentioned the issues, the importance of using labels properly and milestone to organise work that needs to be accomplished by someone at certain time. 
 
 Maxwell then demonstrated the current work done on Climsoft by AMI team on data entry forms. The new metadata forms were to be demonstrated later as the dev branch was under development and had a bug that had not been fixed. 
 Finally, we had a round table discussion with the AMI team on the challenges and their experience on developing Climsoft   
