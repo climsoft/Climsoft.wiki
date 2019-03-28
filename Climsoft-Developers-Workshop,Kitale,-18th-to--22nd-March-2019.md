@@ -220,7 +220,7 @@ It was agreed that specifications on tasks should be made to effectively assist 
 The workshop was concluded with every member of the team and the Manor House representatives sharing their experiences of the workshop.
 
 ### Workshop Participant
-![Flow diagram showing process for making contributions](https://github.com/opencdms/climsoft.org/blob/master/wiki/Climsoft_Developer's_workshop_Kitale_MHAC.jpg?=true)
+![Flow diagram showing process for making contributions](https://github.com/opencdms/climsoft.org/blob/master/wiki/Climsoft_Developer's_workshop_Kitale_MHAC1.png?=true)
 
 
 
