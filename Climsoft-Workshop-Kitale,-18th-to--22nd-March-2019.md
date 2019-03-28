@@ -72,86 +72,90 @@ The previous report of the meeting was shared on GitHub so that Climsoft develop
 Ian gave a presentation focusing on the GitHub project board feature, which gives view of what is happening with every developer on a project.The feature allows the project contributors to give themselves timelines on a task and view its progress until its ready for review and complete. 
 
 We split into two groups. One group discussing on the future Climsoft Data model and the other had to discuss on possible ways for accommodating Portuguese and French translation.
-The team that was to make designer changes on dialogues did the following:
-1) On all forms,except metadata forms which had a bugs,labels were placed on top of combo boxes to prevent them from overlapping  into the combo boxes;
-2) Some user controls had to be newly aligned to give room for the lengthy English to portugese/French translated labels; However, there were some misalignment in English labels to attain alignment for portugese/French translated labels. It was suggested that for check boxes some long translations could be split into two lines.
-On the other hand,the team to improve on Climsoft Data model agreed that:
-1) No significant changes are to be made on Climsoft version 4 so that user don’t change the data model
-2)From version 4 to version 5,there would be changes in the data model;
-3)For quality control,history for each entry, and the operator who performed the change will be recorded for future reference.
-4) Later Climsoft Versions will  have a single observation table instead of observtion initial and observation final.
-5) In Climsoft version 5 users will be required to import data from Climsoft version 4 and there would be repeated entry in the observation table;
+The team that was to make designer changes on dialogs did the following:<br>
+1) On all forms,except metadata form which had a bug, labels were placed on top of combo boxes to prevent them from overlapping  into the combo boxes;<br>
+2) Some user controls had to be newly aligned to give room for the lengthy English to Portuguese/French translated labels; However, there were some misalignment in English labels to attain alignment for Portuguese/French translated labels. It was suggested that for check boxes some long translations could be split into two lines.
+On the other hand,the team to improve on Climsoft Data model agreed that:<br>
+1) No significant changes are to be made now on Climsoft version 4 so that user don’t need to change the data model;<br>
+2) From version 4 to version 5,there would be changes in the data model;<br>
+3)For quality control,history for each entry, and the operator who performed the change will be recorded for future reference;<br>
+4) Later Climsoft Versions will  have a single observation table instead of observation initial and observation final;<br>
+5) In Climsoft version 5 users will be required to import data from Climsoft version 4 and there would be repeated entry in the observation table;<br> and 
 6) In Climsoft version 5 the web application will be limited to data entry only but in Climsoft version 6, the web application will retire the desktop Cimsoft version while R-Instat will be installed on the server to generate products.
 Finally,it was suggested that all the  raised issues were to be put on GitHub and some time set aside so that the team can work on the data entry forms before the end of the workshop.
 
-
 ## Day three brief summary
 
-                                            First Session by Samuel Machua
+First Session by Samuel <br>
+ 
 After the recap, Samuel Machua presented on Climate Data Management System Specifications. He explains how CDMS works:
-•	Under this he mentioned on the Implementation of CDM’S to serve the users
-•	That WMO came up with CDMS specifications to suit the users
+* Under this he mentioned on the Implementation of CDM’S to serve the users
+* That WMO came up with CDMS specifications to suit the users
 
-                                 Contributors
+Contributors<br>
+
 The three major contributors were main contributors, other contributors and reviewers. From each of these, examples were provided for each case.
-Under the contributors, he mentioned that the specifications come from the people who have participated.
-                                          Major Components of CDMS
+Under the contributors,he mentioned that the specifications come from the people who have participated.
+Major Components of <br>
 These components were displayed in a graphic form and they includes;
-•	Data presentation
-•	Data delivery
-•	Data management
-•	CDMS governance
-•	Data analysis
+* Data presentation
+* Data delivery
+* Data management
+* CDMS governance
+* Data analysis
 All these components originate from climatic data. For all these components to work, there must be an IT structure.
-                           Climate Data
-This represents a wide range of time series climate data. It includes the following.
-•	Global climate Observing System(GCOS)
-•	Metadata on observation
-•	Standard WMO products
-•	Derived observations and gridded data
-•	Output from the numerical models
-•	Spatial and impact data
+Climate Data<br>
+This represents a wide range of time series climate data. It includes the following:
+* Global climate Observing System(GCOS)
+* Metadata on observation
+* Standard WMO products
+* Derived observations and gridded data
+* Output from the numerical models
+* Spatial and impact data
 
-                  CDMS governance
+CDMS governance<br>
 The CDMS governance components refer to a consistent set of policies and governance processes needed to build a solid foundation for the establishment and management of climatic data and related services. These components includes; data policy and governance policy. Examples were given for each of them.
-                                          Data Management
+Data Management
 Addresses the functionality required to manage climate data effectively and it includes; 
-•	Data ingest and extraction
-•	Data rescue
-•	Observations quality control
-•	Quality assessment
-•	Management of climate metadata
+* Data ingest and extraction
+* Data rescue
+* Observations quality control
+* Quality assessment
+* Management of climate metadata
                                     
-                                      Data delivery
+Data delivery<br>
 Refers to the functionality required to deliver climate data and includes; data discovery for both climate and climate metadata, data delivery in WMO formats and data delivery based on open spatial standards.
-                                       Data analysis
-This involves a wide variety of analytical techniques that are applied to climate data, for example; a series of techniques, including statistical, spatial and image analysis, homogenization, numerical modelling analysis.
-                                     Data presentation
-Represent a diverse set of techniques used to communicate climate _ related information. These include; 
-•	Written reports
-•	Time series climate data exploration via a graphical user interface with functionality such as; generating a broad variety of business intelligence reports, including tables, graphs, scatter plot, histograms and ensembles.
-•	Multimedia exploration of data via, for example, podcast, videos or photographs.
-•	Allowing the download of viewed data via the graphical user interface.
 
-                   IT Infrastructure
+Data analysis
+This involves a wide variety of analytical techniques that are applied to climate data, for example; a series of techniques, including statistical, spatial and image analysis, homogenisation, numerical modelling analysis.
+
+Data presentation<br>
+Represent a diverse set of techniques used to communicate climate _ related information. These include; 
+* Written reports<br>
+* Time series climate data exploration via a graphical user interface with functionality such as; generating a broad variety of business intelligence reports, including tables, graphs, scatter plot, histograms and ensembles.
+* Multimedia exploration of data via, for example, podcast, videos or photographs.
+* Allowing the download of viewed data via the graphical user interface.
+
+IT Infrastructure<br>
 It represents the functionalities required to support support a CDMS.
 After going through the major components of the CDMS, We looked at the over view of CDMS functional components. Examples on how Climsoft meet the CDMS specifications were demonstrated. This was done using form synoptic where data is transmitted after every 3hours.
-                           
-                                Component Classification scheme
-This scheme is used in detailed exploration of CDMS components to indicate whether functionality is required, recommended, or optional. These three are identified using three different colours namely; Yellow for required, Green for recommended and Gray for optional.
-This classification can be used to assist NMHSs in determining what functionality they are able to implement.
-                             WMO standard products
+
+Component Classification scheme<br>
+This scheme is used in detailed exploration of CDMS components to indicate whether functionality is required, recommended, or optional. These three are identified using three different colours namely; Yellow for required, Green for recommended and Gray for optional. This classification can be used to assist NMHSs in determining what functionality they are able to implement.
+
+WMO standard products<br>
 This includes; routine messages, climatology standard normals, CLIMAT, World weather records and Aeronautical.
-                              Data Ingestion
+
+Data Ingestion<br>
 This includes; WMO messages, Vector, Roster array, other formats, Status log.
 We then looked at some of the skills required in the implementation of a CDMS.
-                             Second Session by Ian
-We discussed on how to remove multilingual app tool kit and creating our own resource file containing all the translations.  The decision would be made on which column will be in the resource file. This issue was added as #200 on github.                 
-                            Third Session
+
+Second Session by Ian
+We discussed on how to remove multilingual app tool kit and creating our own resource file containing all the translations.  The decision would be made on which column will be in the resource file. This issue was added as #200 on gitHub.                 
+
+Third Session
 In this session, we divided ourselves into two groups whereby the first group was working on key entry forms i.e moving the controls from the forms to the user control. While the second group was working on adding the Climsoft related issues on github.
-
 We also had an optional farm tour to one of the Manor house founders later in the evening. 
-
 
 ## Day Four (Thursday – 21/3/2019)
 Morning Session
