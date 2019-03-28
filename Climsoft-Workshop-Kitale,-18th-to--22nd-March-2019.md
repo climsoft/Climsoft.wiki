@@ -44,28 +44,28 @@ Maxwell then demonstrated the current work done on Climsoft by AMI team on data 
 Finally, we had a round table discussion with the AMI team on the challenges and their experience on developing Climsoft.   
 Among the challenges that were raised included: <br>
 
-1.There was no enough data in the database to test the functionality of forms (It was agreed that there could be open data that could be shared, possibly generated data or some closed development data that developers have to consent that they won’t distribute);<br>
-2.The database model was not made available to us in the beginning and so it was tough to get around things-Some of the decisions behind this; <br>
-3.There was no availability of a specification document – we now have WMO CDMS specifications document;<br>
-4.Communication issues; and <br>
-5.Networked test environment.
+1. There was no enough data in the database to test the functionality of forms (It was agreed that there could be open data that could be shared, possibly generated data or some closed development data that developers have to consent that they won’t distribute);<br>
+2. The database model was not made available to us in the beginning and so it was tough to get around things-Some of the decisions behind this; <br>
+3. There was no availability of a specification document – we now have WMO CDMS specifications document;<br>
+4. Communication issues; and <br>
+5. Networked test environment.
 
 Maxwell mentioned that his experience in Rwanda seeing the software being operational was an eye opener. 
 The tasks that came up from the discussions from the first day were:<br>
 
-1.Customised data entry forms;<br> 
-2.Users and administrators to be able to identify gaps;<br> 
-3.Discussion on how to manage limits; <br>
-4.Gridded products;<br> 
-5.Making it easier to complete metadata;<br>
-6.Permission based interface; <br> 
-7.Settings – make software more flexible;<br> 
-8.Replacing grid in the form selection;<br>
-9.Discussion on merging of development branch;<br> 
-10.Data for developer testing; <br>
-11.Tutorial database; <br>
-12.Looking at the data model when we are all together; and <br> 
-13.Setting up a network testing environment. 
+1. Customised data entry forms;<br> 
+2. Users and administrators to be able to identify gaps;<br> 
+3. Discussion on how to manage limits; <br>
+4. Gridded products;<br> 
+5. Making it easier to complete metadata;<br>
+6. Permission based interface; <br> 
+7. Settings – make software more flexible;<br> 
+8. Replacing grid in the form selection;<br>
+9. Discussion on merging of development branch;<br> 
+10. Data for developer testing; <br>
+11. Tutorial database; <br>
+12. Looking at the data model when we are all together; and <br> 
+13. Setting up a network testing environment. 
 
 ## Day two Summary
 The previous reports of the meetings were to be shared on Github so that Climsoft developers and those interested  can check out for any updates.  
