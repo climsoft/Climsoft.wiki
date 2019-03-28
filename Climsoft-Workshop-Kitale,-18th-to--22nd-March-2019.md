@@ -37,7 +37,7 @@ He also highlighted the challenges they have faced in KMD in using Climsoft. One
 Lunch at 13:30
 
 After lunch,we had a demonstration where Danny discussed the process of using GitHub and its importance to Climsoft    project.
-Challenges – Early is lots of work that is put in to make things work well 
+Challenges – At the beginning, there is lots of work that are put in to make things work well. 
 He also demonstrated how GitHub is used in R-Instat and the kind of processes that any piece of work goes through before its merged. 
 
 Mentioned the issues, importance of using labels properly and milestone to organise work that needs to be accomplished by some certain time. 
