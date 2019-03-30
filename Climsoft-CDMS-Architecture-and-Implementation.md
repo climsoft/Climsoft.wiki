@@ -27,7 +27,7 @@ Climsoft CDMS aims to implement all of the required sections of the [WMO Climate
 
 The software architecture for Climsoft CDMS is guided by the following principles:
 
-1.Be guided by the WMO Climate Data Management System Specifications
+1. Be guided by the WMO Climate Data Management System Specifications
 2. Continue to build and utilise open source software
 3. Encourage progress towards [5* open data](https://5stardata.info/en/), e.g. pdf -> xls -> csv -> rdf -> lod (linked open data)
 4. Prioritise development of the Climsoft server software, including the API and business logic, first. Initially implementing a prototype with a disposable client
