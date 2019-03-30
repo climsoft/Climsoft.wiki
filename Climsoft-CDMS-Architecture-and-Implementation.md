@@ -5,31 +5,34 @@
 
 # Overview
 
-Climsoft was originally implemented using the Microsoft Access database and evolved to use Visual Basic and MySQL. Version 4 was rewritten in Visual Basic .NET and releases as open source under a GPL v3 licence.
+Climsoft was originally implemented using the Microsoft Access database and evolved to use Visual Basic and MySQL. Version 4 was rewritten in Visual Basic .NET and released as open source under a GPL v3 licence.
 
-This document outlines implementational details for a future updated to the software called _Climsoft CDMS_.
+This document outlines implementational details for a future version of the software called _Climsoft CDMS_.
 
 We will refer to previous versions of Climsoft, that were limited to Microsoft Window, as _Climsoft Desktop for Windows_.
 
-In 2019-2020, an additional product called _Climsoft Web Entry_ will be created to provide a multi-device solution by  providing an interface that can be used from any device with a web browser.
+In 2019-2020, an additional interim product called _Climsoft Web Entry_ will be created to provide a multi-device solution by providing an interface that can be used from any device with a web browser.
 
-The Climsoft [5 year roadmap](https://github.com/opencdms/Climsoft/wiki/Climsoft-Roadmap) gives details of the time frame over which we will retire _Climsoft Desktop for Windows_, and also retire _Climsoft Web Entry_ and replace these with a multi-device/multi-platform solution called _Climsoft CDMS_.
+The Climsoft [5 year roadmap](https://github.com/opencdms/Climsoft/wiki/Climsoft-Roadmap) gives details of the time frame over which we will retire Climsoft Desktop for Windows, and also retire Climsoft Web Entry and replace these with a multi-device/multi-platform solution called Climsoft CDMS.
 
-_Climsoft CDMS_ is intended to have a single code base (simplifying development) whilst providing web, desktop and mobile apps on multiple platforms including:
+Climsoft CDMS is intended to have a single code base (simplifying development) whilst providing web, desktop and mobile apps on multiple platforms including:
 
 - Desktop solutions for Windows, Linux and MacOS
-- Mobile app versions for iPhone and Android
+- Mobile app versions for iPhone and Android, available through app stores
 - A fully functional version accessible over the web that can also be used offline when a connection to the internet is not available.
 
-_Climsoft CDMS_ aims to implement all of the required sections of the [WMO Climate Database Management System Specifications](http://www.wmo.int/pages/prog/wcp/wcasp/RA-I/documents/reference_materials/climate_data_monitoring/CDMS/wmo_1131_en.pdf).
+Climsoft CDMS aims to implement all of the required sections of the [WMO Climate Data Management System Specifications](http://www.wmo.int/pages/prog/wcp/wcasp/RA-I/documents/reference_materials/climate_data_monitoring/CDMS/wmo_1131_en.pdf), thus becoming a WMO-certified CDMS.
 
 ## Principles
 
-1. Open Source
-2. Encourage [5* Open Data](https://5stardata.info/en/), e.g. pdf -> xls -> csv -> rdf -> lod (linked open data)
-3. Prioritise development of server, API and business logic first, initially with prototype disposable client
-4. Single solution/code base, not duplicating capabilities with separate code for different platforms
-5. Microservices?
+The software architecture for Climsoft CDMS is guided by the following principles:
+
+1.Be guided by the WMO Climate Data Management System Specifications
+2. Continue to build and utilise open source software
+3. Encourage progress towards [5* open data](https://5stardata.info/en/), e.g. pdf -> xls -> csv -> rdf -> lod (linked open data)
+4. Prioritise development of the Climsoft server software, including the API and business logic, first. Initially implementing a prototype with a disposable client
+5. Single solution/code base, not duplicating capabilities with separate code for different platforms
+6. Microservices?
 
 # Climsoft CDMS Server
 
