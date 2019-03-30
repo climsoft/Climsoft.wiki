@@ -1,5 +1,5 @@
 ---
-**This document is currently a incomplete draft and has not been agreed**
+**This document is currently a incomplete draft**
 
 ---
 
@@ -30,9 +30,10 @@ The software architecture for Climsoft CDMS is guided by the following principle
 1. Be guided by the WMO Climate Data Management System Specifications
 2. Continue to build and utilise open source software
 3. Encourage progress towards [5* open data](https://5stardata.info/en/), e.g. pdf -> xls -> csv -> rdf -> lod (linked open data)
-4. Prioritise development of the Climsoft server software, including the API and business logic, first. Initially implementing a prototype with a disposable client
-5. Single solution/code base, not duplicating capabilities with separate code for different platforms
-6. Microservices?
+4. Prioritise development of the Climsoft server software, including the API and business logic, first. Initially implementing a prototype (Climsoft Web Entry) with a disposable client
+5. Single solution/code base providing solutions for desktop, web and mobile without duplicating effort through maintaining separate codebases for different platforms
+6. Ensure that tools can continue to be used offline when internet connections are not available and synchronise data when a connection is available
+7. Consider whether microservices can be used instead of creating a single monolithic server-side architecture 
 
 # Climsoft CDMS Server
 
@@ -131,9 +132,11 @@ Provision and deployment can be handled by Ansible. It is anticipated that much 
 
 # Climsoft CDMS Client
 
-**This section is still being developed**
+The aim of the Climsoft CDMS client is to develop and maintain a single solution/code base whilst eventually being able to provide multi-platform solutions for desktop, web and mobile.
 
-- Single solution/code base
+The main principle of the client is to ensure that users can still use the software offline when they have limited internet connectivity.
+
+
 - Hybrid app (Cordova/Ionic) vs Native / React Native
 - Offline-first
 
