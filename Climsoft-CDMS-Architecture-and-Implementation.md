@@ -111,7 +111,7 @@ Django Rest Framework has been chosen over [the alternatives](https://djangopack
 
 Section 11.1 of the The WMO Climate Data Management System Specifications discusses the need for a future Climate Data Framework spatial data infrastructure (SDI).
 
-By using Django as our primary framework we also ensure that the Django modules that were developed for [GeoNode](http://geonode.org/) can also be available for use in Climsoft CDMS. GeoNode is built with Django, shares similar dependencies and has a GPL v3 licence.
+By using Django as our primary framework we also may benefit from Django modules that were developed for [GeoNode](http://geonode.org/). GeoNode is built with Django, shares similar dependencies and has a GPL v3 licence. See [dependencies](http://docs.geonode.org/en/master/tutorials/admin/install/dependencies.html) (e.g. currently Python 2.7), [core Django modules](http://docs.geonode.org/en/master/tutorials/devel/devel_core/coremodules.html) and [requirements*.txt](https://github.com/GeoNode/geonode/blob/master/requirements.txt).
 
 Due to the similarities, we can learn from decisions made in the current GeoNode implementation and the [discussions](https://github.com/GeoNode/geonode/issues/3228) and [vision](https://github.com/GeoNode/geonode-vision/) for the next major version.
 - Work has started on upgrading GeoNode to [Python 3](https://github.com/GeoNode/geonode/issues/4238) and [Django 2](https://github.com/GeoNode/geonode/issues/4276)
