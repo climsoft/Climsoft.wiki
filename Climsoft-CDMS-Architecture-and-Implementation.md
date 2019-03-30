@@ -81,7 +81,7 @@ It is anticipated that other languages will be support on the Climsoft CDMS serv
 [Python web frameworks](https://hackernoon.com/top-10-python-web-frameworks-to-learn-in-2018-b2ebab969d1a) include:
 
 - Microframeworks (e.g. [Flask](http://flask.pocoo.org/))
-- Full stack framework (e.g. Django)
+- Full stack framework (e.g. [Django](https://www.djangoproject.com/))
 - Scientific/analytic frameworks (e.g. [Dash](https://plot.ly/products/dash/))
 
 Microframeworks are a good choice for simple sites that are possible only required to expose an API. As the software becomes more extensive it is likely that many of the capabilities of a full stack framework would have to be recreated.
@@ -127,7 +127,7 @@ Currently, the anticipated main components of the server-side solution are:
 - [Virtualenv](https://pypi.org/project/virtualenv/)
 - [Memcached](https://memcached.org/)
 
-Provision and deployment can be handled by Ansible. It is anticipated that much of the work to set up production environments using the above libraries will be simplified by using [ansible-django-stack])https://github.com/jcalazan/ansible-django-stack).
+Provision and deployment can be handled by Ansible. It is anticipated that much of the work to set up production environments using the above libraries will be simplified by using [ansible-django-stack](https://github.com/jcalazan/ansible-django-stack).
 
 # Climsoft CDMS Client
 
