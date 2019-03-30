@@ -12,9 +12,9 @@ Five year roadmap for Climsoft versions 4 to 7
 ![Roadmap versions](https://github.com/opencdms/climsoft.org/raw/master/wiki/roadmap_fig1.png)
 
 **Notes**
-- Climsoft Desktop for Windows – is a desktop application only available for Microsoft Windows.
-- Climsoft Web Entry – is a prototype that will provide a limited set of capabilities for data entry via a web browser until Climsoft CDMS is released.
-- Climsoft CDMS – will provide desktop, web and mobile solutions and aim to fulfil all of the required sections of the WMO Climate Data Management Systems Specifications.
+- Climsoft Desktop for Windows – is a desktop application that is only available for Microsoft Windows.
+- Climsoft Web Entry – will provide a limited set of capabilities for data entry via a web browser until Climsoft CDMS is released.
+- Climsoft CDMS – will provide desktop, web and mobile solutions and aim to fulfil all of the required sections of the WMO Climate Data Management Systems Specifications, thus becoming a WMO-compliant CDMS.
 
 Feature parity between Climsoft Desktop for Windows and Climsoft CDMS will occur at some time during version 6.x.  Climsoft Desktop for Windows will be discontinued from version 7.0 onwards.
 
@@ -59,6 +59,7 @@ _Highlights_
 - Source code [released on GitHub](https://github.com/opencdms/Climsoft) with GPL v3 open source licence
 - Agile software development
 - Regular releases. Standard releases every eight months with frequent patch releases as required
+- Products available through third-party software, e.g. R-Instat
 - Climsoft Desktop for Windows written in Visual Basic .NET
 - Support for MariaDB database in addition to MySQL
 
@@ -78,15 +79,14 @@ There have been a number of attempts to create basic tools for web-based entry o
 The focus of the Climsoft version 5 release is assisting users to enter and maintain metadata.
 
 _Highlights_
-- Metadata
+- Improved support for rich metadata
 - Initial support for PostgreSQL database in addition to MySQL and MariaDB
-- Data model
-- Element groups
-- Improved multiple data entry (including double key entry)
-- Audit history
+- Updated data model including changes to support full audit history for observation data
+- Simplification of available elements through the introduction of element groups
+- Improved multiple data entry processes(including double key entry)
 - Management control of data changes and viewing data
-- Retiring redundant elements by identifying element groups
-- Climsoft Web Entry will also operate offline to ensure that the application performs at its best in all connectivity scenarios
+- Direct availability of "standard products" through automated launch of R-Instat
+- Climsoft Web Entry will operate offline to ensure that the application performs at its best in all connectivity scenarios
 
 &nbsp;
 
@@ -97,14 +97,15 @@ _Highlights_
 | Climsoft Desktop for Windows | (depreciated, will not be available from version 7 onwards) |
 | Climsoft CDMS | Multi-device: delivered through web browser, replacing Climsoft Web Entry |
 
-When Climsoft CDMS contains all of the functionality of the original Climsoft Desktop for Windows we will retire the desktop version and assist users to migrate to Climsoft CDMS. Climsoft 5 will continue to be supported for a two year period whilst users are migrated to the latest version.
+When Climsoft CDMS contains all of the functionality of the original Climsoft Desktop for Windows we will retire the desktop version and assist users to migrate to Climsoft CDMS. Climsoft Desktop for Windows will continue to be supported for a two year period whilst users are migrated to the latest version.
 
 _Highlights_
-- Introduction of long-term support (LTS) releases every two years
 - Introduction of Climsoft CDMS, a multi-device solution that allows users to enter data via phones, tables, laptops and desktop computers
-- The Climsoft project will list individuals and/or companies who are experienced contributors to the software and can provide professional services
+- Long-term support (LTS) releases every two years
 - Initial support for spatial operations through the PostGIS extension for PostgreSQL and capabilities to process and store gridded data
+- Standard products, with default options, will be available within Climsoft CDMS without the need for he user to install additional software. R-Instat libraries will be used to generate products directly on the server
 - We will continue to provide critical bug fixes (for issues that could result in the loss of data) and security fixes for Climsoft Desktop for Windows the duration of Climsoft 6.
+-  Climsoft project will list individuals and/or companies who are experienced contributors to the software and can provide professional services
 
 &nbsp;
 
@@ -118,14 +119,16 @@ _Highlights_
 | | - Mobile versions for iPhone and Android |
 
 _Highlights_
-- Aim to meet all required sections of the Climate Database Management Systems Specifications
-- Software links into the relevant section of the specification
+- Aim to meet all required sections of the WMO Climate Data Management Systems Specifications thus becoming a WMO-compliant CDMS
+- Provide links into the relevant sections of the specification directly from Climsoft as appropriate
+- Native applications for desktop and mobile users in addition to web solution
 - Support for PostGIS database extension (in addition to MySQL, MariaDB and PostgreSQL) will allow advanced spatial queries on the server and support for storing, and operating on, gridded data
-- Access to additional features on mobile devices, e.g. option in app to take photo for station metadata, and ability to set alarm/reminders etc.
+- Interactive and customisable products available from within Climsoft CDMS
+- Access to additional features on mobile devices, e.g. option within app to take photo for inclusion in station metadata and ability to set alarm/reminders etc.
 
 ## Long-term support (LTS) releases
 
-From Climsoft 6.0 onwards, a new long-term release will be made every two years in time with the [Ubuntu long-term support release cycle](https://www.ubuntu.com/about/release-cycle).  We will support users to upgrade the operating system and other software dependencies including database and web servers.
+From Climsoft 6.0 onwards, a new long-term release will be made every two years in time with the [Ubuntu long-term support release cycle](https://www.ubuntu.com/about/release-cycle). The Climsoft project will support users to upgrade the server operating system and other software dependencies including database and web servers.
 
 _Rationale for long-term support (LTS) releases_ (adapted from [Wikipedia](https://en.wikipedia.org/wiki/Long-term_support#Rationale))
 
@@ -156,14 +159,14 @@ Version 7 will make use of the PostGIS spatial database extensions to PostgreSQL
 
 In Climsoft v4.x and v5.x we recommend that Climsoft Desktop for Windows is only used over a secure local area network (LAN) at a particular site, or over a virtual private network (VPN) when used from an external site connecting over the internet.
 
-Climsoft version 6 will support secure connections over the internet for Climsoft CDMS.
+Climsoft Web Entry and Climsoft CDMS will support secure connections over the internet.
 
 
 ## CDMS Specifications
 
-The Climsoft 5 Data Model changes are modifications to further support the CDMS specifications.
+The Climsoft 5 Data Model changes are being made in order to further increase support for the WMO CDMS specifications.
 
-An additional document will be prepared with summary tables to indicate where each version of Climsoft implements each section from the CDMS specifications:
+An additional document will be prepared to indicate where each version of Climsoft conforms to each section of the CDMS specifications, the following categories will be used:
 
 - Not started
 - Partially achieved
