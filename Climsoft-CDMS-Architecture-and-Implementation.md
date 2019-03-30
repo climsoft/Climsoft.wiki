@@ -27,13 +27,13 @@ Climsoft CDMS aims to implement all of the required sections of the [WMO Climate
 
 The software architecture for Climsoft CDMS is guided by the following principles:
 
-1. Be guided by the WMO Climate Data Management System Specifications
-2. Continue to build and utilise open source software
-3. Encourage progress towards [5* open data](https://5stardata.info/en/), e.g. pdf -> xls -> csv -> rdf -> lod (linked open data)
-4. Prioritise development of the Climsoft server software, including the API and business logic, first. Initially implementing a prototype (Climsoft Web Entry) with a disposable client
-5. Single solution/code base providing solutions for desktop, web and mobile without duplicating effort through maintaining separate codebases for different platforms
-6. Ensure that tools can continue to be used offline when internet connections are not available and synchronise data when a connection is available
-7. Consider whether microservices can be used instead of creating a single monolithic server-side architecture 
+1. _Specifications:_ Be guided by the WMO Climate Data Management System Specifications
+2. _Open source:_ Continue to build and utilise open source software
+3. _Open data:_ Encourage progress towards [5* open data](https://5stardata.info/en/), e.g. pdf -> xls -> csv -> rdf -> lod (linked open data)
+4. _API-first:_ Prioritise development of the Climsoft server software, including the API and business logic, first. Initially implementing a prototype client (Climsoft Web Entry)
+5. _Don't repeat yourself (DRY):_ Single solution/code base providing solutions for desktop, web and mobile without duplicating effort through maintaining separate codebases for different platforms
+6. _Offline-first:_ Ensure that tools can continue to be used offline when internet connections are not available and synchronise data when a connection is available
+7. _Microservices:_ Consider whether microservices can be used instead of creating a single monolithic server-side architecture 
 
 # Climsoft CDMS Server
 
@@ -95,8 +95,6 @@ A comparable scientific web framework in Python, that also has dual licencing, i
 
 Django (GeoDjango) became the clear choice of python framework due to its broad set of capabilities, prioritisation of security, potential for rapid development and overall flexibility. Although the Django framework is a suitable choice for delivering an API, its real strength will show when additional scientific and and geospatial capabilities are required.
 
-Section 11.1 of the The WMO Climate Data Management System Specifications discusses the need for a future Climate Data Framework spatial data infrastructure (SDI). By using Django as our primary framework we also ensure that the Django modules that were developed for [GeoNode](http://geonode.org/) would also be available for use in Climsoft CDMS (which shares the same dependencies and GPL v3 licence).
-
 Another advantage of adopting Django is that Met Services may find if relatively simmple to create a secondary web server that can host additional services for users that consume Climsoft data.  These services can be tailored to different user groups and provide bespoke tools and information.
 
 ## Application Programming Interface (API)
@@ -108,6 +106,21 @@ Possible libraries for creating Django REST APIs are listed at
 ### Django Rest Framework
 
 Django Rest Framework has been chosen over [the alternatives](https://djangopackages.org/grids/g/rest/) due to it being the mainstream solution and offering [self-describing APIs](https://stackoverflow.com/a/7518570/).
+
+## Climate Data Framework (SDI)
+
+Section 11.1 of the The WMO Climate Data Management System Specifications discusses the need for a future Climate Data Framework spatial data infrastructure (SDI).
+
+By using Django as our primary framework we also ensure that the Django modules that were developed for [GeoNode](http://geonode.org/) can also be available for use in Climsoft CDMS. GeoNode is built with Django, shares similar dependencies and has a GPL v3 licence.
+
+Due to the similarities, we can learn from decisions made in the current GeoNode implementation and the [discussions](https://github.com/GeoNode/geonode/issues/3228) and [vision](https://github.com/GeoNode/geonode-vision/) for the next major version.
+- Work has started on upgrading GeoNode to [Python 3](https://github.com/GeoNode/geonode/issues/4238) and [Django 2](https://github.com/GeoNode/geonode/issues/4276)
+- They are moving from AngularJS -> ReactJS because the most [feature rich map editor](https://github.com/GeoNode/geonode/issues/4129#issuecomment-478287777) that is available is written with React.
+- Removed bower and [replaced with yarn](https://github.com/GeoNode/geonode/pull/4246/commits/b695beb566565d83623a032e0634f7c8889f812e) (see also "[Bower is dead](https://snyk.io/blog/bower-is-dead/)")
+- [Behavior Driven Development (BDD) approach]()
+- GeoNode's [OpenAPI](https://github.com/GeoNode/geonode-api) (see: [swagger](https://swagger.io/docs/specification/about/)), see [pygeoapi](https://geopython.github.io/pygeoapi/) ([GitHub](https://github.com/geopython/pygeoapi), [presentation](https://geopython.github.io/pygeoapi/presentation/))
+
+Also note: The Django project [uses Transifex for translation](https://github.com/django/djangoproject.com#translation)
 
 ## Server-side solution
 
@@ -129,6 +142,9 @@ Currently, the anticipated main components of the server-side solution are:
 - [Memcached](https://memcached.org/)
 
 Provision and deployment can be handled by Ansible. It is anticipated that much of the work to set up production environments using the above libraries will be simplified by using [ansible-django-stack](https://github.com/jcalazan/ansible-django-stack).
+
+
+
 
 # Climsoft CDMS Client
 
