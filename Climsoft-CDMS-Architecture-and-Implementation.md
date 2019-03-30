@@ -38,64 +38,75 @@ The software architecture for Climsoft CDMS is guided by the following principle
 
 ## Operating Systems
 
-Recommend and supported Operating System
-
-Linux over Windows (open source principle, Linux is mainstream for web)
+Following principle #2, Climsoft CDMS recommends Linux over Windows for the main Climsoft server. To simplify support and maintainance we officially support a single version of Linux, but users may choose to deploy the software in different environments.
 
 ### Ubuntu
 
+The Ubuntu Linux operating system software has been chosen because:
+
 - Already in use by some Climsoft users
-- Defacto OS for geospatial (e.g. adopted for [OSGeo Live](https://live.osgeo.org)
-- Building software for Enterprise Linux like CentOS is more difficult
+- Ubuntu is the defacto OS for geospatial software on Linux (e.g. adopted for [OSGeo Live](https://live.osgeo.org) which is reference in the WMO CDMS specifications)
+- Building software for alternative, like Enterprise Linux (e.g. CentOS) is more difficult
 
 ## Databases
 
 ### PostgreSQL (PostGIS)
 
+The PostgreSQL database, with PostGIS spatial extension, is recommended for the Climsoft CDMS database server. PostGIS is the most mature spatial database and, at the time of writing, is the only option with support for [raster fields](https://docs.djangoproject.com/en/2.1/ref/contrib/gis/db-api/#raster-support) (required to suppord gridded data).
+
 ### MySQL / MariaDB
 
-[Issues](https://docs.djangoproject.com/en/2.1/ref/contrib/gis/db-api/#module-django.contrib.gis.db.backends)
+Climsoft CDMS will continue to support MySQL/MariaDB, however if is anticipated that some of the more advanced capabilities may not be available if these databases are chosen due to MySQL [not conforming to the OGC standard](https://docs.djangoproject.com/en/2.1/ref/contrib/gis/db-api/#mysql-spatial-limitations)
 
 ## Web server
 
 ### NGINX
 
-Most documentation for the modern frameworks switched to NGINX, Apache2 still the focus for traditional LAMP
+Most documentation for the modern frameworks now focuses on NGINX. Apache2 is still used for traditional Linux, Apache, MySQL, PHP (LAMP) implementations, but has mostly been superseded for other applications.
 
 ## Programming Languages
 
+A number of options have been considered for the primary server-side language including PHP (used by [CliDE CDMS](http://www.bom.gov.au/climate/pacific/about-clide.shtml)), Ruby of Rails, NodeJS and Python.
+
 ### Python
 
- vs Rails vs NodeJS
-
-Python scientific, geospatial, flexible
+Python 3 has been chosen as the primary server-side language due to it's strength in delivering robust web back-ends whilst also having an extremely rich set of scientific and geospatial libraries.  Python is equally suited to new programmers who require a simple way to get involved as it is to experience developers who require powerful capabilities and performance.
 
 ### R
 
-Existing products
+It is anticipated that other languages will be support on the Climsoft CDMS server. A key example is the R programming language which will be used alongside Python to create a set of existing products that are required.
 
 ## Frameworks
 
 [Python web frameworks](https://hackernoon.com/top-10-python-web-frameworks-to-learn-in-2018-b2ebab969d1a) include:
 
-- Microframeworks (e.g. Flask)
+- Microframeworks (e.g. [Flask](http://flask.pocoo.org/))
 - Full stack framework (e.g. Django)
-- Scientific/analytic frameworks (e.g. Dash)
+- Scientific/analytic frameworks (e.g. [Dash](https://plot.ly/products/dash/))
 
-### Django
+Microframeworks are a good choice for simple sites that are possible only required to expose an API. As the software becomes more extensive it is likely that many of the capabilities of a full stack framework would have to be recreated.
 
-- Using Django (GeoDjango) vs a lightweight microframework or scientific frameworks (e.g. Dash vs [Shiny](https://community.rstudio.com/t/discussion-when-is-shiny-a-good-choice-vs-when-is-it-not-the-right-tool-for-the-job/707))
-- Django pritorises security and development time. Extra capabilities already exist if required
-- Possibility of developing additional simple services in Django for Met Services that consume the Climsoft CDMS API
+At least one previous attempt to quickly create a prototype of a web front end for Climsoft used the [Shiny](https://shiny.rstudio.com/) scientific framework from RStudio.  R and Shiny have not chosen as the primary language and framework for Climsoft CDMS due to Shiny having a dual licence and concerns about [deploying the software](https://community.rstudio.com/t/discussion-when-is-shiny-a-good-choice-vs-when-is-it-not-the-right-tool-for-the-job/707) securely in production without relying on the ShinyApps proprietary cloud solution, or having to modify Shiny Server for enterprise use without users having to purchase licences for Shiny Server Pro. 
 
-## API
+A comparable scientific web framework in Python, that also has dual licencing, is [Dash](https://plot.ly/products/dash/)) created by Plotly.
 
-- Business logic in python, not in database and not in client
-- Possible [options](https://djangopackages.org/grids/g/rest/)
+### Django Framework
+
+Django (GeoDjango) became the clear choice of python framework due to its broad set of capabilities, prioritisation of security, potential for rapid development and overall flexibility. Although the Django framework is a suitable choice for delivering an API, its real strength will show when additional scientific and and geospatial capabilities are required.
+
+Section 11.1 of the The WMO Climate Data Management System Specifications discusses the need for a future Climate Data Framework spatial data infrastructure (SDI). By using Django as our primary framework we also ensure that the Django modules that were developed for [GeoNode](http://geonode.org/) would also be available for use in Climsoft CDMS (which shares the same dependencies and GPL v3 licence).
+
+Another advantage of adopting Django is that Met Services may find if relatively simmple to create a secondary web server that can host additional services for users that consume Climsoft data.  These services can be tailored to different user groups and provide bespoke tools and information.
+
+## Application Programming Interface (API)
+
+The intention of the Climsoft CDMS API is to provide secure and controlled access to the Climsoft database via a single route. CDMSs have complex business logic and it is important that this is not enforced solely by the database or implemented only in a single client.
+
+Possible libraries for creating Django REST APIs are listed at 
 
 ### Django Rest Framework
 
-[vs TastyPie](https://stackoverflow.com/questions/7303313/what-are-the-differences-between-django-tastypie-and-djangorestframework)
+Django Rest Framework has been chosen over [the alternatives](https://djangopackages.org/grids/g/rest/) due to it being the mainstream solution and offering [self-describing APIs](https://stackoverflow.com/a/7518570/).
 
 ## Server-side solution
 
@@ -116,8 +127,11 @@ Currently, the anticipated main components of the server-side solution are:
 - [Virtualenv](https://pypi.org/project/virtualenv/)
 - [Memcached](https://memcached.org/)
 
+Provision and deployment can be handled by Ansible. It is anticipated that much of the work to set up production environments using the above libraries will be simplified by using [ansible-django-stack])https://github.com/jcalazan/ansible-django-stack).
 
 # Climsoft CDMS Client
+
+**This section is still being developed**
 
 - Single solution/code base
 - Hybrid app (Cordova/Ionic) vs Native / React Native
@@ -127,8 +141,9 @@ From the outset, recognising that a lightweight prototype web client may exist f
 
 ### Angular
 
-- Web
-- ReactJS and React Native
+Both Angular and ReactJS can use service workers to allow offline use.
+
+ReactJS may have the advantage of simplifying the use of React Native (to create native versions for mobile) instead of hybrid solutions created using Apache Cordova.
 
 ### Ionic
 
