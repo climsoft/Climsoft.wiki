@@ -113,11 +113,16 @@ Section 11.1 of the The WMO Climate Data Management System Specifications discus
 
 By using Django as our primary framework we also may benefit from Django modules that were developed for [GeoNode](http://geonode.org/). GeoNode is built with Django, shares similar dependencies and has a GPL v3 licence. See [dependencies](http://docs.geonode.org/en/master/tutorials/admin/install/dependencies.html) (e.g. currently Python 2.7), [core Django modules](http://docs.geonode.org/en/master/tutorials/devel/devel_core/coremodules.html) and [requirements*.txt](https://github.com/GeoNode/geonode/blob/master/requirements.txt).
 
+Climsoft CDMS potentially fits the GeoNode 3 architure vision, and would be a good fit as a "Downstream project - Django project with PostGIS backend". GeoNode 3 does not currently exist but, given the existing parallels, there may be benefits to aligning our architecture further.
+
+![GeoNode vision architecture](https://github.com/GeoNode/geonode-vision/blob/master/GeoNode3_Vision_Architecture.jpg)
+
 Due to the similarities, we can learn from decisions made in the current GeoNode implementation and the [discussions](https://github.com/GeoNode/geonode/issues/3228) and [vision](https://github.com/GeoNode/geonode-vision/) for the next major version.
 - Work has started on upgrading GeoNode to [Python 3](https://github.com/GeoNode/geonode/issues/4238) and [Django 2](https://github.com/GeoNode/geonode/issues/4276)
-- They are moving from AngularJS -> ReactJS because the most [feature rich map editor](https://github.com/GeoNode/geonode/issues/4129#issuecomment-478287777) that is available is written with React.
-- Removed bower and [replaced with yarn](https://github.com/GeoNode/geonode/pull/4246/commits/b695beb566565d83623a032e0634f7c8889f812e) (see also "[Bower is dead](https://snyk.io/blog/bower-is-dead/)")
-- [Behavior Driven Development (BDD) approach]()
+- They are moving from AngularJS -> ReactJS. The most [feature rich map editor](https://github.com/GeoNode/geonode/issues/4129#issuecomment-478287777) that is currently available is written with React, but it sounds like the whole UI is moving to ReactJS ("Refactor existing modules into React Components")
+- Removed bower and replaced with WebPack and [Yarn](https://github.com/GeoNode/geonode/pull/4246/commits/b695beb566565d83623a032e0634f7c8889f812e) (see also "[Bower is dead](https://snyk.io/blog/bower-is-dead/)")
+- #4129 also removed requirejs/[AMD](https://en.m.wikipedia.org/wiki/Asynchronous_module_definition) due to other build systems, NPM and WebPack ([RequireJS/AMD are dying](https://www.reddit.com/r/javascript/comments/46sbd2/is_amd_requirejs_dying/) replaced by ES6 vs commonjs)
+- [Behavior Driven Development (BDD) approach](https://github.com/GeoNode/geonode-vision/blob/master/geonode-vision.md#behavior-driven-development) using Python [Behave](http://pythonhosted.org/behave/index.html) or similar library
 - GeoNode's [OpenAPI](https://github.com/GeoNode/geonode-api) (see: [swagger](https://swagger.io/docs/specification/about/)), see [pygeoapi](https://geopython.github.io/pygeoapi/) ([GitHub](https://github.com/geopython/pygeoapi), [presentation](https://geopython.github.io/pygeoapi/presentation/))
 
 Also note: The Django project [uses Transifex for translation](https://github.com/django/djangoproject.com#translation)
