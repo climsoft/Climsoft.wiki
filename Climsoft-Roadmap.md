@@ -100,7 +100,7 @@ _Highlights_
 When Climsoft CDMS contains all of the functionality of the original Climsoft Desktop for Windows we will retire the desktop version and assist users to migrate to Climsoft CDMS. Climsoft Desktop for Windows will continue to be supported for a two year period whilst users are migrated to the latest version.
 
 _Highlights_
-- Introduction of Climsoft CDMS, a multi-device solution that allows users to enter data via phones, tables, laptops and desktop computers
+- Introduction of Climsoft CDMS, a multi-device solution that allows users to enter data via phones, tablets, laptops and desktop computers
 - Long-term support (LTS) releases every two years
 - Initial support for spatial operations through the PostGIS extension for PostgreSQL and capabilities to process and store gridded data
 - Standard products, with default options, will be available within Climsoft CDMS without the need for he user to install additional software. R-Instat libraries will be used to generate products directly on the server
