@@ -6,7 +6,7 @@ There have been a few changes since this diagram was produced, but overall it st
 
 The central aspect of the Climsoft data model is a single observations table (`observationfinal`), this records:
 - Station Id (`recordedFrom`)
-- Element Id (`recordedBy`), e.g. Maximum temperature, Precipitation total etc.
+- Element Id (`recordedBy`), e.g. Maximum temperature, Total precipitation etc.
 - Duration of observation (`period`), e.g. hourly, daily
 - Observation date and time (`obsDateTime`)
 - Observation value (`obsValue`)
