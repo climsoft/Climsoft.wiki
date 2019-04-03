@@ -73,47 +73,49 @@ The Web Services module will be incorporated into Climsoft CDMS server using exi
 | Web Feature Service  | WFS     | 8.1.1.2               | Recommended    |       |
 | Web Coverage Service | WCS     | 8.1.1.3 / 8.1.1.5     | Recommended    | Including [NetCDF](https://docs.geoserver.org/latest/en/user/extensions/netcdf-out/index.html) |
 
-## Operating Systems
+## Technologies
 
-Following principle #2, Climsoft CDMS recommends Linux over Windows for the main Climsoft CDMS server. To simplify support and maintainance we officially support a single version of Linux, but users may choose to deploy the software in different environments.
+### Operating Systems
 
-### Ubuntu
+Following principle 2, Climsoft CDMS recommends the Linux operating system over Microsoft Windows for the main Climsoft CDMS server. To simplify support and maintainance we will officially support a single version of Linux, but users may choose to deploy the software in different environments.
+
+#### Ubuntu
 
 The Ubuntu Linux operating system software has been chosen because:
 
-- Already in use by some Climsoft users
+- It is already in use by some Climsoft users
 - Ubuntu is the defacto OS for geospatial software on Linux (e.g. adopted for [OSGeo Live](https://live.osgeo.org) which is reference in the WMO CDMS specifications)
-- Building software for alternative, like Enterprise Linux (e.g. CentOS) is more difficult
+- Building software for alternative operating systems, like Enterprise Linux (e.g. CentOS), is more difficult
 
-## Databases
+### Databases
 
-### PostgreSQL (PostGIS)
+#### PostgreSQL (PostGIS)
 
-The PostgreSQL database, with PostGIS spatial extension, is recommended for the Climsoft CDMS database server. PostGIS is the most mature spatial database and, at the time of writing, is the only option with support for [raster fields](https://docs.djangoproject.com/en/2.1/ref/contrib/gis/db-api/#raster-support) (required to suppord gridded data).
+The PostgreSQL database, with PostGIS spatial extension, is recommended for the Climsoft CDMS database server. PostGIS is the most mature open source spatial database and, at the time of writing, is the only option with support for [raster fields](https://docs.djangoproject.com/en/2.1/ref/contrib/gis/db-api/#raster-support) (required to support gridded data).
 
-### MySQL / MariaDB
+#### MySQL / MariaDB
 
-Climsoft CDMS will continue to support MySQL/MariaDB, however if is anticipated that some of the more advanced capabilities may not be available if these databases are chosen due to MySQL [not conforming to the OGC standard](https://docs.djangoproject.com/en/2.1/ref/contrib/gis/db-api/#mysql-spatial-limitations)
+Climsoft CDMS will continue to support MySQL/MariaDB, however it is anticipated that some of the more advanced capabilities may not be available if these databases are chosen due to MySQL [not conforming to the OGC standard](https://docs.djangoproject.com/en/2.1/ref/contrib/gis/db-api/#mysql-spatial-limitations)
 
-## Web server
+### Web server
 
-### NGINX
+#### NGINX
 
-Most documentation for the modern frameworks now focuses on NGINX. Apache2 is still used for traditional Linux, Apache, MySQL, PHP (LAMP) implementations, but has mostly been superseded for other applications.
+Most documentation for the modern frameworks now focuses on NGINX. Apache2 is still used for traditional Linux, Apache, MySQL and PHP (LAMP) implementations, but has mostly been superseded for other applications.
 
-## Programming Languages
+### Programing Languages
 
-A number of options have been considered for the primary server-side language including PHP (used by [CliDE CDMS](http://www.bom.gov.au/climate/pacific/about-clide.shtml)), Ruby of Rails, NodeJS and Python.
+A number of options have been considered for the primary server-side programing language including PHP (used by [CliDE CDMS](http://www.bom.gov.au/climate/pacific/about-clide.shtml)), Ruby of Rails, NodeJS and Python.
 
-### Python
+#### Python
 
-Python 3 has been chosen as the primary server-side language due to it's strength in delivering robust web back-ends whilst also having an extremely rich set of scientific and geospatial libraries.  Python is equally suited to new programmers who require a simple way to get involved as it is to experience developers who require powerful capabilities and performance.
+Python 3 has been chosen as the primary server-side language due to it's strength in delivering robust web back-ends whilst also having an extremely rich set of scientific and geospatial libraries. Python is equally suited to new programmers who require a simple way to get involved as it is to experience developers who require powerful capabilities and performance.
 
-### R
+#### R
 
 It is anticipated that other languages will be support on the Climsoft CDMS server. A key example is the R programming language which will be used alongside Python to create a set of existing products that are required.
 
-## Frameworks
+### Frameworks
 
 [Python web frameworks](https://hackernoon.com/top-10-python-web-frameworks-to-learn-in-2018-b2ebab969d1a) include:
 
@@ -127,23 +129,21 @@ At least one previous attempt to quickly create a prototype of a web front end f
 
 A comparable scientific web framework in Python, that also has dual licencing, is [Dash](https://plot.ly/products/dash/)) created by Plotly.
 
-### Django Framework
+#### Django Framework
 
 Django (GeoDjango) became the clear choice of python framework due to its broad set of capabilities, prioritisation of security, potential for rapid development and overall flexibility. Although the Django framework is a suitable choice for delivering an API, its real strength will show when additional scientific and and geospatial capabilities are required.
 
 Another advantage of adopting Django is that Met Services may find if relatively simmple to create a secondary web server that can host additional services for users that consume Climsoft data.  These services can be tailored to different user groups and provide bespoke tools and information.
 
-## Application Programming Interface (API)
+### Application Programming Interface (API)
 
-The intention of the Climsoft CDMS API is to provide secure and controlled access to the Climsoft database via a single route. CDMSs have complex business logic and it is important that this is not enforced solely by the database or implemented only in a single client.
+The intention of the Climsoft CDMS API is to provide secure and controlled access to the Climsoft database via a single interface. CDMSs have complex business logic and it is important that this is not enforced solely by the database or implemented only in a single client.
 
-Possible libraries for creating Django REST APIs are listed at 
-
-### Django Rest Framework
+#### Django Rest Framework
 
 Django Rest Framework has been chosen over [the alternatives](https://djangopackages.org/grids/g/rest/) due to it being the mainstream solution and offering [self-describing APIs](https://stackoverflow.com/a/7518570/).
 
-## Climate Data Framework (SDI)
+### Climate Data Framework (SDI)
 
 Section 11.1 of the The WMO Climate Data Management System Specifications discusses the need for a future Climate Data Framework spatial data infrastructure (SDI).
 
@@ -163,7 +163,7 @@ Due to the similarities, we can learn from decisions made in the current GeoNode
 
 Also note: The Django project [uses Transifex for translation](https://github.com/django/djangoproject.com#translation)
 
-## Server-side solution
+### Sunmary of server-side technologies
 
 Currently, the anticipated main components of the server-side solution are:
 
@@ -185,14 +185,16 @@ Currently, the anticipated main components of the server-side solution are:
 Provision and deployment can be handled by Ansible. It is anticipated that much of the work to set up production environments using the above libraries will be simplified by using [ansible-django-stack](https://github.com/jcalazan/ansible-django-stack).
 
 
-
-
 # Climsoft CDMS Client
+
+---
+This section on the Climsoft CDMS Client has not yet been completed
+
+---
 
 The aim of the Climsoft CDMS client is to develop and maintain a single solution/code base whilst eventually being able to provide multi-platform solutions for desktop, web and mobile.
 
 The main principle of the client is to ensure that users can still use the software offline when they have limited internet connectivity.
-
 
 - Hybrid app (Cordova/Ionic) vs Native / React Native
 - Offline-first
