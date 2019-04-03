@@ -16,5 +16,3 @@ The central aspect of the Climsoft data model is a single observations table (`o
 We then have tables to store related metadata, including tables for station information, station history, element metadata, instrument metadata etc.
 
 The current database schema (SQL) can always be downloaded from the [database releases page](https://github.com/opencdms/climsoft-database/releases).
-
-Updates to the data model are discussed as part of the [Climsoft road map](https://github.com/opencdms/Climsoft/wiki/Roadmap-overview). We very much welcome suggestions for data model improvements.
