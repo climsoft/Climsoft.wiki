@@ -37,6 +37,16 @@ The software architecture for Climsoft CDMS is guided by the following principle
 
 # Climsoft CDMS Server
 
+![Climsoft CDMS Server architecture](https://raw.githubusercontent.com/opencdms/climsoft.org/master/wiki/climsoft_server_architecture.png)
+
+Climsoft server is designed with optional modules to expose the CDMS API, Progressive Web Application and Web Services over HTTPS.
+
+Install one or more instances of Climsoft server:
+- Locally, on a physical server in a server room
+- Nationally in data centre on a dedicated server of virtual private server (VPS)
+- Regionally/internationally, e.g. in the cloud
+
+
 ## Operating Systems
 
 Following principle #2, Climsoft CDMS recommends Linux over Windows for the main Climsoft server. To simplify support and maintainance we officially support a single version of Linux, but users may choose to deploy the software in different environments.
