@@ -5,7 +5,7 @@
 
 # Overview
 
-Climsoft was originally implemented using the Microsoft Access database and evolved to use Visual Basic and MySQL. Version 4 was rewritten in Visual Basic .NET and released as open source aoftware under a [GPL v3](https://www.gnu.org/licenses/gpl-3.0.en.html) licence.
+Climsoft was originally implemented using the Microsoft Access database and evolved to use Visual Basic and MySQL. Version 4 was rewritten in Visual Basic .NET and released as open source software under a [GPL v3](https://www.gnu.org/licenses/gpl-3.0.en.html) licence.
 
 This document outlines implementational details for a future version of the software called _Climsoft CDMS_.
 
@@ -18,7 +18,7 @@ The Climsoft [5 year roadmap](https://github.com/opencdms/Climsoft/wiki/Climsoft
 Climsoft CDMS is intended to have a single code base (simplifying development) whilst providing web, desktop and mobile apps on multiple platforms including:
 
 - Desktop solutions for Windows, Linux and MacOS
-- Mobile app versions for iPhone and Android, available through app stores
+- Mobile app versions for iOS and Android
 - A fully functional version accessible over the web that can also be used offline when a connection to the internet is not available.
 
 Climsoft CDMS aims to implement all of the required sections of the [WMO Climate Data Management System Specifications](http://www.wmo.int/pages/prog/wcp/wcasp/RA-I/documents/reference_materials/climate_data_monitoring/CDMS/wmo_1131_en.pdf) and become a WMO-certified CDMS.
@@ -27,9 +27,9 @@ Climsoft CDMS aims to implement all of the required sections of the [WMO Climate
 
 The software architecture for Climsoft CDMS is guided by the following principles:
 
-1. _Compliance:_ Guided by the WMO Climate Data Management System Specifications
+1. _Compliance:_ Conforms to the WMO Climate Data Management System Specifications
 2. _Open source:_ Continue to build and utilise open source software
-3. _Open data:_ Encourage progress towards [5* open data](https://5stardata.info/en/), e.g. pdf -> xls -> csv -> rdf -> lod (linked open data)
+3. _Open data:_ Encourage progress towards [5* open data](https://5stardata.info/en/)
 4. _API-first:_ Prioritise development of the Climsoft CDMS server software, including the API and business logic, first. Initially implementing a prototype client for Climsoft Web Entry
 5. _Don't repeat yourself (DRY):_ Single solution/code base providing solutions for desktop, web and mobile without duplicating effort by maintaining separate code bases for different platforms
 6. _Offline-first:_ Ensure that tools can continue to be used offline when internet connections are not available and synchronise data when a connection is available
@@ -39,32 +39,32 @@ The software architecture for Climsoft CDMS is guided by the following principle
 
 Climsoft CDMS Server can be installed nationally, on a physical machine in a server room, or in the cloud (or a combination of both).
 
-Each installation can include one or more modules designed to expose the CDMS API, the web application and web services as microservices. All external connections are served over secure HTTPS.
+Each server installation can include one or more componets designed to expose the CDMS API, the web application and web services as microservices. All external connections are served over secure HTTPS.
 
 ![Climsoft CDMS Server architecture](https://raw.githubusercontent.com/opencdms/climsoft.org/master/wiki/climsoft_server_architecture.png)
 
-## CDMS API module
+## CDMS API component
 
-Central to Climsoft CDMS Server is the code CDMS API module. All request for data will be made through API calls. Since all data requests pass through the API layer, the CDMS API module can implement and enforce all of the business logic that is required. This means that core business logic does not have to be implemented in clients or enforced solely by the database.
+Central to Climsoft CDMS Server is the core CDMS API component. All request for data will be made through Web API calls. Since all data requests pass through the API layer, the CDMS API componet will be responsible for implementing and enforcing all of the business logic that is required. This means that core business logic will not be implemented in clients or enforced solely by the database.
 
-## Web App module
+## Web App component
 
-The Web Application module is responsible for Single Page Application ([SPA](https://en.wikipedia.org/wiki/Single-page_application)) Progressive Web App ([PWA](https://en.wikipedia.org/wiki/Progressive_web_applications)). Unlike class web applications, the progressive application will have the following [characteristics](https://en.wikipedia.org/wiki/Progressive_web_applications#Characteristics):
+The Web Application component is responsible for delivering a Single Page Application ([SPA](https://en.wikipedia.org/wiki/Single-page_application)) Progressive Web App ([PWA](https://en.wikipedia.org/wiki/Progressive_web_applications)). Unlike classical web applications, the progressive application will have the following [characteristics](https://en.wikipedia.org/wiki/Progressive_web_applications#Characteristics):
 
 - **Progressive** — Work for every user, regardless of browser choice
 - **Responsive** — Fit any form factor: desktop, mobile or tablet
 - **Connectivity independent** — Work offline, or on low quality networks.
 - **App-like** — Feel like an app to the user with app-style interactions and navigation
-- **Fresh** — Always up-to-date due to over the air (OTA) updates
+- **Fresh** — Always up-to-date due to Over The Air (OTA) updates
 - **Safe** — Served via HTTPS to prevent snooping and ensure content hasn't been tampered with
-- **Discoverable** — Are identifiable as “applications” thanks to W3C manifests allowing search engines to find them
+- **Discoverable** — Identifiable as an “application” thanks to W3C manifests allowing search engines to find it
 - **Re-engageable** — Make re-engagement easy through features like push notifications
-- **Installable** — Allow users to “keep” apps they find most useful on their home screen without the hassle of an app store
-- **Linkable** — Easily shared via a URL and do not require complex installation
+- **Installable** — Allow users to keep apps they find most useful on their home screen without the hassle of an app store
+- **Linkable** — Easily shared via a URL and does not require complex installation
 
-## Web Services module
+## Web Services component
 
-The Web Services module will be incorporated into Climsoft CDMS server using existing modules that have been created for GeoNode (see [Climate Data Framework](#climate-data-framework-sdi) below). This can include:
+The Web Services component will be incorporated into Climsoft CDMS server using existing modules that have been created for GeoNode (see [Climate Data Framework](#climate-data-framework-sdi) below). This can include:
 
 | OGC Service          | Acronym | Specification section | Classification | Notes |
 |----------------------|---------|-----------------------|----------------|-------|
