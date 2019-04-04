@@ -204,6 +204,11 @@ The components of an offline-first application are described well in the [Offlin
 
 ## JavaScript frameworks
 
+Essential reading:
+- [The Brutal Lifecycle of JavaScript Frameworks](https://stackoverflow.blog/2018/01/11/brutal-lifecycle-javascript-frameworks/)
+- [Why Is React More Popular Than Angular?](https://jsreport.io/why-is-react-more-popular-than-angular/)
+- [How Is React Different from Vue?](https://jsreport.io/how-is-react-different-from-vue/)
+
 Both Angular and ReactJS can be used to develop progressive web apps that use service workers to allow offline use.
 
 |   | Angular | ReactJS |
@@ -213,7 +218,7 @@ Both Angular and ReactJS can be used to develop progressive web apps that use se
 | Approach | Opinionated, one way to do something | Unopinionated, many approaches |
 | Barriers | Steep initial learning curve, but becomes easier due to everything included | Easier initial adoption, but becomes harder due to need to research the best way to implement something |
 | Upgrades | Potentially easier to upgrade because all components of the framework get updated together | Harder to upgrade when third-party modules are not updated in time with the main ReactJS releases |
-| [Hybrid development](https://codeburst.io/why-and-when-cordova-is-better-then-react-native-2519852ae06a) | [Cordova](https://cordova.apache.org/docs/en/latest/guide/next/#best-practices-for-cordova-apps) / [[Ionic](https://ionicframework.com/docs/v1/guide/preface.html#building-hybrid-apps-with-ionic) | Cordova / Ionic ([v4+](https://blog.ionicframework.com/ionic-2017-18-roadmap/) or [third-party](http://reactionic.github.io/)) | 
+| [Hybrid development](https://codeburst.io/why-and-when-cordova-is-better-then-react-native-2519852ae06a) | [Cordova](https://cordova.apache.org/docs/en/latest/guide/next/#best-practices-for-cordova-apps) / [Ionic](https://ionicframework.com/docs/v1/guide/preface.html#building-hybrid-apps-with-ionic) | Cordova / Ionic ([v4+](https://blog.ionicframework.com/ionic-2017-18-roadmap/) or [third-party](http://reactionic.github.io/)) | 
 | Native deployment | Third-party [NaticeScript](https://www.nativescript.org/) | [React Native](https://facebook.github.io/react-native/) |
 
 Current main considerations:
