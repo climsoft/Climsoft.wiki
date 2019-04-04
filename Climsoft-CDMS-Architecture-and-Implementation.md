@@ -217,7 +217,7 @@ Both Angular and ReactJS can be used to develop progressive web apps that use se
 | Core size | Large MVC framework "batteries included" | Smaller core, focused on delivering Views |
 | Type      | Framework (inversion of control) | Library |
 | Language | Typescript | JavaScript (/TypeScript) |
-| Paradigm | Object Oriented Programming (OOP) | Functional Programming (FP), [portability](https://drboolean.gitbooks.io/mostly-adequate-guide-old/content/ch3.html#the-case-for-purity)|
+| Paradigm | Object Oriented Programming (OOP) | Functional Programming (FP), [portable/testable](https://drboolean.gitbooks.io/mostly-adequate-guide-old/content/ch3.html#the-case-for-purity)|
 | Approach | Opinionated, one way to do something | Unopinionated, many approaches |
 | Barriers | Steep initial learning curve, but becomes easier due to everything included | Easier initial adoption, but becomes harder due to need to research the best way to implement something |
 | Upgrades | Potentially easier to upgrade because all components of the framework get updated together | Harder to upgrade when third-party modules are not updated in time with the main ReactJS releases |
