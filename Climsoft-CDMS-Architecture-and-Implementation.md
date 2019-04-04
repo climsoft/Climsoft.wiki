@@ -196,14 +196,18 @@ The aim of the Climsoft CDMS client is to develop and maintain a single solution
 
 The main principle of the client is to ensure that users can still use the software offline when they have limited internet connectivity.
 
-- Hybrid app (Cordova/Ionic) vs Native / React Native
-- Offline-first
+Initially a lightweight prototype web client will be created that does not implement all of the features of a progressive web application, but  can be deployed to early adopters and also used for testing API and business logic (principle #3).
 
-From the outset, recognising that a lightweight prototype web client may exist for a short time primarily for testing API and business logic (principle #3).
+## JavaScript frameworks
 
-### Angular
+Both Angular and ReactJS can be used to develop progresive web apps that use service workers to allow offline use.
 
-Both Angular and ReactJS can use service workers to allow offline use.
+|   | Angular | ReactJS |
+|---|---------|---------|
+| Created by | Google | Facebook |
+| Core size | Large MVC framework, batteries included | Smaller core, focused on delivering Views |
+| Approach | Opinionated, one way to do something | Unopinionated, many approaches |
+| Barriers | Steap initial learning curve, becomes easier due to everything included | |
 
 ReactJS may have the advantage of simplifying the use of React Native (to create native versions for mobile) instead of hybrid solutions created using Apache Cordova.
 
