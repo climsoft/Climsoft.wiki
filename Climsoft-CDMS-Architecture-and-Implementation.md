@@ -198,6 +198,10 @@ The main principle of the client is to ensure that users can still use the softw
 
 Initially a lightweight prototype web client will be created that does not implement all of the features of a progressive web application, but  can be deployed to early adopters and also used for testing API and business logic (principle #3).  Longer term, a modern JavaScript framework will be used to create a single page application progressive web application that can be deployed to multiple platforms.
 
+## Developing for offline
+
+The components of an offline-first application are described well in the [Offline Web Applications](https://eu.udacity.com/course/offline-web-applications--ud899) Udacity course.
+
 ## JavaScript frameworks
 
 Both Angular and ReactJS can be used to develop progressive web apps that use service workers to allow offline use.
@@ -216,8 +220,9 @@ Current main considerations:
 
 |         | Advantages | Disadvantages |
 |---------|------------|---------------|
-| Angular | Compelling due to provision of an entire ecosystem that is all updated together | Do we need everything provided? E.g. Our Models will be developed and managed in Django, the JavaScript framework is only really needed to consume the CDMS API |
-| ReactJS | The smaller core contains the main components we need | |
-|         | Parallel projects like GeoNode are [converting client-side](https://github.com/GeoNode/geonode/issues/4129) code to ReactJS | |
+| Angular | Compelling due to provision of an entire ecosystem | Do we need everything provided? E.g. Our Models will be developed and managed in Django, the JavaScript framework is only really needed to consume the CDMS API |
+|         | All components are updated together with release updates | Steep learning curve, possibly focusing on components that we will not require much use of |
+| ReactJS | The smaller core contains the main components we need | Risk of a steep learning curve later in the project when possible solutions need to be researched |
+|         | Parallel projects like GeoNode are [converting client-side](https://github.com/GeoNode/geonode/issues/4129) code to ReactJS | Concerns that contributed modules may not be updated inline with ReactJS releases or may become unsupported |
 
 Other lighter-weight JavaScript frameworks have also been considered from [Vue.js](https://vuejs.org/) to [jQuery Mobile](http://jquerymobile.com/).
