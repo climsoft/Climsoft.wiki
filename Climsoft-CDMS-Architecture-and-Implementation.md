@@ -196,24 +196,28 @@ The aim of the Climsoft CDMS client is to develop and maintain a single solution
 
 The main principle of the client is to ensure that users can still use the software offline when they have limited internet connectivity.
 
-Initially a lightweight prototype web client will be created that does not implement all of the features of a progressive web application, but  can be deployed to early adopters and also used for testing API and business logic (principle #3).
+Initially a lightweight prototype web client will be created that does not implement all of the features of a progressive web application, but  can be deployed to early adopters and also used for testing API and business logic (principle #3).  Longer term, a modern JavaScript framework will be used to create a single page application progressive web application that can be deployed to multiple platforms.
 
 ## JavaScript frameworks
 
-Both Angular and ReactJS can be used to develop progresive web apps that use service workers to allow offline use.
+Both Angular and ReactJS can be used to develop progressive web apps that use service workers to allow offline use.
 
 |   | Angular | ReactJS |
 |---|---------|---------|
 | Created by | Google | Facebook |
-| Core size | Large MVC framework, batteries included | Smaller core, focused on delivering Views |
+| Core size | Large MVC framework "batteries included" | Smaller core, focused on delivering Views |
 | Approach | Opinionated, one way to do something | Unopinionated, many approaches |
-| Barriers | Steap initial learning curve, becomes easier due to everything included | |
+| Barriers | Steep initial learning curve, but becomes easier due to everything included | Easier initial adoption, but becomes harder due to need to research the best way to implement something |
+| Upgrades | Potentially easier to upgrade because all components of the framework get updated together | Harder to upgrade when third-party modules are not updated in time with the main ReactJS releases |
+| [Hybrid development](https://codeburst.io/why-and-when-cordova-is-better-then-react-native-2519852ae06a) | [Cordova](https://cordova.apache.org/docs/en/latest/guide/next/#best-practices-for-cordova-apps) / [[Ionic](https://ionicframework.com/docs/v1/guide/preface.html#building-hybrid-apps-with-ionic) | Cordova / Ionic ([v4+](https://blog.ionicframework.com/ionic-2017-18-roadmap/) or [third-party](http://reactionic.github.io/)) | 
+| Native deployment | Third-party [NaticeScript](https://www.nativescript.org/) | [React Native](https://facebook.github.io/react-native/) |
 
-ReactJS may have the advantage of simplifying the use of React Native (to create native versions for mobile) instead of hybrid solutions created using Apache Cordova.
+Current main considerations:
 
-### Ionic
+|         | Advantages | Disadvantages |
+|---------|------------|---------------|
+| Angular | Compelling due to provision of an entire ecosystem that is all updated together | Do we need everything provided? E.g. Our Models will be developed and managed in Django, the JavaScript framework is only really needed to consume the CDMS API |
+| ReactJS | The smaller core contains the main components we need | |
+|         | Parallel projects like GeoNode are [converting client-side](https://github.com/GeoNode/geonode/issues/4129) code to ReactJS | |
 
-- Ionic components vs bootstrap?
-- Hybrid apps targeting mobile (smart phone / tablet). App can access camera, and reminders etc.
-- Android, iOS
-- Desktop (Electron)
+Other lighter-weight JavaScript frameworks have also been considered from [Vue.js](https://vuejs.org/) to [jQuery Mobile](http://jquerymobile.com/).
