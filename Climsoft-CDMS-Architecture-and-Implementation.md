@@ -226,3 +226,18 @@ Current main considerations:
 |         | Parallel projects like GeoNode are [converting client-side](https://github.com/GeoNode/geonode/issues/4129) code to ReactJS | Concerns that contributed modules may not be updated inline with ReactJS releases or may become unsupported |
 
 Other lighter-weight JavaScript frameworks have also been considered from [Vue.js](https://vuejs.org/) to [jQuery Mobile](http://jquerymobile.com/).
+
+## Targeting multi-platform
+
+Targeting multi-platform gives key advantages:
+- Users of the App can have additional advantages, like direct access to camera to upload photos to metadata, receiving reminders and receive push notifications
+
+### Apache Cordova
+
+Cordova allows use to develop a single codebase that can be deployed on desktop, mobile or web. This will allow the creation of desktop and mobile apps instead of relying on templates to produce mobile websites. The user therefore doesn't  have to use the application in a mobile browser app like Chrome or Safari, but rather an app is created in the low-level "[browser shell](https://ionicframework.com/docs/v1/guide/preface.html#why-did-we-build-ionic)" (like iOS’s UIWebView or Android’s WebView).
+
+### Ionic framework
+
+Ionic is a [front-end UI framework](https://ionicframework.com/docs/v1/guide/preface.html#what-is-ionic-and-where-does-it-fit) that builds on Apache Cordova and the JavaScript framework with additional components to improve the look and feel and UI interactions.
+
+From version 4 onwards, the Ionic framework can be used with both Angular and ReactJS.
