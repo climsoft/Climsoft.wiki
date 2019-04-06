@@ -218,7 +218,7 @@ Both Angular and ReactJS can be used to develop progressive web apps that use se
 | Type      | Framework (inversion of control) | Library |
 | Language | Typescript | JavaScript (/TypeScript) |
 | Paradigm | Object Oriented Programming (OOP) | Functional Programming (FP), [portable/testable](https://drboolean.gitbooks.io/mostly-adequate-guide-old/content/ch3.html#the-case-for-purity)|
-| Approach | Opinionated, one way to do something | Unopinionated, many approaches |
+| Approach | Highly opinionated, one way to do something | Unopinionated, many approaches |
 | Barriers | Steep initial learning curve, but becomes easier due to everything included | Easier initial adoption, but becomes harder due to need to research the best way to implement something |
 | Upgrades | Potentially easier to upgrade because all components of the framework get updated together | Harder to upgrade when third-party modules are not updated in time with the main ReactJS releases |
 | [Hybrid development](https://codeburst.io/why-and-when-cordova-is-better-then-react-native-2519852ae06a) | [Cordova](https://cordova.apache.org/docs/en/latest/guide/next/#best-practices-for-cordova-apps) / [Ionic](https://ionicframework.com/docs/v1/guide/preface.html#building-hybrid-apps-with-ionic) | Cordova / Ionic ([v4+](https://blog.ionicframework.com/ionic-2017-18-roadmap/) or [third-party](http://reactionic.github.io/)) | 
@@ -233,16 +233,16 @@ Current main considerations:
 | ReactJS | The smaller core contains the main components we need | Risk of a steep learning curve later in the project when possible solutions need to be researched |
 |         | Parallel projects like GeoNode are [converting client-side](https://github.com/GeoNode/geonode/issues/4129) code to ReactJS | Concerns that contributed modules may not be updated inline with ReactJS releases or may become unsupported |
 
-Other lighter-weight JavaScript frameworks have also been considered from [Vue.js](https://vuejs.org/) to [jQuery Mobile](http://jquerymobile.com/).
+Other lighter-weight JavaScript frameworks have also been considered from [Vue.js](https://vuejs.org/) to [jQuery Mobile](http://jquerymobile.com/). Among the smaller JS frameworks Vue.js certainly shows a lot of potential, especially the soon-to-be-released Vue.js 2.0. Vue has currently been ruled out for this risk-adverse project due to it's lower overall market share, but this situation may change in the future. 
 
 ## Targeting multi-platform
 
 Targeting multi-platform gives key advantages:
-- Users of the App can have additional advantages, like direct access to camera to upload photos to metadata, receiving reminders and receive push notifications
+- Users of the App will have access to [additional capabilities](https://cordova.apache.org/docs/en/latest/guide/support/index.html), like direct access to the device's camera to upload photos to metadata, plus receiving reminders and push notifications
 
 ### Apache Cordova
 
-Cordova allows use to develop a single codebase that can be deployed on desktop, mobile or web. This will allow the creation of desktop and mobile apps instead of relying on templates to produce mobile websites. The user therefore doesn't  have to use the application in a mobile browser app like Chrome or Safari, but rather an app is created in the low-level "[browser shell](https://ionicframework.com/docs/v1/guide/preface.html#why-did-we-build-ionic)" (like iOS’s UIWebView or Android’s WebView).
+Cordova allows us to develop a single codebase that can be deployed on desktop, mobile and web. This will allow the creation of desktop and mobile apps instead of relying only on CSS and HTML templates to produce mobile websites. The user therefore won't be forced to use the application in a mobile browser app like Chrome or Safari, but rather an actual (hybrid) app is created using a low-level "[browser shell](https://ionicframework.com/docs/v1/guide/preface.html#why-did-we-build-ionic)" (like iOS’s UIWebView or Android’s WebView).
 
 ### Ionic framework
 
