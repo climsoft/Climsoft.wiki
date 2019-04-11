@@ -1,10 +1,6 @@
----
-**This is a draft version of Climsoft roadmap version 2. This document has not yet been agreed.**
-
----
 Five year roadmap for Climsoft versions 4 to 7
 
-**Version:** 2.0 draft
+**Version:** 2.0
 
 
 ## Overview
