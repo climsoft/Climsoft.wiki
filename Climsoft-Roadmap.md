@@ -99,7 +99,7 @@ _Highlights_
 - Introduction of Climsoft CDMS, a multi-device solution that allows users to enter data via phones, tablets, laptops and desktop computers
 - Long-term support (LTS) releases every two years
 - Initial support for spatial operations through the PostGIS extension for PostgreSQL and capabilities to process and store gridded data
-- Standard products, with default options, will be available within Climsoft CDMS without the need for he user to install additional software. R-Instat libraries will be used to generate products directly on the server
+- Standard products, with default options, will be available within Climsoft CDMS without the need for the user to install additional software. R-Instat libraries will be used to generate products directly on the server
 - We will continue to provide critical bug fixes (for issues that could result in the loss of data) and security fixes for Climsoft Desktop for Windows for the duration of Climsoft 6.
 -  Climsoft project will list individuals and/or companies who are experienced contributors to the software and can provide professional services
 
