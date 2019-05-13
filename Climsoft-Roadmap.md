@@ -5,7 +5,7 @@ Five year roadmap for Climsoft versions 4 to 7
 
 ## Overview
 
-![Roadmap versions](https://github.com/opencdms/climsoft.org/raw/master/wiki/roadmap_fig1.png)
+![Roadmap versions](https://github.com/opencdms/climsoft.org/raw/master/wiki/roadmap_fig0.png)
 
 **Notes**
 - Climsoft Desktop for Windows – is a desktop application that is only available for Microsoft Windows.
@@ -24,7 +24,7 @@ Feature parity between Climsoft Desktop for Windows and Climsoft CDMS will occur
   - [Version 4 - Open source](#version-4--open-source)
   - [Version 5 – Data Model](#version-5--data-model)
   - [Version 6 – Transition to Climsoft CDMS](#version-6--transition-to-climsoft-cdms-multi-device)
-  - [Version 7 – Meeting required CDMS Specifications](#version-7--meeting-required-cdms-specifications)
+  - [Version 7 – WMO Certified CDMS (meeting required specifications)](#version-7--wmo-certified-cdms-meeting-required-cdms-specifications)
 - [Long-term support (LTS) releases](#long-term-support-lts-releases)
 - [Database support](#database-support)
 - [Security](#security)
@@ -105,7 +105,7 @@ _Highlights_
 
 &nbsp;
 
-### Version 7 – Meeting required CDMS Specifications
+### Version 7 – WMO Certified CDMS (meeting required CDMS Specifications)
 
 | Software available | Description |
 |--------------------|-------------|
