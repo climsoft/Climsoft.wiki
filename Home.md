@@ -2,8 +2,8 @@
 
 * [Ways to contribute](https://github.com/opencdms/Climsoft/wiki/Contributing)
 * [Technical advisory group](/opencdms/Climsoft/wiki/Climsoft-Technical-Advisory-Group-(TAG))
-* 5 year [roadmap](/opencdms/Climsoft/wiki/Roadmap-overview)
-* Climsoft [data model](/opencdms/Climsoft/wiki/Climsoft-Data-Model)
+* [5 years roadmap](/opencdms/Climsoft/wiki/Roadmap-overview)
+* [Climsoftdata model](/opencdms/Climsoft/wiki/Climsoft-Data-Model)
 * [Climsoft CDMS Architecture and Implementation](https://github.com/opencdms/Climsoft/wiki/Climsoft-CDMS-Architecture-and-Implementation)
 ---
 
