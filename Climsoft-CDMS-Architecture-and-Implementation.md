@@ -163,7 +163,7 @@ Due to the similarities, we can learn from decisions made in the current GeoNode
 
 Also note: The Django project [uses Transifex for translation](https://github.com/django/djangoproject.com#translation)
 
-### Sunmary of server-side technologies
+### Summary of server-side technologies
 
 Currently, the anticipated main components of the server-side solution are:
 
