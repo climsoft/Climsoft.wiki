@@ -5,7 +5,7 @@
 * [5 year roadmap](/opencdms/Climsoft/wiki/Roadmap-overview)
 * [Climsoft Data Model](/opencdms/Climsoft/wiki/Climsoft-Data-Model)
 * [Climsoft CDMS Architecture and Implementation](https://github.com/opencdms/Climsoft/wiki/Climsoft-CDMS-Architecture-and-Implementation)
-* [Installations and Users](https://github.com/opencdms/Climsoft/wiki/Climsoft-CDMS-Architecture-and-Implementation)
+* [Installations and Users](https://github.com/opencdms/Climsoft/wiki/Installations-and-Users)
 ---
 
 #### Installing
