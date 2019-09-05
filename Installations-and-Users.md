@@ -1,1 +1,1 @@
-Climsoft development started in early 2000s initially targeting users in development countries. It became so popular with many countries. Currently it is being used in many countries that spread over Africa, Indian Ocean, Asia and Central America. 
+Climsoft development started in early 2000's initially targeting users in development countries. It became so popular with many countries. Currently it is being used in many countries that spread over Africa, Indian Ocean, Asia and Central America. 
