@@ -6,6 +6,7 @@
 * [Climsoft Data Model](/opencdms/Climsoft/wiki/Climsoft-Data-Model)
 * [Climsoft CDMS Architecture and Implementation](https://github.com/opencdms/Climsoft/wiki/Climsoft-CDMS-Architecture-and-Implementation)
 * [Installations and Users](https://github.com/opencdms/Climsoft/wiki/Installations-and-Users)
+* [How to Share a Folder over the Network and Map a network Drive]()
 ---
 
 #### Installing
