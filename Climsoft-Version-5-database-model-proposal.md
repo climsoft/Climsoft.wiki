@@ -60,7 +60,7 @@ For metadata, the `current` field is used in a similar way. However, the value o
 
 For both observation data and metadata, each change to a value is also recorded in the `c5_audit` table. When a change is made, the change and the previous and new value of the `version_number` field is recorded in the `c5_audit` table to allow for reconstructing the history of changes.
 
-The Auditing Tables section provides a detailed description of the tables used for auditing.
+The [Auditing tables section](#auditing-tables) provides a detailed description of the tables used for auditing.
 
 # Observation tables
 
