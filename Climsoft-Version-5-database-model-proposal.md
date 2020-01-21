@@ -14,6 +14,8 @@ The proposed database design is intended to enable replicating the current funct
 
 When implementing this database, fixed views can be used to improve efficiency and usability. For example, fixed views may be created for (all) tables showing only the most current version of each record. This would also restore many-to-one relations.
 
+![Climsoft v5](https://user-images.githubusercontent.com/11214914/72787409-ea052280-3c40-11ea-804c-ce76a8566e87.png)
+Figure 1: Proposed version 5 database model
 # Table of Contents
 - [Overview](#overview)
 - [Audit Trail](#audit-trail)
