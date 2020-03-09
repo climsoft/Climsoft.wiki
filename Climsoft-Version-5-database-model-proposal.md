@@ -36,16 +36,16 @@ Figure 1: Proposed version 5 database model
   - [c5_event_effect](#c5_event_effect)
   - [c5_action_type](#c5_action_type)
   - [c5_action](#c5_action)
-  - [c5_observation_entry_action_type](#c5observationentryactiontype)
-  - [c5_comment](#c5comment)
+  - [c5_observation_entry_action_type](#c5_observation_entry_action_type)
+  - [c5_comment](#c5_comment)
 - [Elements and Measurement tables](#elements-and-measurement-tables)
-  - [c5_element](#c5element)
-  - [c5_measurement](#c5measurement)
-  - [c5_instrument](#c5instrument)
-  - [c5_instrument_instance](#c5instrumentinstance)
-  - [c5_feature_measurement_instrument_instance](#c5featuremeasurementinstrumentinstance)
+  - [c5_element](#c5_element)
+  - [c5_measurement](#c5_measurement)
+  - [c5_instrument](#c5_instrument)
+  - [c5_instrument_instance](#c5_instrument_instance)
+  - [c5_feature_measurement_instrument_instance](#c5_feature_measurement_instrument_instance)
 - [Artifact and Measure group tables](#artifact-and-measure-group-tables)
-  - [c5_artifact](#c5artifact)
+  - [c5_artifact](#c5_artifact)
   - [c5_measurement_group, c5_measure_group_type, c5_measure_group_definition, c5_feature_measure_group](#c5measurementgroup-c5measuregrouptype-c5measuregroupdefinition-c5featuremeasuregroup)
 
 # Audit Trail
@@ -332,7 +332,7 @@ If the front end attempts to perform an action where the action type does not ex
 | 1 | 1 | frmDaily:Save | Save executed on frmDaily. | 1 |
 | 2 | 1 | frmDaily:Upload | Upload executed on frmDaily. | 1 |
 | 3 | 1 | frmMetadataStation:Import | Import of stations executed on frmMetadata. | 1 |
-| 4 | 1 | frmDaily2:Save | Save executed on frmDaily. | 1 |
+| 4 | 1 | frmDaily2:Save | Save executed on frmDaily2. | 1 |
 
 - `name` – The name of the action type. This is unique for each `id`.
 
