@@ -20,7 +20,7 @@ Figure 1: Proposed version 5 database model
 - [Overview](#overview)
 - [Audit Trail](#audit-trail)
 - [Observation tables](#observation-tables)
-  - [c5_observation](#c5observation)
+  - [c5_observation](#c5_observation)
   - [c5_observation_property](#c5_observation_property)
   - [c5_observation_property_value](#c5_observation_property_value)
 - [Feature tables](#feature-tables)
@@ -46,7 +46,7 @@ Figure 1: Proposed version 5 database model
   - [c5_feature_measurement_instrument_instance](#c5_feature_measurement_instrument_instance)
 - [Artifact and Measure group tables](#artifact-and-measure-group-tables)
   - [c5_artifact](#c5_artifact)
-  - [c5_measurement_group, c5_measure_group_type, c5_measure_group_definition, c5_feature_measure_group](#c5measurementgroup-c5measuregrouptype-c5measuregroupdefinition-c5featuremeasuregroup)
+  - [c5_measurement_group, c5_measure_group_type, c5_measure_group_definition, c5_feature_measure_group](#c5_measurement_group-c5_measure_group_type-c5_measure_group_definition-c5_feature_measure_group)
 
 # Audit Trail
 
