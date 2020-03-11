@@ -243,7 +243,7 @@ The example above shows that the stations with id: `9`, `10`, `11`, `12` are con
 
 ## c5_feature_geometry
 
-This table defines the geometry of features. We expect features to be of different geospatial types: e.g. polygons, points, lines. For example, `Kisumu County` may be defined as a polygon. The exact implementation of storing geospatial objects will depend on database implementation and may vary from the example below.
+This table defines the geometry of features. We expect features to be of different geospatial types: e.g. polygons, points, lines. For example, `Kisumu County` may be defined as a polygon. The exact implementation of storing geospatial objects will depend on database implementation and may vary from the example below. The initial implementation will only require points. We intend to initially implement `shape` as `latitude` and `longitude` columns for compatibility with existing installations by not adding new dependencies.
 
 | `id` | `version_number` | `feature_id` | `geometry_type` | `shape` | `current` |
 | --- | --- | --- | --- | --- | --- |
@@ -357,6 +357,8 @@ This table records all performed actions.
 In the table above, the first row demonstrates that the operator with `id` `11` clicked the save button on frmDaily2. On the next day, operator with `id` `12`, (possibly an administrator), uploaded data from frmDaily2.
 
 The last row demonstrates that operator with `id` `06`, clicked on Import for stations on the metadata form.
+
+Other identifiers of an action e.g. the application used, IP address, may be desired as extra fields in this table.
 
 ## c5_observation_entry_action_type
 
