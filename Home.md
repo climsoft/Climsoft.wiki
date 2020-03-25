@@ -33,3 +33,5 @@
 #### Useful links:
 
 * WMO [Climate Database Management System Specifications](http://www.wmo.int/pages/prog/wcp/wcasp/RA-I/documents/reference_materials/climate_data_monitoring/CDMS/wmo_1131_en.pdf)
+
+* WMO [A Proposed Long Term Resource Plan For Climate Data Management And Rescue Activities](https://library.wmo.int/doc_num.php?explnum_id=5829)
