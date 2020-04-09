@@ -1,1 +1,1 @@
-Manual, guides, tutorials and videos.
+[Manual, guides, tutorials](https://www.met-elearning.org/pluginfile.php/14042/mod_label/intro/GUIDE%20ON%20HOW%20TO%20SHARE%20A%20FOLDER%20OVER%20THE%20NETWORK%20AND%20MAP%20A%20NETWORK%20DRIVE.pdf) and [videos](https://www.youtube.com/watch?v=HMXRB-P3T88&list=PLxxhd13fehC4vQpBota-DYBF_rl5Tu163).
