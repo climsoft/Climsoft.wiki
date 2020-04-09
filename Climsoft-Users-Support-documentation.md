@@ -1,1 +1,1 @@
-Manual,guides, videos and tutorials.
+Manual, guides, tutorials and videos.
