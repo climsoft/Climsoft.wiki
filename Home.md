@@ -27,6 +27,7 @@
   * ["Code smells"](https://github.com/opencdms/Climsoft/wiki/Code-smells)
 * Workshops
   * [Climsoft Developers Workshop, Kitale, Kenya 18-22nd March 2019](/opencdms/Climsoft/wiki/Climsoft-Developers-Workshop,Kitale,-18th-to--22nd-March-2019)
+ * [Climsoft Users Support Documentation ](/Climsoft/wiki/Climsoft-Users-Support-documentation) 
 
 ---
 
