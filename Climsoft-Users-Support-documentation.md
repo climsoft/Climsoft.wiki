@@ -1,1 +1,1 @@
-[Manual, guides, tutorials](https://www.met-elearning.org/course/view.php?id=58) and [videos](https://www.youtube.com/watch?v=HMXRB-P3T88&list=PLxxhd13fehC4vQpBota-DYBF_rl5Tu163).
+[Manual, guides, tutorials](https://www.met-elearning.org/course/view.php?id=58) and [videos](https://www.youtube.com/playlist?list=PLxxhd13fehC4vQpBota-DYBF_rl5Tu163).
