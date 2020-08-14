@@ -21,7 +21,7 @@ Skype
 4. ACMAD to link developers of the Climsoft DARE component developed by  ACMAD and Climsoft team so that the component developed by ACMAD be incorporated in the main Climsoft project hosting on GitHub – ACMAD;
 5. Explore a possibility for hosting online Regional workshops on Climsoft and R-Intat   – ACMAD to coordinate.
 
-## Next Meeting
+## Second Online Technical Meeting.
 Tuesday, 25 August 2020 10:00 UTC
 
 
