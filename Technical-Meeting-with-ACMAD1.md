@@ -1,9 +1,9 @@
 ## Meeting Agenda:
-1.Introduction (MH);
-2.Use of Climsoft at ACMAD, Challenges in using Climsoft (if any) and proposed solutions or recommendations; - (ACMAD)
-3.Use of R-Instat at ACMAD, Challenges in using R-Instat (if any) and proposed solutions or recommendations; - (ACMAD);
-4.Climsoft Development and involvement of ACMAD in future development of Climsoft (IE);
-5.AOB: (ALL).
+1. Introduction (MH);
+2. Use of Climsoft at ACMAD, Challenges in using Climsoft (if any) and proposed solutions or recommendations; - (ACMAD)
+3. Use of R-Instat at ACMAD, Challenges in using R-Instat (if any) and proposed solutions or recommendations; - (ACMAD);
+4. Climsoft Development and involvement of ACMAD in future development of Climsoft (IE);
+5. AOB: (ALL).
 ## Meeting actions
 1. Next online technical meeting will be next month, on Tuesdays, 25 August 2020 at 10:00 GMT, the agenda: is “Introduction to R-Instat and R-Instat functionalities” (Roger Stern to consider sharing the link to R-Instat latest released software and documentation with ACMAD team prior this meeting. – Marcellin to organise;
 2. Tuesday, 29 September 2020 meeting (to be confirmed) will be on “Introduction to Climsoft version 4 and Climsoft version 4 functionalities” (Marcellin to consider sharing the link to Climsoft version 4 latest released software and documentation with ACMAD team prior this meeting) – Marcellin to organise;
