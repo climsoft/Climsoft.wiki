@@ -1,4 +1,4 @@
-##Technical Meetings
+## Technical Meetings
 | Meeting date | Summary |
 |--------------|---------|
 |[2020-07-28]  |         |
@@ -6,7 +6,7 @@
 
 
 
-##Management meetings
+## Management meetings
 | Meeting date | Summary |
 |--------------|---------|
 | [2020-07-13] |         |
