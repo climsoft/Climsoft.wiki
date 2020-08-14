@@ -5,7 +5,7 @@ Tuesday, 28th July 2020 10:00 UTC
 Skype
 
 ## Attendees
-1. Leon Guy Razafindrakoto; 2. Hubert KABENGUELA;3. Ali ABANI (ACMAD);4. Roger Stern;5. David Stern;6. Danny Parsons; 7. Ian Edwards; 8. Patrick Munyoki; 9. Samuel Machua( Climsoft Developer); 10. Marcellin Habimana;
+1. Leon Guy Razafindrakoto; 2. Hubert KABENGUELA;3. Ali ABANI (ACMAD);4. Roger Stern;5. David Stern;6. Danny Parsons; 7. Ian Edwards; 8. Patrick Munyoki; 9. Samuel Machua( Climsoft Developer); 10. Marcellin Habimana.
 
 ## Meeting Agenda:
 1. Introduction (MH);
