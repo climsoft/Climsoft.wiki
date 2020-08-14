@@ -8,6 +8,7 @@
 * [Installations and Users](https://github.com/opencdms/Climsoft/wiki/Installations-and-Users)
 * [How to Share a Folder over the Network and Map a network Drive](/opencdms/Climsoft/wiki/How-to-Share-a-Folder-over-the-Network-and-Map-a-network-Drive)
 * [Climsoft Users Support Documentation](https://github.com/climsoft/Climsoft/wiki/Climsoft-Users-Support-documentation)
+* [Meetings](https://github.com/climsoft/Climsoft/wiki/Meetings)
 ---
 
 #### Installing
