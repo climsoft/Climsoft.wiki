@@ -1,7 +1,7 @@
 ## Technical Meetings
 | Meeting date | Summary |
 |--------------|---------|
-|[2020-07-28] (https://github.com/climsoft/Climsoft/wiki/Technical-Meeting-with-ACMAD1)| Use of Climsoft and R-Instat Softwares at ACMAD,Challenges and recommendations|
+|[2020-07-28](https://github.com/climsoft/Climsoft/wiki/Technical-Meeting-with-ACMAD1)| Use of Climsoft and R-Instat Softwares at ACMAD,Challenges and recommendations|
 |[2020-08-25]  | Introduction to R-Instat and R-Instat functionalities|
 
 
