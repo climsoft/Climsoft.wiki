@@ -1,3 +1,9 @@
+## Date and Time
+
+## Location
+
+## Attendees
+
 ## Meeting Agenda:
 1. Introduction (MH);
 2. Use of Climsoft at ACMAD, Challenges in using Climsoft (if any) and proposed solutions or recommendations; - (ACMAD)
@@ -11,6 +17,9 @@
 3. ACMAD to nominate a permanent staff of ACMAD to join Climsoft development team to be able to express ACMAD needs in terms of Climsoft development – ACMAD;
 4. ACMAD to link developers of the Climsoft DARE component developed by  ACMAD and Climsoft team so that the component developed by ACMAD be incorporated in the main Climsoft project hosting on GitHub – ACMAD;
 5. Explore a possibility for hosting online Regional workshops on Climsoft and R-Intat   – ACMAD to coordinate.
+
+## Next Meeting
+Tuesday,25 August 2020 10:00 UTC
 
 
 
