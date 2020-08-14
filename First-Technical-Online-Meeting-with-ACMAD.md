@@ -1,6 +1,8 @@
 ## Date and Time
+Tuesday, 28th July 2020 10:00 UTC
 
 ## Location
+Skype
 
 ## Attendees
 
