@@ -8,5 +8,5 @@
 ## Management meetings
 | Meeting date | Summary |
 |--------------|---------|
-| [2020-07-13] | Climsoft activities,support and potential areas of cooperation and partnership with ACMAD|
-| [2020-07-13] | Climsoft activities,support and potential areas of  collaboration and partnership with ICPAC|
+| 2020-07-13 | Climsoft activities,support and potential areas of cooperation and partnership with ACMAD|
+| 2020-07-13 | Climsoft activities,support and potential areas of  collaboration and partnership with ICPAC|
