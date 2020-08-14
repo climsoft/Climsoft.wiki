@@ -21,7 +21,7 @@ Skype
 5. Explore a possibility for hosting online Regional workshops on Climsoft and R-Intat   – ACMAD to coordinate.
 
 ## Next Meeting
-Tuesday 25 August 2020 10:00 UTC
+Tuesday, 25 August 2020 10:00 UTC
 
 
 
