@@ -14,14 +14,13 @@ Online via MS Team
 4. Next meeting - All.
 
 ## Questions and Answers after R-Instat Demo
-#Question1: Is it possible to have the inventory in tabulated format as well alongside the graphical one?
-#Response1: Yes, it is, this feature is under development.
-
-Question2: How to import data in R-Instat from Climsoft?
-Response2: There are 2 options: 
-• Option1: You can use the R-Instat software link under Climatic menu to connect R-Instat directly to Climsoft database, this is the best option since it will take the station metadata alongside data. 
-• Option2: Climsoft can export directly a data file output in Comma Separated Value (CSV) ready for import and use into R-Instat.
-3.Question3: Is it possible to save the graphs produced in R-Instat and use these in a presentation?
+**Question1:** Is it possible to have the inventory in tabulated format as well alongside the graphical one?  
+_**Response1:** Yes, it is, this feature is under development._  
+**Question2:** How to import data in R-Instat from Climsoft?
+_**Response2:** There are 2 options: _
+_• Option1: You can use the R-Instat software link under Climatic menu to connect R-Instat directly to Climsoft database, this is the best option since it will take the station metadata alongside data. _
+_• Option2: Climsoft can export directly a data file output in Comma Separated Value (CSV) ready for import and use into R-Instat._
+_3.Question3: Is it possible to save the graphs produced in R-Instat and use these in a presentation?_
 Response3: Yes, graphics in R-Instat are done by the ggplot package which is a very good graphic package and graphics can be saved as pdf, png, jepg and exported outside R-Instat software
 4.Question4: Is it possible to use R package into R-Instat?
 Response4: Yes, it is possible to install any R package in R-Instat using the Install R Package option under the Tool Menu but R-Studio is suitable to run R scripts and R-Instat log file scripts.
