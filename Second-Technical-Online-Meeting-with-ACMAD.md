@@ -17,7 +17,7 @@ Online via MS Team
 **Question1:** Is it possible to have the inventory in tabulated format as well alongside the graphical one?  
 _**Response1:** Yes, it is, this feature is under development._  
 **Question2:** How to import data in R-Instat from Climsoft?  
-_**Response2:** There are 2 options: _  
+_**Response2:** There are 2 options:_  
 _• Option1: You can use the R-Instat software link under Climatic menu to connect R-Instat directly to Climsoft database, this is the best option since it will take the station metadata alongside data. _  
 _• Option2: Climsoft can export directly a data file output in Comma Separated Value (CSV) ready for import and use into R-Instat._
 _**Question3:** Is it possible to save the graphs produced in R-Instat and use these in a presentation?_  
