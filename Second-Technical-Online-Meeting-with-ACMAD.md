@@ -14,8 +14,9 @@ Online via MS Team
 4. Next meeting - All.
 
 ## Questions and Answers after R-Instat Demo
-Question1: Is it possible to have the inventory in tabulated format as well alongside the graphical one?
-Response1: Yes, it is, this feature is under development.
+#Question1: Is it possible to have the inventory in tabulated format as well alongside the graphical one?
+#Response1: Yes, it is, this feature is under development.
+
 Question2: How to import data in R-Instat from Climsoft?
 Response2: There are 2 options: 
 • Option1: You can use the R-Instat software link under Climatic menu to connect R-Instat directly to Climsoft database, this is the best option since it will take the station metadata alongside data. 
