@@ -20,7 +20,7 @@ _**Response1:** Yes, it is, this feature is under development._
 _**Response2:** There are 2 options:_  
 * _**Option1:** You can use the R-Instat software link under Climatic menu to connect R-Instat directly to Climsoft database, this is the best option since it will take the station metadata alongside data._  
 * _**Option2:** Climsoft can export directly a data file output in Comma Separated Value (CSV) ready for import and use into R-Instat._
-* _**Question3:** Is it possible to save the graphs produced in R-Instat and use these in a presentation?_  
+**Question3:** Is it possible to save the graphs produced in R-Instat and use these in a presentation?  
 _**Response3:** Yes, graphics in R-Instat are done by the ggplot package which is a very good graphic package and graphics can be saved as pdf, png, jepg and exported outside R-Instat software_  
 **Question4:** Is it possible to use R package into R-Instat?
 _**Response4:** Yes, it is possible to install any R package in R-Instat using the Install R Package option under the Tool Menu but R-Studio is suitable to run R scripts and R-Instat log file scripts._
@@ -28,8 +28,6 @@ _**Response4:** Yes, it is possible to install any R package in R-Instat using t
 _**Response5:** Yes, R-Instat produces length of dry and wet spells._
 **Question6:** Is R-Instat use outputs from Global Climate Models (GCMs) and Climate scenarios?
 _**Response6:** Yes, R-Instat reduces time to use scripting._
-
-
 
 ## Meeting actions
 1. ACMAD team: Consider download R-Instat, install and use the software and send any feedback (questions) to Roger Stern. R-Instat Software and associated resources are accessible at the following links:  R-Instat Software, R-Instat Introductory tutorial and Original case for R-Instat ;
