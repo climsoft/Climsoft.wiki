@@ -2,7 +2,7 @@
 Tuesday, 25th August 2020 10:00 UTC
 
 ## Location
-Online via MS Team
+Virtual meeting via MS Team
 
 ## Attendees
 1. Leon Guy Razafindrakoto; 2. Hubert KABENGUELA; 3. Romeo S Nkurunziza; 4. Roger Stern; 5. David Stern; 6. Danny Parsons; 7. Ian Edwards; 8. Patrick Munyoki; 9. Samuel Machua; 10. Marcellin Habimana.
