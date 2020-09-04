@@ -35,5 +35,5 @@ _**Answ6:** Yes, R-Instat reduces time to use scripting._
 2. Next online technical meeting will be next month, on Tuesdays, 29 September 2020 at 10:00 GMT, the main agenda: **Introduction to Climsoft Version 4 Climate Data Management System (CDMS) and Climsoft Version 4 Functionalities** (By Samuel Machua). Marcellin to consider share the link pointing to Climsoft version 4 latest released software and documentation with ACMAD team prior this meeting;
 3. Next meeting consider a meeting healthy break if the meeting is beyond one hour.
 
-## Third Technical Online Meeting.
+## [Third Technical Online Meeting](https://github.com/climsoft/Climsoft/wiki/Third-Technical-Online-Meeting-with-ACMAD).
 Tuesday, 29 September 2020 10:00 UTC
