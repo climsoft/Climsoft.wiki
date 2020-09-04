@@ -5,7 +5,7 @@
 
 # Overview
 
-Climsoft was originally implemented using the Microsoft Access database and evolved to use Visual Basic and MySQL. Version 4 was rewritten in Visual Basic .NET and released as open source software under a [GPL v3](https://www.gnu.org/licenses/gpl-3.0.en.html) license.
+Climsoft was originally implemented using the Microsoft Access database and evolved to use Visual Basic and MySQL. Version 4 was rewritten in Visual Basic .NET and released as open source software under a [GPL v3](https://www.gnu.org/licenses/gpl-3.0.en.html) License.
 
 This document outlines implementational details for a future version of the software called _Climsoft CDMS_.
 
