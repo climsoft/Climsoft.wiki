@@ -4,7 +4,9 @@ Tuesday, 02/02/2024 at 10:00 UTC+3
 IGAD Climate Prediction and Applications Centre (ICPAC)
 
 ## Attendees
-1. Patrick Munyoki(Climsoft Developer); 2. Samuel Machua(Climsoft Developer); 3. Marcellin Habimana(Climsoft Coordinator).
+1. Patrick Munyoki(Climsoft Developer);
+2. Samuel Machua(Climsoft Developer); and
+3. Marcellin Habimana(Climsoft Coordinator).
 
 ## Meeting Agenda:
 1. Review progress Climsoft web entry application development (demo) and next step;
