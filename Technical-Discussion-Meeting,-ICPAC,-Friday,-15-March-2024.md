@@ -11,7 +11,12 @@ IGAD Climate Prediction and Applications Centre (ICPAC)
 ## Meeting Agenda:
 1. Presentation of the Climsoft web application Technology stack, Architecture and Deployment;
 2. Climsoft Web Data Flow at the database level;
-2. Any Other Business.
+3. Any Other Business.
+
+## Actions for the next meeting:
+1. Progress of the new form hourly and translation(Climsoft version 4)
+2. Climsoft web Application Metadata
+3. AOB.
 
 ## [Next  Technical Meeting](https://github.com/climsoft/Climsoft/wiki/Second-Technical-Online-Meeting-with-ACMAD).
 Wednesday,20/03/2024 10:00 UTC + 3
