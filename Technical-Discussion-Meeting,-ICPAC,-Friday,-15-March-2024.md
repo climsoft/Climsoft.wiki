@@ -18,5 +18,5 @@ IGAD Climate Prediction and Applications Centre (ICPAC)
 2. Climsoft web Application Metadata
 3. AOB.
 
-## [Next  Technical Meeting](https://github.com/climsoft/Climsoft/wiki/Second-Technical-Online-Meeting-with-ACMAD).
+## [Next  Technical Meeting](https://github.com/climsoft/Climsoft/wiki/Technical-Discussion-Meeting,-ICPAC,-Wednesday,-20-March-2024).
 Wednesday,20/03/2024 10:00 UTC + 3
