@@ -14,4 +14,4 @@
 3. Next technical meeting will be in April 2024.
 
 ## Next Technical Meeting
-To be announced.
+April 2024 (Date to be announced).
