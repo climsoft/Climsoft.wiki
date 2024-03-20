@@ -4,7 +4,7 @@
 |[2020-07-28](https://github.com/climsoft/Climsoft/wiki/First-Technical-Online-Meeting-with-ACMAD)| Use of Climsoft and R-Instat Softwares at ACMAD,Challenges and recommendations|
 |[2020-08-25](https://github.com/climsoft/Climsoft/wiki/Second-Technical-Online-Meeting-with-ACMAD)| Introduction to R-Instat and R-Instat Functionalities|
 |[2020-09-29](https://github.com/climsoft/Climsoft/wiki/Third-Technical-Online-Meeting-with-ACMAD) | Introduction to Climsoft Version 4, Climate Data Management System (CDMS) and Climsoft Version 4 Functionalities|
-|2024-02-02  | (https://github.com/climsoft/Climsoft/wiki/Technical-Discussion-Meeting,-ICPAC,-Friday,-02-February-2024)                                                                  | Progress of Climsoft development 
+|[2024-02-02](https://github.com/climsoft/Climsoft/wiki/Technical-Discussion-Meeting,-ICPAC,-Friday,-02-February-2024)                                                                  | Progress of Climsoft development 
 
 ## Management meetings
 | Meeting date | Summary |
