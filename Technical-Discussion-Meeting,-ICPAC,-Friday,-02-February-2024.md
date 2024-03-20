@@ -21,4 +21,4 @@ IGAD Climate Prediction and Applications Centre (ICPAC)
 2. Improvement of the sequencer of the form hourly data is required to enable sequencing by hour by Patrick.
 
 ## [Next  Technical Meeting](https://github.com/climsoft/Climsoft/wiki/Technical-Discussion-Meeting,-ICPAC,-Friday,-16-February-2024).
-Friday, 16/02/2024 10:00 UTC + 
+Friday, 16/02/2024 10:00 UTC + 3
