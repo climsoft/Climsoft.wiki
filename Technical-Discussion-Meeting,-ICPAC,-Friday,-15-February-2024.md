@@ -12,5 +12,5 @@ IGAD Climate Prediction and Applications Centre (ICPAC)
 1. Climsoft web entry application development (demo) and next step;
 2. Any Other Business (Opportunities for the year 2024, etc.)
 
-## [Next  Technical Meeting](https://github.com/climsoft/Climsoft/wiki/Second-Technical-Online-Meeting-with-ACMAD).
+## [Next  Technical Meeting](https://github.com/climsoft/Climsoft/wiki/Technical-Discussion-Meeting,-ICPAC,-Friday,-15-March-2024).
 Friday, 15/03/2024 10:00 UTC + 3
