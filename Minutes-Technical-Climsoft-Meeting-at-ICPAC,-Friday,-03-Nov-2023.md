@@ -35,4 +35,3 @@ IGAD Climate Prediction and Applications Centre (ICPAC)
 8.Day of the next technical meeting and day to visit Peter Muraya software development team in Kenya (Dates will be discussed and confirmed.
 
 ## [Next  Technical Meeting](https://github.com/climsoft/Climsoft/wiki/Technical-Discussion-Meeting,-ICPAC,-Friday,-16-February-2024).
-Friday, 16/02/2024 10:00 UTC + 3
