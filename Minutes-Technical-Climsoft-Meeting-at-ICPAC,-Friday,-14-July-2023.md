@@ -1,5 +1,5 @@
 ## Date and Time
-Friday, 30/06/2023 at 11:00 UTC+3
+Friday, 14/07/2023 at 11:00 UTC+3
 ## Location
 IGAD Climate Prediction and Applications Centre (ICPAC)
 
