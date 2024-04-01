@@ -25,3 +25,4 @@ IGAD Climate Prediction and Applications Centre (ICPAC)
 5. Action 5: Next meeting to be held on Friday, 14th July at 10:00 AM (TBC), discussions will focus on Climsoft five (5) year development roadmap, participants will review the draft document shared and bring more ideas to  update the draft document prior the next meeting.
 
 ## [Next  Technical Meeting](https://github.com/climsoft/Climsoft/wiki/Minutes-Technical-Climsoft-Meeting-at-ICPAC,-Friday,-03-Nov-2023).
+Friday, 03/11/2023
