@@ -4,17 +4,17 @@ Friday, 14/07/2023 at 11:00 UTC+3
 IGAD Climate Prediction and Applications Centre (ICPAC)
 
 ## Attendees
-1.Okoth Kabaka (ICPAC);
-2.Herbert Misiani (ICPAC); 
-3.Samuel Machua (Climsoft);
-4.Patrick Munyoki (Climsoft); and
-5.Marcellin Habimana (Climsoft).
+1. Okoth Kabaka (ICPAC);
+2. Herbert Misiani (ICPAC); 
+3. Samuel Machua (Climsoft);
+4. Patrick Munyoki (Climsoft); and
+5. Marcellin Habimana (Climsoft).
 
 ## Meeting Agenda:
-1.How both teams can work together and integrate well to support ICPAC Regional Climate Centre (RCC);
-2.Update on previous meeting discussion on the need to develop a software for decoding and integration of GTS data in the existing ICPAC database managed by Climsoft;
-3.Data Rescue initiative for ICPAC member Countries; and 
-4.Training/capacity building for ICPAC member Countries (R-Instat/Climsoft).
+1. How both teams can work together and integrate well to support ICPAC Regional Climate Centre (RCC);
+2. Update on previous meeting discussion on the need to develop a software for decoding and integration of GTS data in the existing ICPAC database managed by Climsoft;
+3. Data Rescue initiative for ICPAC member Countries; and 
+4. Training/capacity building for ICPAC member Countries (R-Instat/Climsoft).
 
 ## Meeting actions
 
