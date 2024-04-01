@@ -24,5 +24,5 @@ IGAD Climate Prediction and Applications Centre (ICPAC)
 4. Action 4: Marcellin to follow up the issue bagge with ICPAC human resource for easy access of ICPAC premise by Climsoft team;
 5. Action 5: Next meeting to be held on Friday, 14th July at 10:00 AM (TBC), discussions will focus on Climsoft five (5) year development roadmap, participants will review the draft document shared and bring more ideas to  update the draft document prior the next meeting.
 
-## [Next  Technical Meeting](https://github.com/climsoft/Climsoft/wiki/Minutes-Technical-Climsoft-Meeting-at-ICPAC,-Friday,-03-Nov-2023).
-Friday, 03/11/2023
+## [Next  Technical Meeting](https://github.com/climsoft/Climsoft/wiki/Minutes-Technical-Climsoft-Meeting-at-ICPAC,-Friday,-14-July-2023).
+Friday, 14/07/2023
