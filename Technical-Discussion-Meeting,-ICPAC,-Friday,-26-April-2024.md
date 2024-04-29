@@ -1,3 +1,6 @@
+## Location
+IGAD Climate Prediction and Applications Centre (ICPAC)
+
 ## Attendees
 1. Patrick Munyoki(Climsoft Developer);
 2. Samuel Machua(Climsoft Developer); and
