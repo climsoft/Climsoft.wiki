@@ -8,7 +8,7 @@
 * Progress language translation, testing and release of V4.2.2
 * Areas of improvement (speed of AWS processing,[ Issue #485 (Ian)](https://github.com/climsoft/Climsoft/issues/485), [Issue #694 ](https://github.com/climsoft/Climsoft/issues/694), etc.)
 2. Climsoft Web Application first Release activities:  Prioritised activities FY 24/25 ([Issue #42 ](https://github.com/climsoft/climsoft-web/discussions/42)).
-3.Any Other Business.
+3. Any Other Business.
 
 ## Actions for the next meeting:
 * Improve on form Hourly 2 sequencer and ensure when sequencer is disabled, users enter data in the form manually (this apply to all the data entry forms, when sequencer is disabled, the sequencer should not affect data entry forms or nothing will be sequenced)  - **Patrick**
