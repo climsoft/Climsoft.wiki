@@ -8,7 +8,7 @@ IGAD Climate Prediction and Applications Centre (ICPAC)
 
 ## Meeting Agenda:
 1. Climsoft Desktop:
-    * Progress language translation, testing and release of V4.2.2
+    * Progress language translation, testing and release of Climsoft V4.2.2
     * Areas of improvement speed of AWS processing,[Issue #485](https://github.com/climsoft/Climsoft/issues/485), 
 [Issue #694](https://github.com/climsoft/Climsoft/issues/694),etc.
 2. Climsoft Web Application first Release activities:  Prioritised activities for the FY 24/25 ([Issue #42](https://github.com/climsoft/climsoft-web/discussions/42)).
