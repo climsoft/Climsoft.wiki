@@ -10,7 +10,7 @@
 2. Climsoft Web Application first Release activities:  Prioritised activities FY 24/25 ([Issue #42 ](https://github.com/climsoft/climsoft-web/discussions/42)).
 3. Any Other Business.
 
-## Actions for the next meeting:
+## meeting Actions:
 * Improve on form Hourly 2 sequencer and ensure when sequencer is disabled, users enter data in the form manually (this apply to all the data entry forms, when sequencer is disabled, the sequencer should not affect data entry forms or nothing will be sequenced)  - **Patrick**
 * List activities of Climsoft Web Application to work on and estimate timeline for activities during  this financial year 2024/25        -  **Patrick**
 * Discussion on technical and operations aspects of Climsoft Web Application will be the next technical discussion       - **All**
