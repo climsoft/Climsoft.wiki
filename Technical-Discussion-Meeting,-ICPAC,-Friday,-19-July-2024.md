@@ -1,3 +1,6 @@
+## Date and Time
+Friday, 19/07/2024 at 11:00 UTC+3
+
 ## Location
 IGAD Climate Prediction and Applications Centre (ICPAC)
 
