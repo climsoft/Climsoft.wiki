@@ -1,5 +1,5 @@
 ## Date and Time
-Friday, 16/02/2024 at 11:00 UTC+3
+Friday, 16/02/2024 at 11:00 AM (UTC+3)
 ## Location
 IGAD Climate Prediction and Applications Centre (ICPAC)
 
