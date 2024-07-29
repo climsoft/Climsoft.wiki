@@ -22,3 +22,5 @@ IGAD Climate Prediction and Applications Centre (ICPAC)
 3. **Action 3 - Marcellin** : Follow up with Eswatini Meteorological Service (EMS) and Karen regarding the preparation of the training on Climsoft and R-Instat for EMS staffs and agree on suitable dates and other training logistics.
 4. **Action 4 - Marcellin**: Follow up with WMO ESA on the need for a courtesy visit by Climsoft team and inform the team on the date of the visit.
 
+## [Next Technical Meeting]
+( Date and time to be announced).
