@@ -9,7 +9,7 @@ IGAD Climate Prediction and Applications Centre (ICPAC)
 ## Meeting Agenda:
 1. Progress of the implementation new form hourly and translation(Climsoft version 4)
 2. Climsoft web Application Metadata
-3.Any Other Business.
+3. Any Other Business.
 
 ## Actions for the next meeting:
 1. Finalise the new form hourly, testing - All;
