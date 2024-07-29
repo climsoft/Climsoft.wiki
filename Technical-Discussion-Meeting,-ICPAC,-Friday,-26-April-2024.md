@@ -24,5 +24,5 @@ IGAD Climate Prediction and Applications Centre (ICPAC)
 * Consider expanding the number of contributors to Climsoft Web Application development after the first release version of the software is in place    - **All**
 
 
-## Next Technical Meeting
-May 2024 (Date to be announced).
+## [Next Technical Meeting](https://github.com/climsoft/Climsoft/wiki/Technical-Discussion-Meeting,-ICPAC,-Friday,-19-July-2024)
+19 July 2024 at 10:00 AM (UTC+3).
