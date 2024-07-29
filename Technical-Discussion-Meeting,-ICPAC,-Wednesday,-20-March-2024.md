@@ -17,4 +17,5 @@ IGAD Climate Prediction and Applications Centre (ICPAC)
 3. Next technical meeting will be in April 2024.
 
 ## [Next Technical Meeting](https://github.com/climsoft/Climsoft/wiki/Technical-Discussion-Meeting,-ICPAC,-Friday,-26-April-2024)
+26 April 2024
 
