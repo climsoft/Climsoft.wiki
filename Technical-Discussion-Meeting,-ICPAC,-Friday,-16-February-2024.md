@@ -16,4 +16,4 @@ IGAD Climate Prediction and Applications Centre (ICPAC)
 The next meeting will be on Friday, 15/03/2024 and the focus will be on Presentation of the Climsoft web application Technology and Architecture
 
 ## [Next  Technical Meeting](https://github.com/climsoft/Climsoft/wiki/Technical-Discussion-Meeting,-ICPAC,-Friday,-15-March-2024).
-Friday, 15/03/2024 10:00 UTC + 3
+Friday, 15/03/2024 10:00 AM (UTC + 3)
