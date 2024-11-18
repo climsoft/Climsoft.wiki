@@ -13,3 +13,7 @@ IGAD Climate Prediction and Applications Centre (ICPAC)
 1.Update on new additions features in Climsoft Desktop leading to V4.2.3 candidate release. - Samuel
 2.Progress Climsoft Web Application development (focus on Web Data Entry component). - Patrick
 3.A.O.B   - All
+
+## Meeting Actions:
+
+The Demo of Climsoft Web Application will continue on Friday,08/11/2024 at 10:00 AM at ICPAC
