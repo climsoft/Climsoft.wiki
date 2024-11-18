@@ -17,3 +17,6 @@ IGAD Climate Prediction and Applications Centre (ICPAC)
 ## Meeting Actions:
 
 The Demo of Climsoft Web Application will continue on Friday,08/11/2024 at 10:00 AM at ICPAC
+
+## Next Technical Meeting
+( Friday,11/2024 at 10:00 AM).
