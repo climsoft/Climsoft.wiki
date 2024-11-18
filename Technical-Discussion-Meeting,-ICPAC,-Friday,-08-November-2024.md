@@ -15,11 +15,11 @@ IGAD Climate Prediction and Applications Centre (ICPAC)
 
 ## Meeting Actions:
 
-Patrick to improve on the web data entry following the feedback received during the demo of this.
-Patrick to fix the issue of user climsoft supervisor not able to view data entered by climsoft operators.
-Marcellin and Patrick to update the language translation in Climsoft.
-Samuel to produce to produce the setup for Climsoft Version 4.2.3
-Marcellin to publish Climsoft Version 4.2.3 release and notify climsoft users.
+* Patrick to improve on the web data entry following the feedback received during the demo of this.
+* Patrick to fix the issue of user climsoft supervisor not able to view data entered by climsoft operators.
+* Marcellin and Patrick to update the language translation in Climsoft.
+* Samuel to produce to produce the setup for Climsoft Version 4.2.3
+* Marcellin to publish Climsoft Version 4.2.3 release and notify climsoft users.
 
 ## [Next  Technical Meeting]
 ( Date and time to be communicated).
