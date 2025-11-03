@@ -10,13 +10,13 @@ Online
 4. Christopher Squires(Technical Advisor).
 
 ## Meeting Agenda:
-1. Update on the concluded SOFF meeting held in Morocco and next step – Chris
-2. Update on the concluded Climsoft training for RCCs and ClimSA Focal point (English), held at ICPAC, Nairobi, Kenya, 29 Sept to 03 October 2025 and preparation for the upcoming Climsoft training for RCCs and ClimSA Focal point Countries (French), to be held in Camerron, from, 01-05 December 2025 – Marcellin
-3. Update of the recently concluded pilot testing mission of Climsoft Web in Zambia (13-17 October 2025) and agreed next step – Patrick
-4. Update of the recently concluded pilot testing mission of Climsoft Web in Kenya (21-24 October 2025) and agreed next step – Samuel 
+1. Update on the concluded SOFF meeting held in Morocco and next step –_** Chris**_
+2. Update on the concluded Climsoft training for RCCs and ClimSA Focal point (English), held at ICPAC, Nairobi, Kenya, 29 Sept to 03 October 2025 and preparation for the upcoming Climsoft training for RCCs and ClimSA Focal point Countries (French), to be held in Camerron, from, 01-05 December 2025 – _**Marcellin**_
+3. Update of the recently concluded pilot testing mission of Climsoft Web in Zambia (13-17 October 2025) and agreed next step – _**Patrick**_
+4. Update of the recently concluded pilot testing mission of Climsoft Web in Kenya (21-24 October 2025) and agreed next step – _**Samuel** _
 5. Update on preparation of the upcoming Climsoft training and AWS data integration for South Sudan organised by WMO ESA, funded by Climate Risk and Early Warning Systems (CREWS) project and Co-funded by the UK Met Office, from, 11-21 November 2025 – Marcellin
-6. Upcoming technical meeting between Climsoft and R-Instat team to be held at ICPAC (First week of November 2025) and next step – All
-7. Any Other Business (AOB) – All
+6. Upcoming technical meeting between Climsoft and R-Instat team to be held at ICPAC (First week of November 2025) and next step – _**All**_
+7. Any Other Business (AOB) – _**All**_
     * comments on Users' feedback on the Questionnaire on Climsoft CDMS Performance – June 2025
 
 
