@@ -17,7 +17,7 @@ Online
 5. Update on preparation of the upcoming Climsoft training and AWS data integration for South Sudan organised by WMO ESA, funded by CRUZ project and Co-funded by the UK Met Office, from, 11-21 November 2025 – Marcellin
 6. Upcoming technical meeting between Climsoft and R-Instat team to be held at ICPAC (First week of November 2025) and next step – All
 7. Any Other Business (AOB) – All
-    * Karen comment on Climsoft Users’ feedback to the Questionnaire
+    * comments on Users' feedback on the Questionnaire on Climsoft CDMS Performance – June 2025
 
 
 ## Meeting actions
