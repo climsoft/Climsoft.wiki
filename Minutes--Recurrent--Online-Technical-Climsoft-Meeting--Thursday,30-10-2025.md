@@ -17,10 +17,11 @@ Online
 5. Update on preparation of the upcoming Climsoft training and AWS data integration for South Sudan organised by WMO ESA, funded by CRUZ project and Co-funded by the UK Met Office, from, 11-21 November 2025 – Marcellin
 6. Upcoming technical meeting between Climsoft and R-Instat team to be held at ICPAC (First week of November 2025) and next step – All
 7. Any Other Business (AOB) – All
-* Karen comment on Climsoft Users’ feedback to the Questionnaire
+    * Karen comment on Climsoft Users’ feedback to the Questionnaire
 
 
 ## Meeting actions
+
 1. Meeting with ADL team: To avoid risk of overlapping between Climsoft and ADL systems, a meeting to have a transparent discussion and agree on collaboration aspects between both teams is required to avoid any development overlapping and see how both teams can complement each other for the benefit of NMSs. Marcellin to organise an online technical meeting on this. Enrico, David Inglis and ADL team will be invited for a technical discussion on this (Date to be confirmed)- Marcellin
 
 2. Expansion of Climsoft development team: A meeting will be organised to discuss further on the approach to take to expand Climsoft development team to increase the number of contributors to Climsoft development going forwards. To reduce the cost, Interns would be suitable and encouraged to join this initiative in collaboration with ICPAC. - All
