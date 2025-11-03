@@ -10,7 +10,7 @@ Online
 4. Christopher Squires(Technical Advisor).
 
 ## Meeting Agenda:
-1. Update on the concluded SOFF meeting held in Morocco and next step –_**Chris**_
+1. Update on the concluded SOFF meeting held in Morocco and next step – _**Chris**_
 2. Update on the concluded Climsoft training for RCCs and ClimSA Focal point (English), held at ICPAC, Nairobi, Kenya, 29 Sept to 03 October 2025 and preparation for the upcoming Climsoft training for RCCs and ClimSA Focal point Countries (French), to be held in Camerron, from, 01-05 December 2025 – _**Marcellin**_
 3. Update of the recently concluded pilot testing mission of Climsoft Web in Zambia (13-17 October 2025) and agreed next step – _**Patrick**_
 4. Update of the recently concluded pilot testing mission of Climsoft Web in Kenya (21-24 October 2025) and agreed next step – _**Samuel** _
