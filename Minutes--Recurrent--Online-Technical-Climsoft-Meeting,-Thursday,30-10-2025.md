@@ -5,8 +5,8 @@ Online
 
 ## Attendees
 1. Patrick Munyoki(Climsoft Developer);
-2. Samuel Machua(Climsoft Developer); and
-3. Marcellin Habimana(Climsoft Coordinator).
+2. Samuel Machua(Climsoft Developer); 
+3. Marcellin Habimana(Climsoft Coordinator); and
 4. Christopher Squires(Technical Advisor).
 
 ## Meeting Agenda:
